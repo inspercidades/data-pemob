@@ -22,7 +22,11 @@ pemob_municipal_source_files <- c(
 # municipality skipped appear as nonparticipating rows. Responses stay as raw
 # text.
 read_pemob_target_series <- function(variables = pemob_target_variables) {
-  municipal_path <- here::here("data", "pemob_harmonizada_2026.csv")
+  municipal_path <- here::here(
+    "data",
+    "harmonized",
+    "pemob_harmonizada_2026.csv"
+  )
   id_cols <- c("code_muni", "name_muni", "abbrev_state", "year", "participated")
 
   if (!file.exists(municipal_path)) {

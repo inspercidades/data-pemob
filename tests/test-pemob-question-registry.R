@@ -302,7 +302,7 @@ stopifnot(
   sum(real_pairs$level == "metropolitan") == 342L
 )
 municipal_2019 <- readr::read_csv(
-  here::here("data", "dicionario_variaveis_pemob_2019.csv"),
+  here::here("data", "dictionaries", "dicionario_variaveis_pemob_2019.csv"),
   col_types = readr::cols(.default = readr::col_character()),
   show_col_types = FALSE
 )
@@ -357,9 +357,9 @@ stopifnot(
   ),
   all(
     recovered_rows$reviewed_type_editions[1:3] ==
-      "2019;2021;2022;2023;2024;2025"
+      "2019;2021;2022;2023;2024;2025;2026"
   ),
-  recovered_rows$reviewed_type_editions[4] == "2021;2022;2023;2024;2025",
+  recovered_rows$reviewed_type_editions[4] == "2021;2022;2023;2024;2025;2026",
   all(is.na(recovered_rows$valid_values)),
   all(is.na(recovered_rows$valid_pattern)),
   all(is.na(recovered_rows$validity_editions)),
@@ -379,7 +379,7 @@ recovered_registry <- build_pemob_question_registry(
   recovered_review
 )
 recovered_panel <- read_pemob_history(
-  here::here("data", "pemob_harmonizada_2025.csv")
+  here::here("data", "harmonized", "pemob_harmonizada_2025.csv")
 )
 recovered_long <- build_pemob_long(
   recovered_panel,
@@ -395,7 +395,7 @@ stopifnot(
 )
 
 future_panel <- recovered_panel[recovered_panel$year == 2021, ]
-future_panel$year <- 2026L
+future_panel$year <- 2027L
 future_long <- build_pemob_long(
   future_panel,
   "municipal",
@@ -409,3 +409,32 @@ stopifnot(
   all(is.na(future_metadata$value_type)),
   all(is.na(future_metadata$unit))
 )
+
+reviewed_2026 <- recovered_review[!is.na(recovered_review$value_type), ]
+for (i in seq_len(nrow(reviewed_2026))) {
+  item <- reviewed_2026[i, ]
+  wording <- real_codebook[
+    real_codebook$level == item$level &
+      real_codebook$code_variable == item$code_variable &
+      real_codebook$year %in% c(2025, 2026),
+  ]
+  stopifnot(nrow(wording) == 2L, length(unique(wording$question_text)) == 1L)
+  panel <- read_pemob_history(here::here(
+    "data",
+    "harmonized",
+    if (item$level == "municipal") {
+      "pemob_harmonizada_2026.csv"
+    } else {
+      "pemob_metro_harmonizada_2026.csv"
+    }
+  ))
+  panel <- panel[panel$year == 2026, ]
+  long <- build_pemob_long(panel, item$level, registry = recovered_registry)
+  metadata <- long[long$code_variable == item$code_variable, ]
+  stopifnot(nrow(metadata) > 0L, all(metadata$value_type == item$value_type))
+  if (!is.na(item$unit)) {
+    stopifnot(all(metadata$unit == item$unit))
+  } else {
+    stopifnot(all(is.na(metadata$unit)))
+  }
+}

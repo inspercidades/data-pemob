@@ -1,7 +1,7 @@
 # Rebuild the harmonized PEMOB datasets from the source files.
 #
 # Run from the project root with `Rscript R/build_pemob.R`. The historical
-# scripts write the 2019–2024 histories to `data/`; the next steps append the
+# scripts write the 2019–2024 histories to `data/harmonized/`; the next steps append the
 # 2025 and 2026 surveys. The last step treats the fare and cycling
 # series: it applies review decisions and fills one-edition gaps.
 

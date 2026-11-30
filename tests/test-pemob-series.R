@@ -42,7 +42,7 @@ stopifnot(
 # The series follows the completed municipal panel, so municipalities that
 # skipped 2025 or joined in 2025 keep one row per edition.
 municipal <- read_pemob_history(
-  here::here("data", "pemob_harmonizada_2026.csv")
+  here::here("data", "harmonized", "pemob_harmonizada_2026.csv")
 )
 
 stopifnot(

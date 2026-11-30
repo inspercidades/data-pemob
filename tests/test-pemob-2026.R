@@ -82,10 +82,12 @@ for (level in c("municipal", "metro")) {
   prefix <- if (level == "metro") "pemob_metro_" else "pemob_"
   old <- read_pemob_history(here::here(
     "data",
+    "harmonized",
     paste0(prefix, "harmonizada_2025.csv")
   ))
   current <- read_pemob_history(here::here(
     "data",
+    "harmonized",
     paste0(prefix, "harmonizada_2026.csv")
   ))
   key <- if (level == "metro") "metro_key" else "code_muni"
@@ -99,7 +101,7 @@ for (level in c("municipal", "metro")) {
 }
 
 metro_panel <- read_pemob_history(
-  here::here("data", "pemob_metro_harmonizada_2026.csv")
+  here::here("data", "harmonized", "pemob_metro_harmonizada_2026.csv")
 )
 historical_keys <- build_pemob_metro_key(
   renamed_states,

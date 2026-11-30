@@ -13,7 +13,7 @@ build_pemob_registry_artifacts <- function(
     show_col_types = FALSE
   )
   legacy <- readr::read_csv(
-    here::here("data", "dict_portal_pemob.csv"),
+    here::here("data", "dictionaries", "dict_portal_pemob.csv"),
     col_types = readr::cols(.default = readr::col_character()),
     show_col_types = FALSE
   )
@@ -66,7 +66,7 @@ build_pemob_registry_artifacts <- function(
         ".csv"
       )
       dictionary <- readr::read_csv(
-        here::here("data", filename),
+        here::here("data", "dictionaries", filename),
         col_types = readr::cols(.default = readr::col_character()),
         show_col_types = FALSE
       )
@@ -103,13 +103,13 @@ build_pemob_registry_artifacts <- function(
   )
 
   municipal <- read_pemob_history(
-    here::here("data", "pemob_harmonizada_2026.csv")
+    here::here("data", "harmonized", "pemob_harmonizada_2026.csv")
   )
   metro <- read_pemob_history(
-    here::here("data", "pemob_metro_harmonizada_2026.csv")
+    here::here("data", "harmonized", "pemob_metro_harmonizada_2026.csv")
   )
   treated <- read_pemob_treated_export(
-    here::here("data", "pemob_target_treated.csv")
+    here::here("data", "treated", "pemob_target_treated.csv")
   )
   check_pemob_treatment_coverage(municipal, treated)
   participation <- build_pemob_participation_export(municipal, metro)

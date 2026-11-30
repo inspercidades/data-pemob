@@ -22,7 +22,7 @@ codebook <- read_csv(
 ) |>
   filter(level == "municipal")
 dict <- read_csv(
-  here::here("data/dict_portal_pemob.csv"),
+  here::here("data/dictionaries/dict_portal_pemob.csv"),
   show_col_types = FALSE
 )
 registry <- read_csv(
@@ -32,14 +32,14 @@ registry <- read_csv(
   filter(level == "municipal")
 
 site_snapshot <- read_csv(
-  here::here("review/site_labels_snapshot.csv"),
+  here::here("review/dashboard/site_labels_snapshot.csv"),
   show_col_types = FALSE
 )
 
 # The site snapshots were captured from the Observatório source commit
 # recorded in README.md. This builder needs only committed project inputs.
 live_by_year <- read_csv(
-  here::here("review/site_live_by_year.csv"),
+  here::here("review/dashboard/site_live_by_year.csv"),
   show_col_types = FALSE
 )
 
@@ -623,7 +623,10 @@ if (!setequal(names(review_pass), names(column_labels))) {
   cli::cli_abort("Every review column needs exactly one label.")
 }
 
-out_dir <- Sys.getenv("PEMOB_REVIEW_OUTPUT_DIR", unset = here::here("review"))
+out_dir <- Sys.getenv(
+  "PEMOB_REVIEW_OUTPUT_DIR",
+  unset = here::here("review", "dashboard")
+)
 dir.create(out_dir, recursive = TRUE, showWarnings = FALSE)
 write_csv(review_pass, file.path(out_dir, "indicator_review.csv"), na = "")
 write_csv(participants, file.path(out_dir, "participants.csv"))

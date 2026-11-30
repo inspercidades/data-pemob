@@ -301,6 +301,7 @@ build_pemob_codebook <- function() {
 
       dict_path <- here::here(
         "data",
+        "dictionaries",
         paste0(
           "dicionario_variaveis_pemob_",
           if (level == "metropolitan") "metro_" else "",
@@ -707,13 +708,13 @@ build_pemob_dataverse <- function(
 ) {
   .check_pemob_draft_target(output_dir)
   municipal <- read_pemob_history(
-    here::here("data", "pemob_harmonizada_2026.csv")
+    here::here("data", "harmonized", "pemob_harmonizada_2026.csv")
   )
   metro <- read_pemob_history(
-    here::here("data", "pemob_metro_harmonizada_2026.csv")
+    here::here("data", "harmonized", "pemob_metro_harmonizada_2026.csv")
   )
   treated <- read_pemob_treated_export(
-    here::here("data", "pemob_target_treated.csv")
+    here::here("data", "treated", "pemob_target_treated.csv")
   )
   check_pemob_treatment_coverage(municipal, treated)
   registry <- read_pemob_question_registry()

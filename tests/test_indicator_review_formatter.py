@@ -9,7 +9,7 @@ from pathlib import Path
 from openpyxl import Workbook
 
 
-SCRIPT = Path(__file__).resolve().parents[1] / "review" / "format_indicator_review.py"
+SCRIPT = Path(__file__).resolve().parents[1] / "review" / "dashboard" / "format_indicator_review.py"
 SPEC = importlib.util.spec_from_file_location("indicator_formatter", SCRIPT)
 formatter = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(formatter)

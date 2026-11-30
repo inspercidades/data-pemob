@@ -519,7 +519,11 @@ local({
     ),
     "try-error"
   ))
-  stopifnot(file.exists(here::here("data", "pemob_harmonizada_2025.csv")))
+  stopifnot(file.exists(here::here(
+    "data",
+    "harmonized",
+    "pemob_harmonizada_2025.csv"
+  )))
 
   for (input_dir in c("data-raw", "tabelas")) {
     stopifnot(inherits(

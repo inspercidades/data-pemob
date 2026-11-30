@@ -1,3 +1,9 @@
+dir.create(
+  here::here("data", "harmonized"),
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+
 source(here::here("R", "pemob_2025.R"))
 
 # Read 2026 sources ---------------------------------------------------------
@@ -87,10 +93,10 @@ build_pemob_2026 <- function() {
     level = "metropolitan"
   )
   municipal_history <- read_pemob_history(
-    here::here("data", "pemob_harmonizada_2025.csv")
+    here::here("data", "harmonized", "pemob_harmonizada_2025.csv")
   )
   metro_history <- read_pemob_history(
-    here::here("data", "pemob_metro_harmonizada_2025.csv")
+    here::here("data", "harmonized", "pemob_metro_harmonizada_2025.csv")
   )
 
   municipal <- harmonize_municipal_edition(
@@ -102,12 +108,12 @@ build_pemob_2026 <- function() {
 
   readr::write_excel_csv2(
     municipal,
-    here::here("data", "pemob_harmonizada_2026.csv"),
+    here::here("data", "harmonized", "pemob_harmonizada_2026.csv"),
     na = ""
   )
   readr::write_excel_csv2(
     metro,
-    here::here("data", "pemob_metro_harmonizada_2026.csv"),
+    here::here("data", "harmonized", "pemob_metro_harmonizada_2026.csv"),
     na = ""
   )
   cli::cli_alert_success(

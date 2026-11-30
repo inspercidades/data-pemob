@@ -40,7 +40,7 @@ The live site keeps its current 2019–2024 data until deliverable 3 ships.
 | 2026 extension | The build now appends the official municipal and metropolitan XLSX files. The completed panels contain 120 municipalities and 46 regions; 96 municipalities and 37 regions responded in 2026. Earlier responses remain unchanged. The local Dataverse draft and question codebook include 2026. |
 | Parsing | Currency, decimal commas, `km` suffixes, Excel dates, and missing tokens (`NA`, `NR`, `ND`, `-`) are parsed and tested. Ambiguous separators go to review. |
 | Review layer | 87 cycling candidates in `docs/internal/pemob-review-ledger.csv`, including nine from 2026. All remain pending. `apply_pemob_review_decisions()` applies ledger decisions. |
-| Interpolation | `R/pemob_treatment.R` fills 118 one-edition gaps in the 2019–2026 series. Masking errors are in `data/pemob_masking_validation.csv`. |
+| Interpolation | `R/pemob_treatment.R` fills 118 one-edition gaps in the 2019–2026 series. Masking errors are in `data/diagnostics/pemob_masking_validation.csv`. |
 | Dashboard formulas | Scaling and missing-to-zero fixed in code; portal outputs not regenerated. |
 | Portal export | Not reproducible: `data/portal/dicionario_v1.xlsx` and `data/portal/final/pemob_tables.rds` are missing. The live site does not read `data/portal/v1/*.json` (see deliverable 2). |
 | Environment | `renv.lock` pins the packages listed in `DESCRIPTION`; no CI. All tests pass with `Rscript tests/test-pemob.R`. |
@@ -114,7 +114,7 @@ Never divide by 1,000 automatically.
 ### Interpolation: easy cases
 
 `R/pemob_treatment.R` writes the treated series to
-`data/pemob_target_treated.csv`, with a status and method for every cell. A
+`data/treated/pemob_target_treated.csv`, with a status and method for every cell. A
 gap is a missing value in an edition the municipality skipped or marked `NR`.
 Most filled gaps are skipped editions, mainly 2020, so the release flags them
 as imputed. Endpoints must be reported, accepted, or corrected values; pending
@@ -141,7 +141,7 @@ Masking hides each observed value that the same rules could estimate and
 compares the estimate with it. Reconstructed fares match the observed fare in
 about nine of ten cases; the misses come from inconsistent fare records.
 Linear interpolation of cycling infrastructure has a median absolute error of
-about 7% for ciclovias and 14% for ciclofaixas. `data/pemob_treatment_counts.csv`
+about 7% for ciclovias and 14% for ciclofaixas. `data/diagnostics/pemob_treatment_counts.csv`
 counts cells by variable, year, and status.
 
 - [x] Fill the easy cases and report masking errors and status counts.
@@ -185,7 +185,7 @@ classification spread across several files, and their original source is lost.
 |---|---|
 | Original classification sheet | `Dicionario Portal` in the workbook; absent from the copy in `tabelas/` |
 | Regex rules for mode and category | `R/pemob_portal.R` |
-| Three diverging dictionaries | `data/dict_portal_pemob.csv`, `data/portal/v1/dict_portal_parcial.csv`, `data/portal/v1/dict_portal_v1.csv` |
+| Three diverging dictionaries | `data/dictionaries/dict_portal_pemob.csv`, `data/portal/v1/dict_portal_parcial.csv`, `data/portal/v1/dict_portal_v1.csv` |
 | Category tree | `data/portal/v1/dim_category.csv`, `data-raw/filter-categories.ts`, and the diverged copy in `observatorio` |
 | Live data | `observatorio/.../dashboard/lib/data/pemob-20xx.ts`, 160 items per city, 111 dashboard labels |
 

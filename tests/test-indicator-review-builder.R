@@ -1,6 +1,6 @@
 # Generated indicator review contracts ---------------------------------------
 
-out_dir <- Sys.getenv("PEMOB_REVIEW_OUTPUT_DIR", unset = "review")
+out_dir <- Sys.getenv("PEMOB_REVIEW_OUTPUT_DIR", unset = "review/dashboard")
 metro_path <- file.path(out_dir, "indicator_review_metropolitan.csv")
 diagnostics_path <- file.path(out_dir, "indicator_diagnostics.csv")
 

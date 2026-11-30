@@ -1,3 +1,19 @@
+dir.create(
+  here::here("data", "harmonized"),
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+dir.create(
+  here::here("data", "dictionaries"),
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+dir.create(
+  here::here("data", "diagnostics"),
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+
 library(readxl)
 library(tidyverse)
 library(cli)
@@ -6,9 +22,7 @@ import::from(janitor, clean_names, make_clean_names)
 source(here("R/pemob_helpers.R"))
 
 header_to_dictionary <- function(x) {
-
   as_tibble(as.data.frame(t(as.matrix(x))))
-
 }
 
 
@@ -16,7 +30,10 @@ header_to_dictionary <- function(x) {
 
 ## Dictionaries ------------------------------------------------------------
 
-keydict <- read_excel(here("data-raw/pemob_códigos.xlsx"), sheet = "pemob_metropolitana")
+keydict <- read_excel(
+  here("data-raw/pemob_códigos.xlsx"),
+  sheet = "pemob_metropolitana"
+)
 
 keydict <- keydict |>
   clean_names() |>
@@ -39,16 +56,23 @@ class_data <- read_excel(
   here("data-raw/Pemob_Renomeado_2024.xlsx"),
   range = "D1:NH4",
   col_names = FALSE,
-  .name_repair = make_clean_names)
+  .name_repair = make_clean_names
+)
 
 class_insper <- as_tibble(as.data.frame(t(as.matrix(class_data))))
 names(class_insper) <- c("tema", "subtema", "variavel", "codigo_variavel")
 
 ## PEMOB data --------------------------------------------------------------
 
-path_excel_files <- list.files(here("data-raw"), pattern = "\\.xlsx$", full.names = TRUE)
+path_excel_files <- list.files(
+  here("data-raw"),
+  pattern = "\\.xlsx$",
+  full.names = TRUE
+)
 
-path_pemob <- path_excel_files[!str_detect(path_excel_files, "códigos|Renomeado")]
+path_pemob <- path_excel_files[
+  !str_detect(path_excel_files, "códigos|Renomeado")
+]
 
 vl_names <- c(
   "code_metro" = "Código IBGE",
@@ -96,16 +120,28 @@ readr::write_excel_csv2(
     edition = 2019,
     id_cols = c("abbrev_state", "name_metro")
   ),
-  here("data", "pemob_metro_range_incomplete.csv"),
+  here("data", "diagnostics", "pemob_metro_range_incomplete.csv"),
   na = ""
 )
 
-dict19 <- read_excel(path_19, range = "C1:LN2", col_names = FALSE, .name_repair = make_clean_names)
+dict19 <- read_excel(
+  path_19,
+  range = "C1:LN2",
+  col_names = FALSE,
+  .name_repair = make_clean_names
+)
 dict19 <- header_to_dictionary(dict19)
 names(dict19) <- c("name_variable", "code_variable")
 
 survey19 <- read_excel(path_19, sheet = 2, .name_repair = make_clean_names)
-names(survey19) <- c("srv_block", "srv_block_name", "srv_section", "srv_section_name", "srv_code", "srv_question")
+names(survey19) <- c(
+  "srv_block",
+  "srv_block_name",
+  "srv_section",
+  "srv_section_name",
+  "srv_code",
+  "srv_question"
+)
 
 survey19 <- survey19 |>
   fill(everything()) |>
@@ -124,12 +160,16 @@ pemob21 <- read_pemob_source(path_21, skip = 1)
 pemob21 <- pemob21 |>
   rename(any_of(vl_names))
 
-dict21 <- read_excel(path_21, range = "D1:MM2", col_names = FALSE, .name_repair = make_clean_names)
+dict21 <- read_excel(
+  path_21,
+  range = "D1:MM2",
+  col_names = FALSE,
+  .name_repair = make_clean_names
+)
 dict21 <- header_to_dictionary(dict21)
 names(dict21) <- c("name_variable", "code_variable")
 
 # Não tem survey!
-
 
 ## 2022 --------------------------------------------------------------------
 
@@ -140,7 +180,12 @@ pemob22 <- read_pemob_source(path_22, skip = 1)
 pemob22 <- pemob22 |>
   rename(any_of(vl_names))
 
-dict22 <- read_excel(path_22, range = "D1:MM2", col_names = FALSE, .name_repair = make_clean_names)
+dict22 <- read_excel(
+  path_22,
+  range = "D1:MM2",
+  col_names = FALSE,
+  .name_repair = make_clean_names
+)
 dict22 <- header_to_dictionary(dict22)
 names(dict22) <- c("name_variable", "code_variable")
 
@@ -154,12 +199,16 @@ pemob23 <- read_pemob_source(path_23, skip = 1)
 pemob23 <- pemob23 |>
   rename(any_of(vl_names))
 
-dict23 <- read_excel(path_23, range = "D1:MG2", col_names = FALSE, .name_repair = make_clean_names)
+dict23 <- read_excel(
+  path_23,
+  range = "D1:MG2",
+  col_names = FALSE,
+  .name_repair = make_clean_names
+)
 dict23 <- header_to_dictionary(dict23)
 names(dict23) <- c("name_variable", "code_variable")
 
 # Não tem survey!
-
 
 ## 2024 --------------------------------------------------------------------
 
@@ -170,7 +219,12 @@ pemob24 <- read_pemob_source(path_24, skip = 1)
 pemob24 <- pemob24 |>
   rename(any_of(vl_names))
 
-dict24 <- read_excel(path_24, range = "D1:MG2", col_names = FALSE, .name_repair = make_clean_names)
+dict24 <- read_excel(
+  path_24,
+  range = "D1:MG2",
+  col_names = FALSE,
+  .name_repair = make_clean_names
+)
 dict24 <- header_to_dictionary(dict24)
 names(dict24) <- c("name_variable", "code_variable")
 
@@ -185,7 +239,7 @@ for (i in seq_along(pemob_dictionaries)) {
   year <- stringr::str_extract(names(pemob_dictionaries)[[i]], "[0-9]{2}")
   year <- paste0("20", year)
   name_file <- str_glue("dicionario_variaveis_pemob_metro_{year}.csv")
-  path_file <- here("data", name_file)
+  path_file <- here("data", "dictionaries", name_file)
 
   if (file.exists(path_file)) {
     message("File ", name_file, " already exists. Skipping")
@@ -250,8 +304,7 @@ pemob_get_variable <- function(var) {
   ref_col_name <- row[["x2024"]]
 
   # Extract data with progress tracking
-  ls <- map2(pemobs, inds, \(x,y) {
-
+  ls <- map2(pemobs, inds, \(x, y) {
     if (is.na(y)) {
       return(NULL)
     } else {
@@ -350,7 +403,7 @@ full_pemob <- full_pemob |>
 # Export
 readr::write_excel_csv2(
   full_pemob,
-  here("data", "pemob_metro_harmonizada_2024.csv"),
+  here("data", "harmonized", "pemob_metro_harmonizada_2024.csv"),
   na = ""
 )
 
@@ -362,7 +415,6 @@ pemob_missing <- iter_pemob[error_inds]
 all_years <- c(2019, 2021:2024)
 
 find_missing_years <- function(dat) {
-
   list_years <- unique(dat[["year"]])
 
   # which is missing
@@ -382,8 +434,6 @@ find_missing_years <- function(dat) {
   )
 
   return(control)
-
-
 }
 
 errors <- map(pemob_missing, find_missing_years)
@@ -392,7 +442,9 @@ tbl_errors <- bind_rows(errors)
 
 all_years <- as.character(c(2019, 2021:2024))
 
-indicators <- map(all_years, \(x) as.numeric(str_detect(tbl_errors$missing, as.character(x))))
+indicators <- map(all_years, \(x) {
+  as.numeric(str_detect(tbl_errors$missing, as.character(x)))
+})
 indicators <- set_names(indicators, paste0("is_missing_", all_years))
 indicators <- bind_cols(indicators)
 
@@ -400,28 +452,36 @@ tbl_errors <- bind_cols(tbl_errors, indicators)
 
 pemob_codigos <- keydict |>
   select(x2024:x2019) |>
-  filter(if_any(everything(), ~is.na(.x))) |>
+  filter(if_any(everything(), ~ is.na(.x))) |>
   mutate(across(
     everything(),
-    ~as.numeric(is.na(.x)),
+    ~ as.numeric(is.na(.x)),
     .names = "is_missing_{.col}"
   ))
 
 pemob_codigos <- pemob_codigos |>
-  mutate(status_variable_pemob = paste0(is_missing_x2024,
-                                        is_missing_x2023,
-                                        is_missing_x2022,
-                                        is_missing_x2021,
-                                        is_missing_x2019)) |>
+  mutate(
+    status_variable_pemob = paste0(
+      is_missing_x2024,
+      is_missing_x2023,
+      is_missing_x2022,
+      is_missing_x2021,
+      is_missing_x2019
+    )
+  ) |>
   select(name_variable = x2024, status_variable_pemob) |>
   mutate(uk2 = row_number())
 
 sub_errors <- tbl_errors |>
-  mutate(status_variable = paste0(is_missing_2024,
-                                  is_missing_2023,
-                                  is_missing_2022,
-                                  is_missing_2021,
-                                  is_missing_2019)) |>
+  mutate(
+    status_variable = paste0(
+      is_missing_2024,
+      is_missing_2023,
+      is_missing_2022,
+      is_missing_2021,
+      is_missing_2019
+    )
+  ) |>
   select(name_variable, status_variable)
 
 control_errors <- left_join(sub_errors, pemob_codigos) |>
@@ -437,4 +497,3 @@ control_errors <- left_join(sub_errors, pemob_codigos) |>
 if (interactive()) {
   View(control_errors)
 }
-

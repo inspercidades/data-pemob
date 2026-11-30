@@ -163,6 +163,7 @@ dict_tabela <- dict_tabela |>
   select(-subcategoria) |>
   filter(is_candidate == 1, tipo == "numeric")
 
+dir.create(here("data", "dictionaries"), recursive = TRUE, showWarnings = FALSE)
 readr::write_csv(
   pemob_dict,
   here("data", "dictionaries", "dict_portal_pemob.csv")

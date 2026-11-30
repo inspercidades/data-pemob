@@ -170,6 +170,11 @@ check_pemob_baseline <- function() {
   # Blanked missing codes and number formatting are counted, not listed,
   # except in repaired cells.
   bulk_classes <- c("missing_code_dropped", "number_format")
+  dir.create(
+    here::here("data", "diagnostics"),
+    recursive = TRUE,
+    showWarnings = FALSE
+  )
   readr::write_excel_csv2(
     dplyr::filter(differences, !difference %in% bulk_classes | code_repair),
     here::here("data", "diagnostics", "pemob_baseline_differences.csv"),

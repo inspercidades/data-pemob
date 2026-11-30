@@ -1,4 +1,5 @@
 """Check that the documented PEMOB entry points remain discoverable."""
+import subprocess
 import unittest
 from pathlib import Path
 
@@ -23,11 +24,18 @@ class LayoutTest(unittest.TestCase):
                 self.assertIn(name, readme)
 
     def test_data_root_contains_only_navigation(self):
-        self.assertEqual(
-            sorted(path.name for path in (ROOT / "data").iterdir()
-                   if path.is_file() and not path.name.startswith(".")),
-            ["README.md"],
+        # Ignored local inputs and scratch outputs may sit in data/; only
+        # tracked files define the published layout.
+        tracked = subprocess.run(
+            ["git", "ls-files", "data"],
+            cwd=ROOT, capture_output=True, text=True, check=True,
+        ).stdout.splitlines()
+        root_files = sorted(
+            Path(name).name for name in tracked
+            if Path(name).parent == Path("data")
+            and not Path(name).name.startswith(".")
         )
+        self.assertEqual(root_files, ["README.md"])
 
 
 if __name__ == "__main__":

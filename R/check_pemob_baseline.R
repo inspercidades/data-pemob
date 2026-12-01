@@ -2,7 +2,7 @@
 #
 # Run from the project root with `Rscript R/check_pemob_baseline.R` after
 # `R/build_pemob.R`. Prints counts by class and writes one row per differing
-# cell to `data/pemob_baseline_differences.csv`, except for blanked missing
+# cell to `data/diagnostics/pemob_baseline_differences.csv`, except for blanked missing
 # codes and number formatting outside repaired cells.
 
 source(here::here("R", "pemob_2025.R"))
@@ -139,7 +139,7 @@ check_pemob_baseline <- function() {
   baseline$code_muni <- as.numeric(baseline$code_muni)
   baseline$year <- as.numeric(baseline$year)
   rebuilt <- read_pemob_history(
-    here::here("data", "pemob_harmonizada_2024.csv")
+    here::here("data", "harmonized", "pemob_harmonizada_2024.csv")
   )
 
   extra_rows <- dplyr::anti_join(
@@ -170,9 +170,14 @@ check_pemob_baseline <- function() {
   # Blanked missing codes and number formatting are counted, not listed,
   # except in repaired cells.
   bulk_classes <- c("missing_code_dropped", "number_format")
+  dir.create(
+    here::here("data", "diagnostics"),
+    recursive = TRUE,
+    showWarnings = FALSE
+  )
   readr::write_excel_csv2(
     dplyr::filter(differences, !difference %in% bulk_classes | code_repair),
-    here::here("data", "pemob_baseline_differences.csv"),
+    here::here("data", "diagnostics", "pemob_baseline_differences.csv"),
     na = ""
   )
 

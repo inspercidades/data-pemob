@@ -1,3 +1,14 @@
+dir.create(
+  here::here("data", "treated"),
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+dir.create(
+  here::here("data", "diagnostics"),
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+
 source(here::here("R", "pemob_series.R"))
 
 # Treat the target series: apply review decisions, then fill one-edition gaps
@@ -346,17 +357,17 @@ build_pemob_treatment <- function() {
 
   readr::write_csv(
     treated,
-    here::here("data", "pemob_target_treated.csv"),
+    here::here("data", "treated", "pemob_target_treated.csv"),
     na = ""
   )
   readr::write_csv(
     status_counts,
-    here::here("data", "pemob_treatment_counts.csv"),
+    here::here("data", "diagnostics", "pemob_treatment_counts.csv"),
     na = ""
   )
   readr::write_csv(
     masking,
-    here::here("data", "pemob_masking_validation.csv"),
+    here::here("data", "diagnostics", "pemob_masking_validation.csv"),
     na = ""
   )
 

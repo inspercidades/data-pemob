@@ -163,8 +163,15 @@ dict_tabela <- dict_tabela |>
   select(-subcategoria) |>
   filter(is_candidate == 1, tipo == "numeric")
 
-readr::write_csv(pemob_dict, here("data", "dict_portal_pemob.csv"))
-readr::write_csv(dict_tabela, here("data", "dict_tabela_pemob.csv"))
+dir.create(here("data", "dictionaries"), recursive = TRUE, showWarnings = FALSE)
+readr::write_csv(
+  pemob_dict,
+  here("data", "dictionaries", "dict_portal_pemob.csv")
+)
+readr::write_csv(
+  dict_tabela,
+  here("data", "dictionaries", "dict_tabela_pemob.csv")
+)
 
 dict_tabela <- pemob_dict |>
   select(

@@ -1,7 +1,17 @@
+dir.create(
+  here::here("data", "diagnostics"),
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+
 source(here::here("R", "pemob_series.R"))
 
 build_pemob_review_candidates_file <- function() {
-  output_path <- here::here("data", "pemob_review_candidates.csv")
+  output_path <- here::here(
+    "data",
+    "diagnostics",
+    "pemob_review_candidates.csv"
+  )
 
   series <- read_pemob_target_series() |>
     dplyr::select(-participated)

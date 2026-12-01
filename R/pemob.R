@@ -1,3 +1,19 @@
+dir.create(
+  here::here("data", "harmonized"),
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+dir.create(
+  here::here("data", "dictionaries"),
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+dir.create(
+  here::here("data", "diagnostics"),
+  recursive = TRUE,
+  showWarnings = FALSE
+)
+
 library(readxl)
 library(tidyverse)
 library(cli)
@@ -109,7 +125,7 @@ readr::write_excel_csv2(
     edition = 2019,
     id_cols = "code_muni"
   ),
-  here("data", "pemob_range_incomplete.csv"),
+  here("data", "diagnostics", "pemob_range_incomplete.csv"),
   na = ""
 )
 
@@ -265,7 +281,7 @@ for (i in seq_along(pemob_dictionaries)) {
   year <- stringr::str_extract(names(pemob_dictionaries)[[i]], "[0-9]{2}")
   year <- paste0("20", year)
   name_file <- str_glue("dicionario_variaveis_pemob_{year}.csv")
-  path_file <- here("data", name_file)
+  path_file <- here("data", "dictionaries", name_file)
 
   if (file.exists(path_file)) {
     message("File ", name_file, " already exists. Skipping")
@@ -428,7 +444,7 @@ full_pemob <- full_pemob |>
 # Export
 readr::write_excel_csv2(
   full_pemob,
-  here("data", "pemob_harmonizada_2024.csv"),
+  here("data", "harmonized", "pemob_harmonizada_2024.csv"),
   na = ""
 )
 

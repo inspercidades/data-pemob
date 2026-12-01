@@ -18,7 +18,7 @@ pemob_portal_id_cols <- c("code_muni", "name_muni", "abbrev_state", "year")
 # Inputs -------------------------------------------------------------------
 
 read_pemob_portal_panel <- function(
-  path = here::here("data", "pemob_harmonizada_2026.csv")
+  path = here::here("data", "harmonized", "pemob_harmonizada_2026.csv")
 ) {
   if (!file.exists(path)) {
     cli::cli_abort("The harmonized panel {.file {path}} does not exist.")

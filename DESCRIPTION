@@ -1,7 +1,8 @@
 Type: project
 Title: PEMOB harmonization pipeline
 Description: Packages needed to rebuild the harmonized PEMOB datasets
-    with R/build_pemob.R and to run the tests. Legacy portal scripts are
+    with R/build_pemob.R, to write the portal exports with
+    R/build_pemob_portal.R and to run the tests. Legacy portal scripts are
     not covered.
 Depends:
     R (>= 4.5)
@@ -9,13 +10,16 @@ Imports:
     cli,
     data.table,
     dplyr,
+    glue,
     here,
     import,
     janitor,
+    jsonlite,
     purrr,
     readr,
     readxl,
     stringr,
+    testthat,
     tibble,
     tidyr,
     tidyverse,

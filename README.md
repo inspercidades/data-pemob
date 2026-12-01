@@ -44,6 +44,7 @@ Rscript tests/test-pemob.R    # testes
 Rscript R/build_pemob.R       # reconstrói 2019–2026 a partir dos arquivos originais
 Rscript R/build_pemob_question_registry.R  # atualiza o registro de perguntas
 Rscript R/pemob_dataverse.R   # prepara os arquivos locais para o Dataverse
+Rscript R/build_pemob_portal.R  # exporta 2025 e 2026 para o portal
 ```
 
 `R/build_pemob.R` roda `R/pemob.R` e `R/pemob_metropolitana.R`, que gravam os
@@ -99,6 +100,10 @@ listada em `data/diagnostics/pemob_range_incomplete.csv` e
   por status e o erro da validação por mascaramento.
 - `R/pemob_dataverse.R`: prepara os arquivos locais da Fase 4 a partir do
   rebuild e do tratamento.
+- `R/pemob_portal_export.R` e `R/build_pemob_portal.R`: exportam as edições
+  2025 e 2026 para `data/portal/v1/pemob_AAAA.json` (dashboard) e
+  `data/portal/v1/site/pemob-AAAA.ts` (formato que o site importa). Usam os
+  rótulos e as regras de escala congelados com a exportação de 2019 a 2024.
 - `R/pemob_final.R`, `R/pemob_portal.R`, `R/pemob_portal_final.R`,
   `R/pemob_data_portal.R`: cálculos e exportações antigas do portal. Dependem
   de arquivos que não estão no repositório.
@@ -116,8 +121,9 @@ listada em `data/diagnostics/pemob_range_incomplete.csv` e
 - `docs/internal/`: revisões, logs e planos de trabalho.
 
 O dashboard e a tabela do [Observatório](https://observatorio.insper.edu.br/projetos/dashboard)
-leem arquivos próprios no repositório `observatorio`, não as saídas de
-`data/portal/v1/`.
+leem arquivos `pemob-AAAA.ts` próprios no repositório `observatorio`. Os
+arquivos de `data/portal/v1/site/` seguem esse formato; os JSON de
+`data/portal/v1/` não são lidos pelo site.
 
 ## Notas
 

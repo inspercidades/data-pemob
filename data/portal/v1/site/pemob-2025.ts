@@ -2147,7 +2147,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 6500,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -2405,7 +2405,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 497099616,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -2897,7 +2897,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 4983766.73,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -5048,7 +5048,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 1500,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -6273,7 +6273,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 250946.44,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -6303,7 +6303,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Vans/Microônibus)",
-        "value": null,
+        "value": 3906346.39,
         "label_pergunta": "Qual o valor da receita tarifária anual por vans/microônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -7732,7 +7732,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 12422013.56,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -8916,7 +8916,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 1907.1,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -9174,7 +9174,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 4734957,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -9666,7 +9666,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 6871895.09,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -10633,7 +10633,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 1971911.18,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -10850,7 +10850,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 9091.3,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -11600,7 +11600,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 41154000,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -12075,19 +12075,19 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 351738.82,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios a Passageiros (Ônibus)",
-        "value": null,
+        "value": 60754.62,
         "label_pergunta": "Se houver receita extratarifária, qual o valor de subsídio associado a passageiros com benefícios tarifários utilizado no sistema por ônibus no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios ao Sistema (Ônibus)",
-        "value": null,
+        "value": 28195.66,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com subsídio direto ao sistema (subvenção) no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -13534,7 +13534,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 33398017.53,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -14009,7 +14009,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 24324309.6,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -14501,7 +14501,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 8684456.77,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -15468,7 +15468,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 3873295.83,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -15943,7 +15943,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 370292.93,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -15973,7 +15973,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Vans/Microônibus)",
-        "value": null,
+        "value": 970878,
         "label_pergunta": "Qual o valor da receita tarifária anual por vans/microônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -16327,7 +16327,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 1293228.75,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -16435,7 +16435,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 10935151,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -16910,13 +16910,13 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 898397669.4,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios a Passageiros (Ônibus)",
-        "value": null,
+        "value": 261087090.6,
         "label_pergunta": "Se houver receita extratarifária, qual o valor de subsídio associado a passageiros com benefícios tarifários utilizado no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -16940,7 +16940,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Vans/Microônibus)",
-        "value": null,
+        "value": 54595143.13,
         "label_pergunta": "Qual o valor da receita tarifária anual por vans/microônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -17402,7 +17402,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 62584950.92,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -18844,19 +18844,19 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 377797,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios a Passageiros (Ônibus)",
-        "value": null,
+        "value": 13410675,
         "label_pergunta": "Se houver receita extratarifária, qual o valor de subsídio associado a passageiros com benefícios tarifários utilizado no sistema por ônibus no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios ao Sistema (Ônibus)",
-        "value": null,
+        "value": 19628341,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com subsídio direto ao sistema (subvenção) no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -19336,7 +19336,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 13476933,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -20303,7 +20303,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 2364222.1,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -20778,19 +20778,19 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 62032061.98,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios a Passageiros (Ônibus)",
-        "value": null,
+        "value": 2969348.58,
         "label_pergunta": "Se houver receita extratarifária, qual o valor de subsídio associado a passageiros com benefícios tarifários utilizado no sistema por ônibus no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios ao Sistema (Ônibus)",
-        "value": null,
+        "value": 54599960.51,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com subsídio direto ao sistema (subvenção) no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -22129,7 +22129,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 15371850.29,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -22712,13 +22712,13 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 50749968.5,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios a Passageiros (Ônibus)",
-        "value": null,
+        "value": 95219298.19,
         "label_pergunta": "Se houver receita extratarifária, qual o valor de subsídio associado a passageiros com benefícios tarifários utilizado no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -23096,7 +23096,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 2470000,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -23204,7 +23204,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 7687373,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -23421,7 +23421,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 9831,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -23679,7 +23679,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 914395145.22,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -23697,13 +23697,13 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Extratarifária com Publicidade (Ônibus)",
-        "value": null,
+        "value": 11939736.71,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com publicidade em abrigos, terminais e veículos no sistema por ônibus no ano?",
         "is_dashboard": true
       },
       {
         "label": "Receita Extratarifária de Outras Fontes (Ônibus)",
-        "value": null,
+        "value": 11100406.19,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com outras fontes de recursos no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -24063,7 +24063,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 35913468,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -24171,7 +24171,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 176315971,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -25138,7 +25138,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 16000000,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -25613,7 +25613,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 154118335.5,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -25625,7 +25625,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Subsídios ao Sistema (Ônibus)",
-        "value": null,
+        "value": 92331139.46,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com subsídio direto ao sistema (subvenção) no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -25997,7 +25997,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 241000,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -26105,7 +26105,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 37200000,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -26964,7 +26964,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 7249288.16,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -27931,7 +27931,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 1075422.72,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -28039,7 +28039,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 3257000,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -28256,7 +28256,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 2600,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -28514,7 +28514,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 20864245.3,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -28898,7 +28898,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 1006926.84,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -29006,7 +29006,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 7520865.73,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -29865,7 +29865,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 8423523.45,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -29973,7 +29973,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 5540000,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -33349,13 +33349,13 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 750221.08,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios a Passageiros (Ônibus)",
-        "value": null,
+        "value": 128597528.5,
         "label_pergunta": "Se houver receita extratarifária, qual o valor de subsídio associado a passageiros com benefícios tarifários utilizado no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -33841,7 +33841,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 5546955.82,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -34058,7 +34058,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 2088,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -34316,7 +34316,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 271342422.25,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -35283,7 +35283,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 154093876.75,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -35667,7 +35667,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 163580,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -36250,7 +36250,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 154558138.9,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -36634,7 +36634,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 7678184.63,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -36742,7 +36742,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 4336234.86,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -37601,7 +37601,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 2422400,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -38184,7 +38184,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 415000,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -38676,7 +38676,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 4200000,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -39643,7 +39643,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 4930987,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -40118,13 +40118,13 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 72914698.35,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios a Passageiros (Ônibus)",
-        "value": null,
+        "value": 1547833.51,
         "label_pergunta": "Se houver receita extratarifária, qual o valor de subsídio associado a passageiros com benefícios tarifários utilizado no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -40610,7 +40610,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 7153663.43,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -41577,7 +41577,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 22271105,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -41794,7 +41794,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 3670,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -42436,7 +42436,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 2200000,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -42544,7 +42544,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 3414000,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -43403,7 +43403,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 2684045,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -43511,7 +43511,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 129941208.68,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -45445,7 +45445,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 15471488.8,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -45920,7 +45920,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 22616315.5,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -46412,7 +46412,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 9059872.83,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -46887,7 +46887,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 291975143.6,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -46899,13 +46899,13 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Subsídios ao Sistema (Ônibus)",
-        "value": null,
+        "value": 129580477.41,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com subsídio direto ao sistema (subvenção) no sistema por ônibus no ano?",
         "is_dashboard": true
       },
       {
         "label": "Receita Extratarifária com Publicidade (Ônibus)",
-        "value": null,
+        "value": 69480,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com publicidade em abrigos, terminais e veículos no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -46917,7 +46917,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Vans/Microônibus)",
-        "value": null,
+        "value": 62418954.55,
         "label_pergunta": "Qual o valor da receita tarifária anual por vans/microônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -47271,7 +47271,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 5497194.5,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -47379,7 +47379,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 74704090.43,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -48346,7 +48346,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 7545442.94,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -50172,7 +50172,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 405118,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -50280,7 +50280,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 45262983,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -51139,7 +51139,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 3823161.13,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -51247,7 +51247,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 23121083.2,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -51722,13 +51722,13 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 400272.4,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios a Passageiros (Ônibus)",
-        "value": null,
+        "value": 45536613.81,
         "label_pergunta": "Se houver receita extratarifária, qual o valor de subsídio associado a passageiros com benefícios tarifários utilizado no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -51740,7 +51740,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Extratarifária com Publicidade (Ônibus)",
-        "value": null,
+        "value": 26542.7,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com publicidade em abrigos, terminais e veículos no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -52106,7 +52106,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 2872323.4,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -52214,7 +52214,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 30603783.57,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -52431,7 +52431,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 15920,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -52689,7 +52689,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 41454446400,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -52701,13 +52701,13 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Subsídios ao Sistema (Ônibus)",
-        "value": null,
+        "value": 17704503150,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com subsídio direto ao sistema (subvenção) no sistema por ônibus no ano?",
         "is_dashboard": true
       },
       {
         "label": "Receita Extratarifária com Publicidade (Ônibus)",
-        "value": null,
+        "value": 152890900,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com publicidade em abrigos, terminais e veículos no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -53181,7 +53181,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 19707093.52,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -53398,7 +53398,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 3000,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -53656,7 +53656,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 177879796.6,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -53680,7 +53680,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Extratarifária de Outras Fontes (Ônibus)",
-        "value": null,
+        "value": 200771.01,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com outras fontes de recursos no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -54365,7 +54365,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 1552,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -54623,13 +54623,13 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 93290799,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios a Passageiros (Ônibus)",
-        "value": null,
+        "value": 26654515.5,
         "label_pergunta": "Se houver receita extratarifária, qual o valor de subsídio associado a passageiros com benefícios tarifários utilizado no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -54653,7 +54653,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Vans/Microônibus)",
-        "value": null,
+        "value": 4044255.4,
         "label_pergunta": "Qual o valor da receita tarifária anual por vans/microônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -55007,7 +55007,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 4822186.05,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -55115,7 +55115,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 41247223.42,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -55590,13 +55590,13 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 222744710.25,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios a Passageiros (Ônibus)",
-        "value": null,
+        "value": 42436667.65,
         "label_pergunta": "Se houver receita extratarifária, qual o valor de subsídio associado a passageiros com benefícios tarifários utilizado no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -55608,7 +55608,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Extratarifária com Publicidade (Ônibus)",
-        "value": null,
+        "value": 2664499.18,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com publicidade em abrigos, terminais e veículos no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -55620,7 +55620,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Vans/Microônibus)",
-        "value": null,
+        "value": 50857896.27,
         "label_pergunta": "Qual o valor da receita tarifária anual por vans/microônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -55974,7 +55974,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 11767925.55,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -56082,7 +56082,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 118617378.35,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -56299,7 +56299,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 4600,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -56557,19 +56557,19 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 431094.4,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios a Passageiros (Ônibus)",
-        "value": null,
+        "value": 102511,
         "label_pergunta": "Se houver receita extratarifária, qual o valor de subsídio associado a passageiros com benefícios tarifários utilizado no sistema por ônibus no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios ao Sistema (Ônibus)",
-        "value": null,
+        "value": 102511,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com subsídio direto ao sistema (subvenção) no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -56941,7 +56941,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 9183605.25,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -57049,7 +57049,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 40579903.22,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -57266,7 +57266,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 7800,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -57524,19 +57524,19 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 172440340.51,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios a Passageiros (Ônibus)",
-        "value": null,
+        "value": 98523817.68,
         "label_pergunta": "Se houver receita extratarifária, qual o valor de subsídio associado a passageiros com benefícios tarifários utilizado no sistema por ônibus no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios ao Sistema (Ônibus)",
-        "value": null,
+        "value": 254040,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com subsídio direto ao sistema (subvenção) no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -57908,7 +57908,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 7523772.01,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -58016,7 +58016,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 37309077.42,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -59950,7 +59950,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 31211615.32,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -60809,7 +60809,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 963298.83,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -60917,7 +60917,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 29297547.88,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -61392,7 +61392,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 598255,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -61404,7 +61404,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Subsídios ao Sistema (Ônibus)",
-        "value": null,
+        "value": 258371,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com subsídio direto ao sistema (subvenção) no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -61884,7 +61884,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 14123361,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -62359,13 +62359,13 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 61155743.26,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
       {
         "label": "Subsídios a Passageiros (Ônibus)",
-        "value": null,
+        "value": 2340483.96,
         "label_pergunta": "Se houver receita extratarifária, qual o valor de subsídio associado a passageiros com benefícios tarifários utilizado no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -62851,7 +62851,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 27283266.48,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -63068,7 +63068,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 9078,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -63326,7 +63326,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 822186182.32,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -63710,7 +63710,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 40071172.65,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -63818,7 +63818,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 235879017.75,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -65644,7 +65644,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 4200000,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -66611,7 +66611,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 5011584.21,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -66719,7 +66719,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 20681610.55,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -67578,7 +67578,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 3080807,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -67686,7 +67686,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 26711858,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -68545,7 +68545,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 3481000.98,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -68870,7 +68870,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 1544822,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -69837,7 +69837,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 2790.5,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -70095,7 +70095,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 144539057.03,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -70107,7 +70107,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Subsídios ao Sistema (Ônibus)",
-        "value": null,
+        "value": 32243149.82,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com subsídio direto ao sistema (subvenção) no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -70587,7 +70587,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 28969365.63,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -71554,7 +71554,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 7412849.63,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -72521,7 +72521,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 8090981.82,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -72738,7 +72738,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 2100,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -73380,7 +73380,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 12397841.15,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -73963,7 +73963,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 15181929,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -74347,7 +74347,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 1913376.5,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -74455,7 +74455,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 3172744.35,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -74930,7 +74930,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 558263416,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -74942,7 +74942,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Subsídios ao Sistema (Ônibus)",
-        "value": null,
+        "value": 196745444.82,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com subsídio direto ao sistema (subvenção) no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -75314,7 +75314,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 1881105.86,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -75422,7 +75422,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 51508216.14,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -75639,7 +75639,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Extensão de Calçadas para Pedestres",
-        "value": null,
+        "value": 1489,
         "label_pergunta": "Qual a quilometragem de calçadas no município (parte da via reservada ao trânsito de pedestres)?",
         "is_dashboard": false
       },
@@ -76281,7 +76281,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Cobrança de Estacionamento",
-        "value": null,
+        "value": 744283.22,
         "label_pergunta": "Qual o valor arrecadado com a cobrança de estacionamento no ano de 2023?",
         "is_dashboard": true
       },
@@ -76389,7 +76389,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 5931118.86,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -76864,7 +76864,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Tarifária (Ônibus)",
-        "value": null,
+        "value": 163091105.05,
         "label_pergunta": "Qual o valor da receita tarifária anual por ônibus arrecadado no ano?",
         "is_dashboard": true
       },
@@ -76876,7 +76876,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Subsídios ao Sistema (Ônibus)",
-        "value": null,
+        "value": 32229461.65,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com subsídio direto ao sistema (subvenção) no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -76888,7 +76888,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Receita Extratarifária de Outras Fontes (Ônibus)",
-        "value": null,
+        "value": 324621.8,
         "label_pergunta": "Se houver receita extratarifária, qual o valor arrecadado com outras fontes de recursos no sistema por ônibus no ano?",
         "is_dashboard": true
       },
@@ -77356,7 +77356,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 46275432.58,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }
@@ -79290,7 +79290,7 @@ export const variaveis: PEMOBCityData[] =
       },
       {
         "label": "Valor Arrecadado com Multas de Trânsito",
-        "value": null,
+        "value": 14173236.5,
         "label_pergunta": "Qual foi a arrecadação anual no ano com multas de trânsito?",
         "is_dashboard": true
       }

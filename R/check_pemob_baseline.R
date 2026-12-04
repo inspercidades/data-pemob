@@ -130,7 +130,7 @@ compare_pemob_baseline <- function(
 # Run ----------------------------------------------------------------------
 
 check_pemob_baseline <- function() {
-  workbook <- here::here("tabelas", "PEMOB Harmonizada 2024.xlsx")
+  workbook <- here::here("data-raw", "PEMOB Harmonizada 2024.xlsx")
   baseline <- readxl::read_excel(
     workbook,
     sheet = "PEMOB Muni Harmonizada 24",

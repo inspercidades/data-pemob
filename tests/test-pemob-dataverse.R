@@ -525,12 +525,10 @@ local({
     "pemob_harmonizada_2025.csv"
   )))
 
-  for (input_dir in c("data-raw", "tabelas")) {
-    stopifnot(inherits(
-      try(build_pemob_dataverse(here::here(input_dir)), silent = TRUE),
-      "try-error"
-    ))
-  }
+  stopifnot(inherits(
+    try(build_pemob_dataverse(here::here("data-raw")), silent = TRUE),
+    "try-error"
+  ))
 
   replacement_exports <- writer_exports
   replacement_exports$municipal_long$value_raw[1] <- "replaced"

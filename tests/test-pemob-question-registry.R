@@ -328,7 +328,7 @@ stopifnot(
   all(is.na(conflicting_entries$code_variable))
 )
 live_snapshot <- readr::read_csv(
-  here::here("tabelas", "pemob_live_labels_2024.csv"),
+  here::here("data-raw", "pemob_live_labels_2024.csv"),
   col_types = readr::cols(.default = readr::col_character()),
   show_col_types = FALSE
 )
@@ -337,7 +337,7 @@ stopifnot(nrow(live_snapshot) == 160L, sum(is.na(live_snapshot$label)) == 8L)
 # Recovered metadata keeps the source-supported edition boundary ------------
 
 recovered_review <- readr::read_csv(
-  here::here("tabelas", "pemob_question_registry_review.csv"),
+  here::here("data-raw", "pemob_question_registry_review.csv"),
   col_types = readr::cols(.default = readr::col_character()),
   show_col_types = FALSE
 )

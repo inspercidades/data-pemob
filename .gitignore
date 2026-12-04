@@ -18,6 +18,9 @@ data/*.xlsx
 data/*.zip
 data/diagnostics/pemob_review_candidates.csv
 
+# Dataverse drafts are published as GitHub release assets
+data/dataverse_draft/
+
 # Environment
 .Renviron
 .env

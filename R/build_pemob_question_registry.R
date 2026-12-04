@@ -18,12 +18,12 @@ build_pemob_registry_artifacts <- function(
     show_col_types = FALSE
   )
   review <- readr::read_csv(
-    here::here("tabelas", "pemob_question_registry_review.csv"),
+    here::here("data-raw", "pemob_question_registry_review.csv"),
     col_types = readr::cols(.default = readr::col_character()),
     show_col_types = FALSE
   )
   live <- readr::read_csv(
-    here::here("tabelas", "pemob_live_labels_2024.csv"),
+    here::here("data-raw", "pemob_live_labels_2024.csv"),
     col_types = readr::cols(.default = readr::col_character()),
     show_col_types = FALSE
   )
@@ -33,7 +33,7 @@ build_pemob_registry_artifacts <- function(
     show_col_types = FALSE
   )
   live_categories <- readr::read_csv(
-    here::here("tabelas", "pemob_live_categories_2024.csv"),
+    here::here("data-raw", "pemob_live_categories_2024.csv"),
     col_types = readr::cols(.default = readr::col_character()),
     show_col_types = FALSE
   )

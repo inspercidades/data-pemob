@@ -1,4 +1,3 @@
-portal_code <- parse(here::here("R", "pemob_portal_final.R"))
 metro_code <- parse(here::here("R", "pemob_metropolitana.R"))
 source(here::here("R", "pemob_helpers.R"))
 
@@ -14,11 +13,6 @@ assignment <- function(code, name) {
   )
   return(code[[which(matches)[1]]])
 }
-
-portal_env <- new.env()
-portal_env$here <- here::here
-eval(assignment(portal_code, "dict"), portal_env)
-stopifnot("code_variable" %in% names(portal_env$dict))
 
 metro_env <- new.env()
 metro_env$tibble <- tibble::tibble

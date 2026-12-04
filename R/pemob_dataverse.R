@@ -590,8 +590,7 @@ read_pemob_git_status <- function() {
   input_dirs <- c(
     repo_root,
     normalizePath(here::here("data"), winslash = "/"),
-    normalizePath(here::here("data-raw"), winslash = "/"),
-    normalizePath(here::here("tabelas"), winslash = "/")
+    normalizePath(here::here("data-raw"), winslash = "/")
   )
   if (
     output_path %in%

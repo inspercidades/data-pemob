@@ -13,17 +13,14 @@ Thumbs.db
 reuniao_pemob.notes
 *.notes
 
-# Large / source data (keep small dict CSVs + portal JSONs)
+# Large / source data
 data/*.xlsx
 data/*.zip
 data/diagnostics/pemob_review_candidates.csv
-data/pemob_portal_teste.csv
-data/portal/**/*.xlsx
-data/portal/**/*.zip
+
+# Dataverse drafts are published as GitHub release assets
+data/dataverse_draft/
 
 # Environment
 .Renviron
 .env
-
-# Python
-__pycache__/

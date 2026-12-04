@@ -72,7 +72,7 @@ build_pemob_municipality_dimension <- function(editions) {
 # Some source columns carry the wrong question code; the repair table lists
 # them by edition and column, with the question text that identifies them.
 read_pemob_code_repairs <- function(
-  path = here::here("tabelas", "pemob_code_repairs.csv")
+  path = here::here("data-raw", "pemob_code_repairs.csv")
 ) {
   result <- readr::read_csv(
     path,
@@ -135,7 +135,7 @@ repair_pemob_municipal_crosswalk <- function(dat, repairs = NULL) {
 # the code the crosswalk holds, so a changed crosswalk stops the build instead
 # of being overwritten.
 read_pemob_crosswalk_corrections <- function(
-  path = here::here("tabelas", "pemob_crosswalk_corrections.csv")
+  path = here::here("data-raw", "pemob_crosswalk_corrections.csv")
 ) {
   result <- readr::read_csv(
     path,
@@ -168,7 +168,7 @@ correct_pemob_crosswalk <- function(dat, corrections, level) {
       cli::cli_abort(c(
         "The {level} crosswalk changed for {.val {code_2024}} in {corrections$edition[[i]]}.",
         "x" = "Expected {.val {corrections$crosswalk_code[[i]]}}, found {.val {dat[[edition_col]][row]}}.",
-        "i" = "Update {.file tabelas/pemob_crosswalk_corrections.csv}."
+        "i" = "Update {.file data-raw/pemob_crosswalk_corrections.csv}."
       ))
     }
     dat[[edition_col]][row] <- corrections$source_code[[i]]
@@ -250,7 +250,7 @@ find_pemob_crosswalk_gaps <- function(crosswalk, editions) {
 }
 
 read_pemob_crosswalk_gaps <- function(
-  path = here::here("tabelas", "pemob_crosswalk_gaps.csv")
+  path = here::here("data-raw", "pemob_crosswalk_gaps.csv")
 ) {
   result <- readr::read_csv(
     path,
@@ -274,7 +274,7 @@ check_pemob_crosswalk_gaps <- function(gaps, expected, level) {
     cli::cli_abort(c(
       "The {level} sources lack {length(unexpected)} crosswalk code{?s}.",
       "x" = "{unexpected}",
-      "i" = "Repair the code or list it in {.file tabelas/pemob_crosswalk_gaps.csv}."
+      "i" = "Repair the code or list it in {.file data-raw/pemob_crosswalk_gaps.csv}."
     ))
   }
   if (length(stale) > 0L) {
@@ -293,7 +293,7 @@ check_pemob_crosswalk_gaps <- function(gaps, expected, level) {
 # separated by "; ".
 
 read_pemob_range_options <- function(
-  path = here::here("tabelas", "pemob_range_options.csv")
+  path = here::here("data-raw", "pemob_range_options.csv")
 ) {
   result <- readr::read_csv(
     path,

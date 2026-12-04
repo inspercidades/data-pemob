@@ -7,9 +7,8 @@ Dataverse, e cada rascunho publicado o inclui como asset da
 
 - `dicionario_variaveis_pemob_*.csv`: dicionários municipais por edição.
 - `dicionario_variaveis_pemob_metro_*.csv`: dicionários metropolitanos por edição.
-- `dict_portal_pemob.csv`, `dict_tabela_pemob.csv` e `pemob_category.json`:
-  metadados antigos do portal; não substituem o dicionário consolidado.
-  O registro de perguntas lê `dict_portal_pemob.csv`.
+- `dict_portal_pemob.csv`: metadados antigos do portal, lidos pelo registro
+  de perguntas. Não substitui o dicionário consolidado.
 
 Os dicionários por edição são gerados por `R/build_pemob.R`.
 Os metadados revisados ficam no [registro de perguntas](../registry/pemob_questions.csv).

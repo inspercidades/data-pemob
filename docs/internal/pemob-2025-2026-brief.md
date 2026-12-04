@@ -72,22 +72,14 @@ contains 46 distinct metropolitan keys. Regression checks confirm that the
 
 ## Review implications
 
-The [selection workbook](../../review/dashboard/pemob_indicator_review.xlsx)
-now uses the current exports through 2026. Its municipal and metropolitan
-sheets contain 299 and 307 questions, respectively, meeting the builder's
-threshold of at least two valid reported answers across editions. Coverage
-uses participating respondents and excludes imputed values. Existing
-`Tabela?`, `Dashboard?` and `Notas` entries are preserved during regeneration.
-
 Harmonization aligns identifiers and codes; it does not establish that every
 question is ready for comparison. Type metadata for six previously reviewed
 questions extend to 2026, while other metadata remain unreviewed where blank.
 Nine cycling observations from 2026 remain pending in the
 [review ledger](pemob-review-ledger.csv). Review those cases before using
-them as anchors for treatment. The workbook's site-presence columns still
-refer to the fixed 2019–2024 Observatório snapshot.
+them as anchors for treatment.
 
-The [consolidated dictionary](../../data/dataverse_draft/codebook.csv) links
-survey level, edition, source code, harmonized code and question wording.
-The [workbook guide](../../review/dashboard/README.md) documents regeneration
-and checks.
+The consolidated dictionary (`codebook.csv`) links survey level, edition,
+source code, harmonized code and question wording. `R/pemob_dataverse.R`
+writes it with the Dataverse draft, and each published draft carries it as a
+[release asset](https://github.com/inspercidades/data-pemob/releases).

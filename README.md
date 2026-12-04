@@ -55,10 +55,10 @@ commit e o push do código, rode o pipeline completo e confira que o manifest
 registra o `HEAD` atual e `working_tree_dirty = FALSE`.
 
 ```sh
-data=$(date +%F)
-gh release create "draft-$data" --prerelease \
+tag="draft-$(date +%F)-$(git rev-parse --short HEAD)"
+gh release create "$tag" --prerelease \
   --target "$(git rev-parse HEAD)" \
-  --title "Dataverse draft $data" \
+  --title "Dataverse $tag" \
   --notes "Rascunho gerado no commit $(git rev-parse --short HEAD)." \
   data/dataverse_draft/{municipal_long,metropolitan_long,participation,codebook,treatment_ledger,manifest}.csv \
   data/harmonized/pemob_harmonizada_2026.csv \
@@ -68,8 +68,11 @@ gh release create "draft-$data" --prerelease \
   data/dictionaries/dict_portal_pemob.csv
 ```
 
-O `onms-painel-mobilidade` baixa esses arquivos da release. Atualize o link do
-codebook neste README quando publicar um rascunho novo.
+A tag leva o commit, então dois rascunhos no mesmo dia não colidem. O
+`onms-painel-mobilidade` baixa esses arquivos da release e confere cada um com
+um MD5 fixado. Depois de publicar, atualize a tag e os MD5 em
+`scripts/import_pemob.R` daquele repositório e o link do codebook neste
+README.
 
 ## Estrutura
 

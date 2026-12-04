@@ -415,7 +415,7 @@ Região Metropolitana de Maceió,AL,2025,3.1.1.H,6.099999999999999645,TRUE
 Região Metropolitana de Maceió,AL,2025,3.1.1.I,5.750000000000000000,TRUE
 Região Metropolitana de Maceió,AL,2025,3.1.1.J,Dec-24,FALSE
 Região Metropolitana de Maceió,AL,2025,3.1.8,Não,FALSE
-Região Metropolitana de Maceió,AL,2025,3.2.1.A,"523,435.42",FALSE
+Região Metropolitana de Maceió,AL,2025,3.2.1.A,523435.419999999983701855,TRUE
 Região Metropolitana de Maceió,AL,2025,3.2.1.B,NR,FALSE
 Região Metropolitana de Maceió,AL,2025,3.2.1.C,NR,FALSE
 Região Metropolitana de Maceió,AL,2025,3.2.1.D,NR,FALSE
@@ -754,7 +754,7 @@ Região Metropolitana de Manaus,AM,2025,3.1.4.A,6.000000000000000000,TRUE
 Região Metropolitana de Manaus,AM,2025,3.1.4.B,6.000000000000000000,TRUE
 Região Metropolitana de Manaus,AM,2025,3.1.4.C,May-25,FALSE
 Região Metropolitana de Manaus,AM,2025,3.1.8,Não,FALSE
-Região Metropolitana de Manaus,AM,2025,3.2.1.A,"4,383,576.00",FALSE
+Região Metropolitana de Manaus,AM,2025,3.2.1.A,4383576.000000000000000000,TRUE
 Região Metropolitana de Manaus,AM,2025,3.2.1.B,NR,FALSE
 Região Metropolitana de Manaus,AM,2025,3.2.1.C,NR,FALSE
 Região Metropolitana de Manaus,AM,2025,3.2.1.D,NR,FALSE
@@ -1442,15 +1442,15 @@ Região Metropolitana de Salvador,BA,2025,3.1.4.B,6.599999999999999645,TRUE
 Região Metropolitana de Salvador,BA,2025,3.1.4.C,May-25,FALSE
 Região Metropolitana de Salvador,BA,2025,3.1.8.A,Temporal; Por número de integrações,FALSE
 Região Metropolitana de Salvador,BA,2025,3.1.8,Sim,FALSE
-Região Metropolitana de Salvador,BA,2025,3.2.1.A,"142,598,000.00",FALSE
+Região Metropolitana de Salvador,BA,2025,3.2.1.A,142598000.000000000000000000,TRUE
 Região Metropolitana de Salvador,BA,2025,3.2.1.B,NR,FALSE
 Região Metropolitana de Salvador,BA,2025,3.2.1.C,NR,FALSE
 Região Metropolitana de Salvador,BA,2025,3.2.1.D,NR,FALSE
-Região Metropolitana de Salvador,BA,2025,3.2.2.A,"368,800,452.41",FALSE
+Região Metropolitana de Salvador,BA,2025,3.2.2.A,368800452.410000026226043701,TRUE
 Região Metropolitana de Salvador,BA,2025,3.2.2.B,NR,FALSE
-Região Metropolitana de Salvador,BA,2025,3.2.2.C,"16,319,394.32",FALSE
-Região Metropolitana de Salvador,BA,2025,3.2.2.D,"8,403,598.19",FALSE
-Região Metropolitana de Salvador,BA,2025,3.2.4.A,"17,276,103.00",FALSE
+Região Metropolitana de Salvador,BA,2025,3.2.2.C,16319394.320000000298023224,TRUE
+Região Metropolitana de Salvador,BA,2025,3.2.2.D,8403598.189999999478459358,TRUE
+Região Metropolitana de Salvador,BA,2025,3.2.4.A,17276103.000000000000000000,TRUE
 Região Metropolitana de Salvador,BA,2025,3.2.4.B,NR,FALSE
 Região Metropolitana de Salvador,BA,2025,3.2.4.C,NR,FALSE
 Região Metropolitana de Salvador,BA,2025,3.2.4.D,NR,FALSE
@@ -2857,13 +2857,13 @@ Região Metropolitana da Grande Vitória,ES,2025,3.1.4.B,4.700000000000000178,TR
 Região Metropolitana da Grande Vitória,ES,2025,3.1.4.C,Jan-25,FALSE
 Região Metropolitana da Grande Vitória,ES,2025,3.1.8.A,Temporal,FALSE
 Região Metropolitana da Grande Vitória,ES,2025,3.1.8,Sim,FALSE
-Região Metropolitana da Grande Vitória,ES,2025,3.2.1.A,"704,183,098.00",FALSE
-Região Metropolitana da Grande Vitória,ES,2025,3.2.1.B,"365,939,888.00",FALSE
-Região Metropolitana da Grande Vitória,ES,2025,3.2.1.C,"365,939,888.00",FALSE
-Região Metropolitana da Grande Vitória,ES,2025,3.2.1.D,"763,835.00",FALSE
-Região Metropolitana da Grande Vitória,ES,2025,3.2.4.A,"1,726,651.00",FALSE
-Região Metropolitana da Grande Vitória,ES,2025,3.2.4.B,"20,507,379.00",FALSE
-Região Metropolitana da Grande Vitória,ES,2025,3.2.4.C,"20,507,379.00",FALSE
+Região Metropolitana da Grande Vitória,ES,2025,3.2.1.A,704183098.000000000000000000,TRUE
+Região Metropolitana da Grande Vitória,ES,2025,3.2.1.B,365939888.000000000000000000,TRUE
+Região Metropolitana da Grande Vitória,ES,2025,3.2.1.C,365939888.000000000000000000,TRUE
+Região Metropolitana da Grande Vitória,ES,2025,3.2.1.D,763835.000000000000000000,TRUE
+Região Metropolitana da Grande Vitória,ES,2025,3.2.4.A,1726651.000000000000000000,TRUE
+Região Metropolitana da Grande Vitória,ES,2025,3.2.4.B,20507379.000000000000000000,TRUE
+Região Metropolitana da Grande Vitória,ES,2025,3.2.4.C,20507379.000000000000000000,TRUE
 Região Metropolitana da Grande Vitória,ES,2025,3.2.4.D,NR,FALSE
 Região Metropolitana da Grande Vitória,ES,2025,3.3.1.B,0.050000000000000003,TRUE
 Região Metropolitana da Grande Vitória,ES,2025,3.3.1.E,0.020000000000000000,TRUE
@@ -3445,10 +3445,10 @@ Região Metropolitana de Goiânia,GO,2025,3.1.1.H,4.299999999999999822,TRUE
 Região Metropolitana de Goiânia,GO,2025,3.1.1.I,4.000000000000000000,TRUE
 Região Metropolitana de Goiânia,GO,2025,3.1.1.J,Apr-19,FALSE
 Região Metropolitana de Goiânia,GO,2025,3.1.8,Não,FALSE
-Região Metropolitana de Goiânia,GO,2025,3.2.1.A,"388,017,852.90",FALSE
-Região Metropolitana de Goiânia,GO,2025,3.2.1.B,"104,028,480.83",FALSE
-Região Metropolitana de Goiânia,GO,2025,3.2.1.C,"534,569,709.76",FALSE
-Região Metropolitana de Goiânia,GO,2025,3.2.1.D,"237,953.00",FALSE
+Região Metropolitana de Goiânia,GO,2025,3.2.1.A,388017852.899999976158142090,TRUE
+Região Metropolitana de Goiânia,GO,2025,3.2.1.B,104028480.829999998211860657,TRUE
+Região Metropolitana de Goiânia,GO,2025,3.2.1.C,534569709.759999990463256836,TRUE
+Região Metropolitana de Goiânia,GO,2025,3.2.1.D,237953.000000000000000000,TRUE
 Região Metropolitana de Goiânia,GO,2025,3.3.1.B,0.010000000000000000,TRUE
 Região Metropolitana de Goiânia,GO,2025,3.3.1.E,0.729999999999999982,TRUE
 Região Metropolitana de Goiânia,GO,2025,3.3.1.F,IPVA,FALSE
@@ -3919,14 +3919,14 @@ Região Metropolitana de Belo Horizonte,MG,2025,3.1.2.A,5.500000000000000000,TRU
 Região Metropolitana de Belo Horizonte,MG,2025,3.1.2.B,5.299999999999999822,TRUE
 Região Metropolitana de Belo Horizonte,MG,2025,3.1.2.C,Jul-24,FALSE
 Região Metropolitana de Belo Horizonte,MG,2025,3.1.8,Não,FALSE
-Região Metropolitana de Belo Horizonte,MG,2025,3.2.1.A,"1,026,000,000.00",FALSE
+Região Metropolitana de Belo Horizonte,MG,2025,3.2.1.A,1026000000.000000000000000000,TRUE
 Região Metropolitana de Belo Horizonte,MG,2025,3.2.1.B,NR,FALSE
 Região Metropolitana de Belo Horizonte,MG,2025,3.2.1.C,NR,FALSE
 Região Metropolitana de Belo Horizonte,MG,2025,3.2.1.D,NR,FALSE
-Região Metropolitana de Belo Horizonte,MG,2025,3.2.2.A,"97,400,000.00",FALSE
+Região Metropolitana de Belo Horizonte,MG,2025,3.2.2.A,97400000.000000000000000000,TRUE
 Região Metropolitana de Belo Horizonte,MG,2025,3.2.2.B,NR,FALSE
 Região Metropolitana de Belo Horizonte,MG,2025,3.2.2.C,NR,FALSE
-Região Metropolitana de Belo Horizonte,MG,2025,3.2.2.D,"3,500,000.00",FALSE
+Região Metropolitana de Belo Horizonte,MG,2025,3.2.2.D,3500000.000000000000000000,TRUE
 Região Metropolitana de Belo Horizonte,MG,2025,3.3.1.E,0.020000000000000000,TRUE
 Região Metropolitana de Belo Horizonte,MG,2025,3.3.1.F,INSS,FALSE
 Região Metropolitana de Belo Horizonte,MG,2025,3.3.1,Outros,FALSE
@@ -4855,8 +4855,8 @@ Região Metropolitana de Recife,PE,2025,3.1.1.I,NR,FALSE
 Região Metropolitana de Recife,PE,2025,3.1.1.J,Jul-23,FALSE
 Região Metropolitana de Recife,PE,2025,3.1.8.A,Temporal,FALSE
 Região Metropolitana de Recife,PE,2025,3.1.8,Sim,FALSE
-Região Metropolitana de Recife,PE,2025,3.2.1.A,"31,982,957.97",FALSE
-Região Metropolitana de Recife,PE,2025,3.2.1.B,"31,982,957.97",FALSE
+Região Metropolitana de Recife,PE,2025,3.2.1.A,31982957.969999998807907104,TRUE
+Região Metropolitana de Recife,PE,2025,3.2.1.B,31982957.969999998807907104,TRUE
 Região Metropolitana de Recife,PE,2025,3.2.1.C,NR,FALSE
 Região Metropolitana de Recife,PE,2025,3.2.1.D,NR,FALSE
 Região Metropolitana de Recife,PE,2025,3.3.1.A,0.020000000000000000,TRUE
@@ -5140,7 +5140,7 @@ Região Integrada de Desenvolvimento da Grande Teresina,PI,2025,3.1.5.A,Tarifa Z
 Região Integrada de Desenvolvimento da Grande Teresina,PI,2025,3.1.5.B,1.000000000000000000,TRUE
 Região Integrada de Desenvolvimento da Grande Teresina,PI,2025,3.1.5.C,Jan-25,FALSE
 Região Integrada de Desenvolvimento da Grande Teresina,PI,2025,3.1.8.A,Não possui integração tarifária,FALSE
-Região Integrada de Desenvolvimento da Grande Teresina,PI,2025,3.2.5.A,"R$ 1,200,000.00",FALSE
+Região Integrada de Desenvolvimento da Grande Teresina,PI,2025,3.2.5.A,1200000.000000000000000000,TRUE
 Região Integrada de Desenvolvimento da Grande Teresina,PI,2025,3.2.5.B,NR,FALSE
 Região Integrada de Desenvolvimento da Grande Teresina,PI,2025,3.2.5.C,NR,FALSE
 Região Integrada de Desenvolvimento da Grande Teresina,PI,2025,3.2.5.D,NR,FALSE
@@ -5685,9 +5685,9 @@ Região Metropolitana de Curitiba,PR,2025,3.1.1.I,5.500000000000000000,TRUE
 Região Metropolitana de Curitiba,PR,2025,3.1.1.J,Feb-24,FALSE
 Região Metropolitana de Curitiba,PR,2025,3.1.8.A,Temporal; Por Terminal de Integração,FALSE
 Região Metropolitana de Curitiba,PR,2025,3.1.8,Sim,FALSE
-Região Metropolitana de Curitiba,PR,2025,3.2.1.A,"346,709,833.75",FALSE
-Região Metropolitana de Curitiba,PR,2025,3.2.1.B,"41,698,629.99",FALSE
-Região Metropolitana de Curitiba,PR,2025,3.2.1.C,"168,156,212.40",FALSE
+Região Metropolitana de Curitiba,PR,2025,3.2.1.A,346709833.750000000000000000,TRUE
+Região Metropolitana de Curitiba,PR,2025,3.2.1.B,41698629.990000002086162567,TRUE
+Região Metropolitana de Curitiba,PR,2025,3.2.1.C,168156212.400000005960464478,TRUE
 Região Metropolitana de Curitiba,PR,2025,3.2.1.D,NR,FALSE
 Região Metropolitana de Curitiba,PR,2025,3.3.1.E,0.052900000000000003,TRUE
 Região Metropolitana de Curitiba,PR,2025,3.3.1.F,"Verba de Gestão (4%), Taxa de Regulação (~0,29%), CPRB (1%) - Valores referentes ao período de janeiro/24 a setembro/24",FALSE
@@ -6084,12 +6084,12 @@ Região Metropolitana de Maringá,PR,2025,3.1.1.D,Paiçandu - Maringá,FALSE
 Região Metropolitana de Maringá,PR,2025,3.1.1.E,5.950000000000000178,TRUE
 Região Metropolitana de Maringá,PR,2025,3.1.1.F,5.599999999999999645,TRUE
 Região Metropolitana de Maringá,PR,2025,3.1.1.G,NR,FALSE
-Região Metropolitana de Maringá,PR,2025,3.1.1.H,"99,999,999.00",FALSE
+Região Metropolitana de Maringá,PR,2025,3.1.1.H,99999999.000000000000000000,TRUE
 Região Metropolitana de Maringá,PR,2025,3.1.1.I,NR,FALSE
 Região Metropolitana de Maringá,PR,2025,3.1.1.J,May-25,FALSE
 Região Metropolitana de Maringá,PR,2025,3.1.8.A,Por Terminal de Integração,FALSE
 Região Metropolitana de Maringá,PR,2025,3.1.8,Sim,FALSE
-Região Metropolitana de Maringá,PR,2025,3.2.1.A,"9,999,999,999.00",FALSE
+Região Metropolitana de Maringá,PR,2025,3.2.1.A,9999999999.000000000000000000,TRUE
 Região Metropolitana de Maringá,PR,2025,3.2.1.B,NR,FALSE
 Região Metropolitana de Maringá,PR,2025,3.2.1.C,NR,FALSE
 Região Metropolitana de Maringá,PR,2025,3.2.1.D,NR,FALSE
@@ -7119,22 +7119,22 @@ Região Metropolitana do Rio de Janeiro,RJ,2025,3.1.4.B,7.700000000000000178,TRU
 Região Metropolitana do Rio de Janeiro,RJ,2025,3.1.4.C,Mar-25,FALSE
 Região Metropolitana do Rio de Janeiro,RJ,2025,3.1.8.A,Temporal; Por número de integrações,FALSE
 Região Metropolitana do Rio de Janeiro,RJ,2025,3.1.8,Sim,FALSE
-Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.1.A,"3,578,829,527.24",FALSE
+Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.1.A,3578829527.239999771118164062,TRUE
 Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.1.B,NR,FALSE
 Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.1.C,NR,FALSE
-Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.1.D,"709,550.00",FALSE
-Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.2.A,"1,184,510.00",FALSE
+Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.1.D,709550.000000000000000000,TRUE
+Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.2.A,1184510.000000000000000000,TRUE
 Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.2.B,NR,FALSE
 Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.2.C,NR,FALSE
-Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.2.D,"30,326.00",FALSE
+Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.2.D,30326.000000000000000000,TRUE
 Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.3.A,NR,FALSE
 Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.3.B,NR,FALSE
 Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.3.C,NR,FALSE
 Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.3.D,NR,FALSE
-Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.4.A,"100,420.00",FALSE
+Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.4.A,100420.000000000000000000,TRUE
 Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.4.B,NR,FALSE
 Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.4.C,NR,FALSE
-Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.4.D,"1,747.00",FALSE
+Região Metropolitana do Rio de Janeiro,RJ,2025,3.2.4.D,1747.000000000000000000,TRUE
 Região Metropolitana do Rio de Janeiro,RJ,2025,3.3.1.C,0.020000000000000000,TRUE
 Região Metropolitana do Rio de Janeiro,RJ,2025,3.3.1.D,0.020000000000000000,TRUE
 Região Metropolitana do Rio de Janeiro,RJ,2025,3.3.1.E,0.020000000000000000,TRUE
@@ -7759,9 +7759,9 @@ Região Metropolitana de Natal,RN,2025,3.1.1.I,6.450000000000000178,TRUE
 Região Metropolitana de Natal,RN,2025,3.1.1.J,Feb-24,FALSE
 Região Metropolitana de Natal,RN,2025,3.1.8.A,Temporal,FALSE
 Região Metropolitana de Natal,RN,2025,3.1.8,Sim,FALSE
-Região Metropolitana de Natal,RN,2025,3.2.1.A,"87,290,045.00",FALSE
+Região Metropolitana de Natal,RN,2025,3.2.1.A,87290045.000000000000000000,TRUE
 Região Metropolitana de Natal,RN,2025,3.2.1.B,NR,FALSE
-Região Metropolitana de Natal,RN,2025,3.2.1.C,"15,000.00",FALSE
+Região Metropolitana de Natal,RN,2025,3.2.1.C,15000.000000000000000000,TRUE
 Região Metropolitana de Natal,RN,2025,3.2.1.D,NR,FALSE
 Região Metropolitana de Natal,RN,2025,3.3.1.B,0.010000000000000000,TRUE
 Região Metropolitana de Natal,RN,2025,3.3.1.E,0.040000000000000001,TRUE
@@ -8493,7 +8493,7 @@ Região Metropolitana Carbonífera,SC,2025,3.1.1.H,5.099999999999999645,TRUE
 Região Metropolitana Carbonífera,SC,2025,3.1.1.I,450.000000000000000000,TRUE
 Região Metropolitana Carbonífera,SC,2025,3.1.1.J,May-23,FALSE
 Região Metropolitana Carbonífera,SC,2025,3.1.8,Não,FALSE
-Região Metropolitana Carbonífera,SC,2025,3.2.1.A,"15,204,000.00",FALSE
+Região Metropolitana Carbonífera,SC,2025,3.2.1.A,15204000.000000000000000000,TRUE
 Região Metropolitana Carbonífera,SC,2025,3.2.1.B,NR,FALSE
 Região Metropolitana Carbonífera,SC,2025,3.2.1.C,NR,FALSE
 Região Metropolitana Carbonífera,SC,2025,3.2.1.D,NR,FALSE
@@ -8701,7 +8701,7 @@ Região Metropolitana da Foz do Rio Itajaí,SC,2025,3.1.1.H,7.299999999999999822
 Região Metropolitana da Foz do Rio Itajaí,SC,2025,3.1.1.I,6.500000000000000000,TRUE
 Região Metropolitana da Foz do Rio Itajaí,SC,2025,3.1.1.J,May-23,FALSE
 Região Metropolitana da Foz do Rio Itajaí,SC,2025,3.1.8,Não,FALSE
-Região Metropolitana da Foz do Rio Itajaí,SC,2025,3.2.1.A,"12,080,125.00",FALSE
+Região Metropolitana da Foz do Rio Itajaí,SC,2025,3.2.1.A,12080125.000000000000000000,TRUE
 Região Metropolitana da Foz do Rio Itajaí,SC,2025,3.2.1.B,NR,FALSE
 Região Metropolitana da Foz do Rio Itajaí,SC,2025,3.2.1.C,NR,FALSE
 Região Metropolitana da Foz do Rio Itajaí,SC,2025,3.2.1.D,NR,FALSE
@@ -8889,7 +8889,7 @@ Região Metropolitana de Chapecó,SC,2025,3.1.1.H,18.649999999999998579,TRUE
 Região Metropolitana de Chapecó,SC,2025,3.1.1.I,NR,FALSE
 Região Metropolitana de Chapecó,SC,2025,3.1.1.J,May-23,FALSE
 Região Metropolitana de Chapecó,SC,2025,3.1.8,Não,FALSE
-Região Metropolitana de Chapecó,SC,2025,3.2.1.A,"6,158,951.00",FALSE
+Região Metropolitana de Chapecó,SC,2025,3.2.1.A,6158951.000000000000000000,TRUE
 Região Metropolitana de Chapecó,SC,2025,3.2.1.B,NR,FALSE
 Região Metropolitana de Chapecó,SC,2025,3.2.1.C,NR,FALSE
 Região Metropolitana de Chapecó,SC,2025,3.2.1.D,NR,FALSE
@@ -9095,7 +9095,7 @@ Região Metropolitana de Florianópolis,SC,2025,3.1.1.H,8.650000000000000355,TRU
 Região Metropolitana de Florianópolis,SC,2025,3.1.1.I,8.650000000000000355,TRUE
 Região Metropolitana de Florianópolis,SC,2025,3.1.1.J,Dec-24,FALSE
 Região Metropolitana de Florianópolis,SC,2025,3.1.8,Não,FALSE
-Região Metropolitana de Florianópolis,SC,2025,3.2.1.A,"131,169,541.00",FALSE
+Região Metropolitana de Florianópolis,SC,2025,3.2.1.A,131169541.000000000000000000,TRUE
 Região Metropolitana de Florianópolis,SC,2025,3.2.1.B,NR,FALSE
 Região Metropolitana de Florianópolis,SC,2025,3.2.1.C,NR,FALSE
 Região Metropolitana de Florianópolis,SC,2025,3.2.1.D,NR,FALSE
@@ -9285,7 +9285,7 @@ Região Metropolitana de Lages,SC,2025,3.1.1.H,33.950000000000002842,TRUE
 Região Metropolitana de Lages,SC,2025,3.1.1.I,NR,FALSE
 Região Metropolitana de Lages,SC,2025,3.1.1.J,May-23,FALSE
 Região Metropolitana de Lages,SC,2025,3.1.8,Não,FALSE
-Região Metropolitana de Lages,SC,2025,3.2.1.A,"925,214.44",FALSE
+Região Metropolitana de Lages,SC,2025,3.2.1.A,925214.439999999944120646,TRUE
 Região Metropolitana de Lages,SC,2025,3.2.1.B,NR,FALSE
 Região Metropolitana de Lages,SC,2025,3.2.1.C,NR,FALSE
 Região Metropolitana de Lages,SC,2025,3.2.1.D,NR,FALSE
@@ -9480,7 +9480,7 @@ Região Metropolitana de Tubarão,SC,2025,3.1.1.H,15.800000000000000711,TRUE
 Região Metropolitana de Tubarão,SC,2025,3.1.1.I,13.710000000000000853,TRUE
 Região Metropolitana de Tubarão,SC,2025,3.1.1.J,May-23,FALSE
 Região Metropolitana de Tubarão,SC,2025,3.1.8,Não,FALSE
-Região Metropolitana de Tubarão,SC,2025,3.2.1.A,"4,767,598.25",FALSE
+Região Metropolitana de Tubarão,SC,2025,3.2.1.A,4767598.250000000000000000,TRUE
 Região Metropolitana de Tubarão,SC,2025,3.2.1.B,NR,FALSE
 Região Metropolitana de Tubarão,SC,2025,3.2.1.C,NR,FALSE
 Região Metropolitana de Tubarão,SC,2025,3.2.1.D,NR,FALSE
@@ -9684,7 +9684,7 @@ Região Metropolitana do Alto Vale do Itajaí,SC,2025,3.1.1.H,4.5999999999999996
 Região Metropolitana do Alto Vale do Itajaí,SC,2025,3.1.1.I,4.500000000000000000,TRUE
 Região Metropolitana do Alto Vale do Itajaí,SC,2025,3.1.1.J,May-23,FALSE
 Região Metropolitana do Alto Vale do Itajaí,SC,2025,3.1.8,Não,FALSE
-Região Metropolitana do Alto Vale do Itajaí,SC,2025,3.2.1.A,"2,758,358.85",FALSE
+Região Metropolitana do Alto Vale do Itajaí,SC,2025,3.2.1.A,2758358.850000000093132257,TRUE
 Região Metropolitana do Alto Vale do Itajaí,SC,2025,3.2.1.B,NR,FALSE
 Região Metropolitana do Alto Vale do Itajaí,SC,2025,3.2.1.C,NR,FALSE
 Região Metropolitana do Alto Vale do Itajaí,SC,2025,3.2.1.D,NR,FALSE
@@ -9888,7 +9888,7 @@ Região Metropolitana do Contestado,SC,2025,3.1.1.H,6.950000000000000178,TRUE
 Região Metropolitana do Contestado,SC,2025,3.1.1.I,6.099999999999999645,TRUE
 Região Metropolitana do Contestado,SC,2025,3.1.1.J,May-23,FALSE
 Região Metropolitana do Contestado,SC,2025,3.1.8,Não,FALSE
-Região Metropolitana do Contestado,SC,2025,3.2.1.A,"3,958,458.15",FALSE
+Região Metropolitana do Contestado,SC,2025,3.2.1.A,3958458.149999999906867743,TRUE
 Região Metropolitana do Contestado,SC,2025,3.2.1.B,NR,FALSE
 Região Metropolitana do Contestado,SC,2025,3.2.1.C,NR,FALSE
 Região Metropolitana do Contestado,SC,2025,3.2.1.D,NR,FALSE
@@ -10092,7 +10092,7 @@ Região Metropolitana do Extremo Oeste,SC,2025,3.1.1.H,8.349999999999999645,TRUE
 Região Metropolitana do Extremo Oeste,SC,2025,3.1.1.I,NR,FALSE
 Região Metropolitana do Extremo Oeste,SC,2025,3.1.1.J,May-23,FALSE
 Região Metropolitana do Extremo Oeste,SC,2025,3.1.8,Não,FALSE
-Região Metropolitana do Extremo Oeste,SC,2025,3.2.1.A,"30,720,567.00",FALSE
+Região Metropolitana do Extremo Oeste,SC,2025,3.2.1.A,30720567.000000000000000000,TRUE
 Região Metropolitana do Extremo Oeste,SC,2025,3.2.1.B,NR,FALSE
 Região Metropolitana do Extremo Oeste,SC,2025,3.2.1.C,NR,FALSE
 Região Metropolitana do Extremo Oeste,SC,2025,3.2.1.D,NR,FALSE
@@ -10296,7 +10296,7 @@ Região Metropolitana do Norte/Nordeste Catarinense,SC,2025,3.1.1.H,9.2500000000
 Região Metropolitana do Norte/Nordeste Catarinense,SC,2025,3.1.1.I,8.000000000000000000,TRUE
 Região Metropolitana do Norte/Nordeste Catarinense,SC,2025,3.1.1.J,May-23,FALSE
 Região Metropolitana do Norte/Nordeste Catarinense,SC,2025,3.1.8,Não,FALSE
-Região Metropolitana do Norte/Nordeste Catarinense,SC,2025,3.2.1.A,"8,402,574.00",FALSE
+Região Metropolitana do Norte/Nordeste Catarinense,SC,2025,3.2.1.A,8402574.000000000000000000,TRUE
 Região Metropolitana do Norte/Nordeste Catarinense,SC,2025,3.2.1.B,NR,FALSE
 Região Metropolitana do Norte/Nordeste Catarinense,SC,2025,3.2.1.C,NR,FALSE
 Região Metropolitana do Norte/Nordeste Catarinense,SC,2025,3.2.1.D,NR,FALSE
@@ -10500,7 +10500,7 @@ Região Metropolitana do Vale do Itajaí,SC,2025,3.1.1.H,8.750000000000000000,TR
 Região Metropolitana do Vale do Itajaí,SC,2025,3.1.1.I,8.599999999999999645,TRUE
 Região Metropolitana do Vale do Itajaí,SC,2025,3.1.1.J,May-23,FALSE
 Região Metropolitana do Vale do Itajaí,SC,2025,3.1.8,Não,FALSE
-Região Metropolitana do Vale do Itajaí,SC,2025,3.2.1.A,"6,621,458.70",FALSE
+Região Metropolitana do Vale do Itajaí,SC,2025,3.2.1.A,6621458.700000000186264515,TRUE
 Região Metropolitana do Vale do Itajaí,SC,2025,3.2.1.B,NR,FALSE
 Região Metropolitana do Vale do Itajaí,SC,2025,3.2.1.C,NR,FALSE
 Região Metropolitana do Vale do Itajaí,SC,2025,3.2.1.D,NR,FALSE
@@ -11212,9 +11212,9 @@ Região Metropolitana da Baixada Santista,SP,2025,3.1.5.B,5.150000000000000355,T
 Região Metropolitana da Baixada Santista,SP,2025,3.1.5.C,Jan-25,FALSE
 Região Metropolitana da Baixada Santista,SP,2025,3.1.8.A,Por Terminal de Integração,FALSE
 Região Metropolitana da Baixada Santista,SP,2025,3.1.8,Sim,FALSE
-Região Metropolitana da Baixada Santista,SP,2025,3.2.1.A,"22,821,733,563.00",FALSE
-Região Metropolitana da Baixada Santista,SP,2025,3.2.1.B,"35,852,185.37",FALSE
-Região Metropolitana da Baixada Santista,SP,2025,3.2.1.C,"49,468,617.88",FALSE
+Região Metropolitana da Baixada Santista,SP,2025,3.2.1.A,22821733563.000000000000000000,TRUE
+Região Metropolitana da Baixada Santista,SP,2025,3.2.1.B,35852185.369999997317790985,TRUE
+Região Metropolitana da Baixada Santista,SP,2025,3.2.1.C,49468617.880000002682209015,TRUE
 Região Metropolitana da Baixada Santista,SP,2025,3.2.1.D,NR,FALSE
 Região Metropolitana da Baixada Santista,SP,2025,3.2.5.A,NR,FALSE
 Região Metropolitana da Baixada Santista,SP,2025,3.2.5.B,NR,FALSE
@@ -11800,9 +11800,9 @@ Região Metropolitana de Campinas,SP,2025,3.1.1.H,6.400000000000000355,TRUE
 Região Metropolitana de Campinas,SP,2025,3.1.1.I,6.150000000000000355,TRUE
 Região Metropolitana de Campinas,SP,2025,3.1.1.J,Jan-25,FALSE
 Região Metropolitana de Campinas,SP,2025,3.1.8,Não,FALSE
-Região Metropolitana de Campinas,SP,2025,3.2.1.A,"150,758,322.19",FALSE
-Região Metropolitana de Campinas,SP,2025,3.2.1.B,"1,852,021.20",FALSE
-Região Metropolitana de Campinas,SP,2025,3.2.1.C,"10,515,268.74",FALSE
+Região Metropolitana de Campinas,SP,2025,3.2.1.A,150758322.189999997615814209,TRUE
+Região Metropolitana de Campinas,SP,2025,3.2.1.B,1852021.199999999953433871,TRUE
+Região Metropolitana de Campinas,SP,2025,3.2.1.C,10515268.740000000223517418,TRUE
 Região Metropolitana de Campinas,SP,2025,3.2.1.D,NR,FALSE
 Região Metropolitana de Campinas,SP,2025,3.3.1.B,0.038599999999999988,TRUE
 Região Metropolitana de Campinas,SP,2025,3.3.1.E,0.020000000000000000,TRUE
@@ -12266,9 +12266,9 @@ Região Metropolitana de Sorocaba,SP,2025,3.1.1.I,4.950000000000000178,TRUE
 Região Metropolitana de Sorocaba,SP,2025,3.1.1.J,Jul-25,FALSE
 Região Metropolitana de Sorocaba,SP,2025,3.1.8.A,Por Terminal de Integração,FALSE
 Região Metropolitana de Sorocaba,SP,2025,3.1.8,Sim,FALSE
-Região Metropolitana de Sorocaba,SP,2025,3.2.1.A,"50,014,240.80",FALSE
-Região Metropolitana de Sorocaba,SP,2025,3.2.1.B,"4,765,731.80",FALSE
-Região Metropolitana de Sorocaba,SP,2025,3.2.1.C,"17,280,289.93",FALSE
+Região Metropolitana de Sorocaba,SP,2025,3.2.1.A,50014240.799999997019767761,TRUE
+Região Metropolitana de Sorocaba,SP,2025,3.2.1.B,4765731.799999999813735485,TRUE
+Região Metropolitana de Sorocaba,SP,2025,3.2.1.C,17280289.929999999701976776,TRUE
 Região Metropolitana de Sorocaba,SP,2025,3.2.1.D,NR,FALSE
 Região Metropolitana de Sorocaba,SP,2025,3.3.1.B,0.038599999999999988,TRUE
 Região Metropolitana de Sorocaba,SP,2025,3.3.1.E,0.020000000000000000,TRUE
@@ -13501,20 +13501,20 @@ Região Metropolitana de São Paulo,SP,2025,3.1.7.B,5.000000000000000000,TRUE
 Região Metropolitana de São Paulo,SP,2025,3.1.7.C,Jan-25,FALSE
 Região Metropolitana de São Paulo,SP,2025,3.1.8.A,Temporal; Por Terminal de Integração,FALSE
 Região Metropolitana de São Paulo,SP,2025,3.1.8,Sim,FALSE
-Região Metropolitana de São Paulo,SP,2025,3.2.1.A,"1,997,768,735.10",FALSE
-Região Metropolitana de São Paulo,SP,2025,3.2.1.B,"136,661,333.77",FALSE
-Região Metropolitana de São Paulo,SP,2025,3.2.1.C,"836,200,377.43",FALSE
+Região Metropolitana de São Paulo,SP,2025,3.2.1.A,1997768735.099999904632568359,TRUE
+Região Metropolitana de São Paulo,SP,2025,3.2.1.B,136661333.770000010728836060,TRUE
+Região Metropolitana de São Paulo,SP,2025,3.2.1.C,836200377.429999947547912598,TRUE
 Região Metropolitana de São Paulo,SP,2025,3.2.1.D,NR,FALSE
-Região Metropolitana de São Paulo,SP,2025,3.2.2.A,"3,391,682,981.67",FALSE
-Região Metropolitana de São Paulo,SP,2025,3.2.2.B,"540,230,000.00",FALSE
+Região Metropolitana de São Paulo,SP,2025,3.2.2.A,3391682981.670000076293945312,TRUE
+Região Metropolitana de São Paulo,SP,2025,3.2.2.B,540230000.000000000000000000,TRUE
 Região Metropolitana de São Paulo,SP,2025,3.2.2.C,NR,FALSE
-Região Metropolitana de São Paulo,SP,2025,3.2.2.D,"390,715,000.00",FALSE
-Região Metropolitana de São Paulo,SP,2025,3.2.3.A,"1,331,186,664.51",FALSE
-Região Metropolitana de São Paulo,SP,2025,3.2.3.B,"260,794,734.00",FALSE
-Região Metropolitana de São Paulo,SP,2025,3.2.3.C,"876,529,143.14",FALSE
-Região Metropolitana de São Paulo,SP,2025,3.2.3.D,"68,166,694.93",FALSE
+Região Metropolitana de São Paulo,SP,2025,3.2.2.D,390715000.000000000000000000,TRUE
+Região Metropolitana de São Paulo,SP,2025,3.2.3.A,1331186664.509999990463256836,TRUE
+Região Metropolitana de São Paulo,SP,2025,3.2.3.B,260794734.000000000000000000,TRUE
+Região Metropolitana de São Paulo,SP,2025,3.2.3.C,876529143.139999985694885254,TRUE
+Região Metropolitana de São Paulo,SP,2025,3.2.3.D,68166694.930000007152557373,TRUE
 Região Metropolitana de São Paulo,SP,2025,3.2.6.A,NR,FALSE
-Região Metropolitana de São Paulo,SP,2025,3.2.6.B,"22,519,000.00",FALSE
+Região Metropolitana de São Paulo,SP,2025,3.2.6.B,22519000.000000000000000000,TRUE
 Região Metropolitana de São Paulo,SP,2025,3.2.6.C,NR,FALSE
 Região Metropolitana de São Paulo,SP,2025,3.2.6.D,NR,FALSE
 Região Metropolitana de São Paulo,SP,2025,3.3.1.B,0.038599999999999988,TRUE
@@ -14216,10 +14216,10 @@ Região Metropolitana do Vale do Paraíba e Litoral Norte,SP,2025,3.1.1.H,5.5499
 Região Metropolitana do Vale do Paraíba e Litoral Norte,SP,2025,3.1.1.I,5.349999999999999645,TRUE
 Região Metropolitana do Vale do Paraíba e Litoral Norte,SP,2025,3.1.1.J,Jan-25,FALSE
 Região Metropolitana do Vale do Paraíba e Litoral Norte,SP,2025,3.1.8,Não,FALSE
-Região Metropolitana do Vale do Paraíba e Litoral Norte,SP,2025,3.2.1.A,"82,199,849.21",FALSE
-Região Metropolitana do Vale do Paraíba e Litoral Norte,SP,2025,3.2.1.B,"82,199,849.21",FALSE
+Região Metropolitana do Vale do Paraíba e Litoral Norte,SP,2025,3.2.1.A,82199849.209999993443489075,TRUE
+Região Metropolitana do Vale do Paraíba e Litoral Norte,SP,2025,3.2.1.B,82199849.209999993443489075,TRUE
 Região Metropolitana do Vale do Paraíba e Litoral Norte,SP,2025,3.2.1.C,NR,FALSE
-Região Metropolitana do Vale do Paraíba e Litoral Norte,SP,2025,3.2.1.D,"1,141,573.95",FALSE
+Região Metropolitana do Vale do Paraíba e Litoral Norte,SP,2025,3.2.1.D,1141573.949999999953433871,TRUE
 Região Metropolitana do Vale do Paraíba e Litoral Norte,SP,2025,3.3.1.B,0.038599999999999988,TRUE
 Região Metropolitana do Vale do Paraíba e Litoral Norte,SP,2025,3.3.1.E,0.020000000000000000,TRUE
 Região Metropolitana do Vale do Paraíba e Litoral Norte,SP,2025,3.3.1.F,INSS sobre o Faturamento,FALSE

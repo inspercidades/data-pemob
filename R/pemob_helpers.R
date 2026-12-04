@@ -676,6 +676,8 @@ parse_pemob_response <- function(response) {
   grouped_thousands <- grepl("^[0-9]{1,3}(\\.[0-9]{3}){2,}$", number) |
     grepl("^[0-9]{1,3}(,[0-9]{3}){2,}$", number)
   grouped_decimal <- grepl("^[0-9]{1,3}(\\.[0-9]{3})+,[0-9]+$", number)
+  # The 2025 export writes "4,983,766.73": comma groups and a dot decimal.
+  grouped_decimal_us <- grepl("^[0-9]{1,3}(,[0-9]{3})+\\.[0-9]+$", number)
   scientific_number <- grepl(
     "^[+-]?[0-9]+[.,]?[0-9]*[eE][+-]?[0-9]+$",
     number
@@ -688,7 +690,11 @@ parse_pemob_response <- function(response) {
     !is_missing &
     !ambiguous_separator &
     !(has_currency & has_percent) &
-    (grouped_thousands | grouped_decimal | scientific_number | simple_number)) |
+    (grouped_thousands |
+      grouped_decimal |
+      grouped_decimal_us |
+      scientific_number |
+      simple_number)) |
     logical_response
 
   normalized_number <- number
@@ -701,6 +707,11 @@ parse_pemob_response <- function(response) {
     "\\.",
     "",
     normalized_number[grouped_decimal]
+  )
+  normalized_number[grouped_decimal_us] <- gsub(
+    ",",
+    "",
+    normalized_number[grouped_decimal_us]
   )
   normalized_number[grepl(",", normalized_number) & parseable] <- sub(
     ",",

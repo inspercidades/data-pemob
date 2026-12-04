@@ -3100,7 +3100,7 @@ code_muni,name_city,abbrev_state,year,code_indicator,value,is_number
 2905701,Camaçari,BA,2025,9.1.1,Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Diferenciação de pavimento para redução de velocidade dos automóveis; Dispositivos eletrônicos para controle de velocidade,FALSE
 2905701,Camaçari,BA,2025,9.1.2,94.00000000000000000,TRUE
 2905701,Camaçari,BA,2025,9.1.3,NR,FALSE
-2905701,Camaçari,BA,2025,9.1.4,"2,364,222.10",FALSE
+2905701,Camaçari,BA,2025,9.1.4,2364222.10000000009313226,TRUE
 2905701,Camaçari,BA,2025,10.1.1,Secretaria municipal exclusiva,FALSE
 2905701,Camaçari,BA,2025,11.1.1,Operação por delegação,FALSE
 2905701,Camaçari,BA,2025,11.1.2,Concessão,FALSE
@@ -4190,9 +4190,9 @@ Tarifa inteira nos distritos de Bonfim de Feira, Jaguará e Tiquaruçú",FALSE
 2910800,Feira de Santana,BA,2025,3.1.1.C,Jan-25,FALSE
 2910800,Feira de Santana,BA,2025,3.1.2,Não,FALSE
 2910800,Feira de Santana,BA,2025,3.1.3,Por Terminal de Integração; Temporal,FALSE
-2910800,Feira de Santana,BA,2025,3.2.1.A,"62,032,061.98",FALSE
-2910800,Feira de Santana,BA,2025,3.2.1.B,"2,969,348.58",FALSE
-2910800,Feira de Santana,BA,2025,3.2.1.C,"54,599,960.51",FALSE
+2910800,Feira de Santana,BA,2025,3.2.1.A,62032061.97999999672174454,TRUE
+2910800,Feira de Santana,BA,2025,3.2.1.B,2969348.58000000007450581,TRUE
+2910800,Feira de Santana,BA,2025,3.2.1.C,54599960.50999999791383743,TRUE
 2910800,Feira de Santana,BA,2025,3.2.1.D,NR,FALSE
 2910800,Feira de Santana,BA,2025,3.2.1.E,NR,FALSE
 2910800,Feira de Santana,BA,2025,3.2.2.A,NR,FALSE
@@ -6233,7 +6233,7 @@ Tarifa inteira nos distritos de Bonfim de Feira, Jaguará e Tiquaruçú",FALSE
 2927408,Salvador,BA,2025,5.2.1.B,0.05000000000000000,TRUE
 2927408,Salvador,BA,2025,5.2.1.C,0.05000000000000000,TRUE
 2927408,Salvador,BA,2025,5.2.1,15587.00000000000000000,TRUE
-2927408,Salvador,BA,2025,5.2.2.A,"15,371,850.29",FALSE
+2927408,Salvador,BA,2025,5.2.2.A,15371850.28999999910593033,TRUE
 2927408,Salvador,BA,2025,5.2.2,Sim,FALSE
 2927408,Salvador,BA,2025,5.3.1,Controle de uso e operação da infraestrutura viária destinad à circulação e operação do transporte de cargas; Convênios para o transporte coletivo urbano internacional; Convênio ou instrumento equivalente para combate ao transporte ilegal de passageiros,FALSE
 2927408,Salvador,BA,2025,7.1.1.B,0.04000000000000000,TRUE
@@ -7285,8 +7285,8 @@ Tarifa inteira nos distritos de Bonfim de Feira, Jaguará e Tiquaruçú",FALSE
 2933307,Vitória da Conquista,BA,2025,3.1.1.C,Oct-18,FALSE
 2933307,Vitória da Conquista,BA,2025,3.1.2,Não,FALSE
 2933307,Vitória da Conquista,BA,2025,3.1.3,Temporal,FALSE
-2933307,Vitória da Conquista,BA,2025,3.2.1.A,"50,749,968.50",FALSE
-2933307,Vitória da Conquista,BA,2025,3.2.1.B,"95,219,298.19",FALSE
+2933307,Vitória da Conquista,BA,2025,3.2.1.A,50749968.50000000000000000,TRUE
+2933307,Vitória da Conquista,BA,2025,3.2.1.B,95219298.18999999761581421,TRUE
 2933307,Vitória da Conquista,BA,2025,3.2.1.C,NR,FALSE
 2933307,Vitória da Conquista,BA,2025,3.2.1.D,NR,FALSE
 2933307,Vitória da Conquista,BA,2025,3.2.1.E,NR,FALSE
@@ -7343,7 +7343,7 @@ Tarifa inteira nos distritos de Bonfim de Feira, Jaguará e Tiquaruçú",FALSE
 2933307,Vitória da Conquista,BA,2025,5.2.1.B,0.03830000000000000,TRUE
 2933307,Vitória da Conquista,BA,2025,5.2.1.C,0.00000000000000000,TRUE
 2933307,Vitória da Conquista,BA,2025,5.2.1,2355.00000000000000000,TRUE
-2933307,Vitória da Conquista,BA,2025,5.2.2.A,"2,470,000.00",FALSE
+2933307,Vitória da Conquista,BA,2025,5.2.2.A,2470000.00000000000000000,TRUE
 2933307,Vitória da Conquista,BA,2025,5.2.2,Sim,FALSE
 2933307,Vitória da Conquista,BA,2025,5.3.1,Convênio ou instrumento equivalente para combate ao transporte ilegal de passageiros,FALSE
 2933307,Vitória da Conquista,BA,2025,7.1.1,Não,FALSE
@@ -7356,7 +7356,7 @@ Tarifa inteira nos distritos de Bonfim de Feira, Jaguará e Tiquaruçú",FALSE
 2933307,Vitória da Conquista,BA,2025,9.1.1,"Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Dispositivos eletrônicos para controle de velocidade; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas",FALSE
 2933307,Vitória da Conquista,BA,2025,9.1.2,74.00000000000000000,TRUE
 2933307,Vitória da Conquista,BA,2025,9.1.3,11.00000000000000000,TRUE
-2933307,Vitória da Conquista,BA,2025,9.1.4,"7,687,373.00",FALSE
+2933307,Vitória da Conquista,BA,2025,9.1.4,7687373.00000000000000000,TRUE
 2933307,Vitória da Conquista,BA,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 2933307,Vitória da Conquista,BA,2025,11.1.1,Operação por delegação,FALSE
 2933307,Vitória da Conquista,BA,2025,11.1.2,Concessão,FALSE
@@ -7930,7 +7930,7 @@ Tarifa inteira nos distritos de Bonfim de Feira, Jaguará e Tiquaruçú",FALSE
 2303709,Caucaia,CE,2025,9.1.1,"Dispositivos eletrônicos para controle de velocidade; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas",FALSE
 2303709,Caucaia,CE,2025,9.1.2,85.00000000000000000,TRUE
 2303709,Caucaia,CE,2025,9.1.3,32.00000000000000000,TRUE
-2303709,Caucaia,CE,2025,9.1.4,"12,422,013.56",FALSE
+2303709,Caucaia,CE,2025,9.1.4,12422013.56000000052154064,TRUE
 2303709,Caucaia,CE,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 2303709,Caucaia,CE,2025,11.1.1,Operação por delegação,FALSE
 2303709,Caucaia,CE,2025,11.1.2,Concessão,FALSE
@@ -9962,7 +9962,7 @@ Linhas de tarifa reduzida",FALSE
 2307304,Juazeiro do Norte,CE,2025,1.5.2.B,30.00000000000000000,TRUE
 2307304,Juazeiro do Norte,CE,2025,1.6.1.A,0.00000000000000000,TRUE
 2307304,Juazeiro do Norte,CE,2025,1.6.1.B,0.00000000000000000,TRUE
-2307304,Juazeiro do Norte,CE,2025,1.6.1.C,"1,907.1",FALSE
+2307304,Juazeiro do Norte,CE,2025,1.6.1.C,1907.09999999999990905,TRUE
 2307304,Juazeiro do Norte,CE,2025,1.6.1.D,0.00000000000000000,TRUE
 2307304,Juazeiro do Norte,CE,2025,1.6.1.E,0.00000000000000000,TRUE
 2307304,Juazeiro do Norte,CE,2025,1.6.1.F,0.00000000000000000,TRUE
@@ -10003,7 +10003,7 @@ Linhas de tarifa reduzida",FALSE
 2307304,Juazeiro do Norte,CE,2025,3.1.2.A,"VLT, cujas tarifas são R$ 1,00 e R$ 0,50 (inteira e meia), além do intermunicipal de ônibus e micro-ônibus (vans) com tarifas de R$ 4,40 e R$ 2,20 (inteira e meia) para o município mais próximo (Crato).",FALSE
 2307304,Juazeiro do Norte,CE,2025,3.1.2,Sim,FALSE
 2307304,Juazeiro do Norte,CE,2025,3.1.3,Temporal,FALSE
-2307304,Juazeiro do Norte,CE,2025,3.2.1.A,"4,734,957.00",FALSE
+2307304,Juazeiro do Norte,CE,2025,3.2.1.A,4734957.00000000000000000,TRUE
 2307304,Juazeiro do Norte,CE,2025,3.2.1.B,NR,FALSE
 2307304,Juazeiro do Norte,CE,2025,3.2.1.C,NR,FALSE
 2307304,Juazeiro do Norte,CE,2025,3.2.1.D,NR,FALSE
@@ -10102,7 +10102,7 @@ Linhas de tarifa reduzida",FALSE
 2307304,Juazeiro do Norte,CE,2025,9.1.1,"Dispositivos eletrônicos para controle de velocidade; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento",FALSE
 2307304,Juazeiro do Norte,CE,2025,9.1.2,93.00000000000000000,TRUE
 2307304,Juazeiro do Norte,CE,2025,9.1.3,24.00000000000000000,TRUE
-2307304,Juazeiro do Norte,CE,2025,9.1.4,"6,871,895.09",FALSE
+2307304,Juazeiro do Norte,CE,2025,9.1.4,6871895.08999999985098839,TRUE
 2307304,Juazeiro do Norte,CE,2025,10.1.1,Setor subordinado à outra secretaria,FALSE
 2307304,Juazeiro do Norte,CE,2025,11.1.1,Operação por delegação,FALSE
 2307304,Juazeiro do Norte,CE,2025,11.1.2,Concessão,FALSE
@@ -12342,7 +12342,7 @@ Estudante",FALSE
 3201308,Cariacica,ES,2025,5.2.1.B,0.05000000000000000,TRUE
 3201308,Cariacica,ES,2025,5.2.1.C,0.02000000000000000,TRUE
 3201308,Cariacica,ES,2025,5.2.1,1360.00000000000000000,TRUE
-3201308,Cariacica,ES,2025,5.2.2.A,"7,249,288.16",FALSE
+3201308,Cariacica,ES,2025,5.2.2.A,7249288.16000000014901161,TRUE
 3201308,Cariacica,ES,2025,5.2.2,Sim,FALSE
 3201308,Cariacica,ES,2025,5.3.1,Convênio ou instrumento equivalente para combate ao transporte ilegal de passageiros,FALSE
 3201308,Cariacica,ES,2025,7.1.1.B,0.16000000000000000,TRUE
@@ -13164,7 +13164,7 @@ Está inserido no PDUI como Zona de Interesse Metropolitano Macrozona de Mobilid
 3205002,Serra,ES,2025,5.2.1.B,0.04350000000000000,TRUE
 3205002,Serra,ES,2025,5.2.1.C,NR,FALSE
 3205002,Serra,ES,2025,5.2.1,2090.00000000000000000,TRUE
-3205002,Serra,ES,2025,5.2.2.A,"1,075,422.72",FALSE
+3205002,Serra,ES,2025,5.2.2.A,1075422.71999999997206032,TRUE
 3205002,Serra,ES,2025,5.2.2,Sim,FALSE
 3205002,Serra,ES,2025,5.3.1,Controle de uso e operação da infraestrutura viária destinad à circulação e operação do transporte de cargas,FALSE
 3205002,Serra,ES,2025,7.1.1,Não,FALSE
@@ -13188,7 +13188,7 @@ Está inserido no PDUI como Zona de Interesse Metropolitano Macrozona de Mobilid
 3205002,Serra,ES,2025,9.1.1,"Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Dispositivos eletrônicos para controle de velocidade",FALSE
 3205002,Serra,ES,2025,9.1.2,52.00000000000000000,TRUE
 3205002,Serra,ES,2025,9.1.3,NR,FALSE
-3205002,Serra,ES,2025,9.1.4,"3,257,000.00",FALSE
+3205002,Serra,ES,2025,9.1.4,3257000.00000000000000000,TRUE
 3205002,Serra,ES,2025,10.1.1,Setor subordinado à outra secretaria,FALSE
 3205002,Serra,ES,2025,11.1.1,Operação por delegação,FALSE
 3205002,Serra,ES,2025,11.1.2,Concessão,FALSE
@@ -13906,7 +13906,7 @@ Está inserido no PDUI como Zona de Interesse Metropolitano Macrozona de Mobilid
 3205200,Vila Velha,ES,2025,1.5.2.B,200.00000000000000000,TRUE
 3205200,Vila Velha,ES,2025,1.6.1.A,0.34999999999999998,TRUE
 3205200,Vila Velha,ES,2025,1.6.1.B,3.00000000000000000,TRUE
-3205200,Vila Velha,ES,2025,1.6.1.C,"2,600.0",FALSE
+3205200,Vila Velha,ES,2025,1.6.1.C,2600.00000000000000000,TRUE
 3205200,Vila Velha,ES,2025,1.6.1.D,NR,FALSE
 3205200,Vila Velha,ES,2025,1.6.1.E,NR,FALSE
 3205200,Vila Velha,ES,2025,1.6.1.F,1.69999999999999996,TRUE
@@ -13946,7 +13946,7 @@ Está inserido no PDUI como Zona de Interesse Metropolitano Macrozona de Mobilid
 3205200,Vila Velha,ES,2025,3.1.1.C,Jan-25,FALSE
 3205200,Vila Velha,ES,2025,3.1.2,Não,FALSE
 3205200,Vila Velha,ES,2025,3.1.3,Por Terminal de Integração,FALSE
-3205200,Vila Velha,ES,2025,3.2.1.A,"20,864,245.30",FALSE
+3205200,Vila Velha,ES,2025,3.2.1.A,20864245.30000000074505806,TRUE
 3205200,Vila Velha,ES,2025,3.2.1.B,NR,FALSE
 3205200,Vila Velha,ES,2025,3.2.1.C,NR,FALSE
 3205200,Vila Velha,ES,2025,3.2.1.D,NR,FALSE
@@ -14004,7 +14004,7 @@ Está inserido no PDUI como Zona de Interesse Metropolitano Macrozona de Mobilid
 3205200,Vila Velha,ES,2025,5.2.1.B,0.05000000000000000,TRUE
 3205200,Vila Velha,ES,2025,5.2.1.C,0.00000000000000000,TRUE
 3205200,Vila Velha,ES,2025,5.2.1,3987.00000000000000000,TRUE
-3205200,Vila Velha,ES,2025,5.2.2.A,"1,006,926.84",FALSE
+3205200,Vila Velha,ES,2025,5.2.2.A,1006926.83999999996740371,TRUE
 3205200,Vila Velha,ES,2025,5.2.2,Sim,FALSE
 3205200,Vila Velha,ES,2025,5.3.1,Controle de uso e operação da infraestrutura viária destinad à circulação e operação do transporte de cargas,FALSE
 3205200,Vila Velha,ES,2025,7.1.1,Não,FALSE
@@ -14028,7 +14028,7 @@ Está inserido no PDUI como Zona de Interesse Metropolitano Macrozona de Mobilid
 3205200,Vila Velha,ES,2025,9.1.1,"Dispositivos eletrônicos para controle de velocidade; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Diferenciação de pavimento para redução de velocidade dos automóveis; Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas",FALSE
 3205200,Vila Velha,ES,2025,9.1.2,350.00000000000000000,TRUE
 3205200,Vila Velha,ES,2025,9.1.3,NR,FALSE
-3205200,Vila Velha,ES,2025,9.1.4,"7,520,865.73",FALSE
+3205200,Vila Velha,ES,2025,9.1.4,7520865.73000000044703484,TRUE
 3205200,Vila Velha,ES,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 3205200,Vila Velha,ES,2025,11.1.1,Operação por delegação,FALSE
 3205200,Vila Velha,ES,2025,11.1.2,Concessão,FALSE
@@ -14323,7 +14323,7 @@ Está inserido no PDUI como Zona de Interesse Metropolitano Macrozona de Mobilid
 3205309,Vitória,ES,2025,5.2.1.B,0.05000000000000000,TRUE
 3205309,Vitória,ES,2025,5.2.1.C,0.02000000000000000,TRUE
 3205309,Vitória,ES,2025,5.2.1,NR,FALSE
-3205309,Vitória,ES,2025,5.2.2.A,"8,423,523.45",FALSE
+3205309,Vitória,ES,2025,5.2.2.A,8423523.44999999925494194,TRUE
 3205309,Vitória,ES,2025,5.2.2,Sim,FALSE
 3205309,Vitória,ES,2025,5.3.1,Controle de uso e operação da infraestrutura viária destinad à circulação e operação do transporte de cargas; Convênio ou instrumento equivalente para combate ao transporte ilegal de passageiros,FALSE
 3205309,Vitória,ES,2025,7.1.1.B,NR,FALSE
@@ -14346,7 +14346,7 @@ Está inserido no PDUI como Zona de Interesse Metropolitano Macrozona de Mobilid
 3205309,Vitória,ES,2025,9.1.1,"Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Estabelecimento de limite de velocidade de 30 km/h (Zona 30)",FALSE
 3205309,Vitória,ES,2025,9.1.2,NR,FALSE
 3205309,Vitória,ES,2025,9.1.3,NR,FALSE
-3205309,Vitória,ES,2025,9.1.4,"5,540,000.00",FALSE
+3205309,Vitória,ES,2025,9.1.4,5540000.00000000000000000,TRUE
 3205309,Vitória,ES,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 3205309,Vitória,ES,2025,11.1.1,Não existe transporte público coletivo regulamentado,FALSE
 3205309,Vitória,ES,2025,11.4.1.A,Mototáxi,FALSE
@@ -16357,7 +16357,7 @@ Está inserido no PDUI como Zona de Interesse Metropolitano Macrozona de Mobilid
 5201405,Aparecida de Goiânia,GO,2025,9.1.1,"Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Dispositivos eletrônicos para controle de velocidade; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas",FALSE
 5201405,Aparecida de Goiânia,GO,2025,9.1.2,40.00000000000000000,TRUE
 5201405,Aparecida de Goiânia,GO,2025,9.1.3,80.00000000000000000,TRUE
-5201405,Aparecida de Goiânia,GO,2025,9.1.4,"14,173,236.50",FALSE
+5201405,Aparecida de Goiânia,GO,2025,9.1.4,14173236.50000000000000000,TRUE
 5201405,Aparecida de Goiânia,GO,2025,10.1.1,Secretaria municipal exclusiva,FALSE
 5201405,Aparecida de Goiânia,GO,2025,11.1.1,Operação por delegação,FALSE
 5201405,Aparecida de Goiânia,GO,2025,11.1.2,Concessão,FALSE
@@ -18554,7 +18554,7 @@ Está inserido no PDUI como Zona de Interesse Metropolitano Macrozona de Mobilid
 2111300,São Luís,MA,2025,1.5.2.B,88.00000000000000000,TRUE
 2111300,São Luís,MA,2025,1.6.1.A,0.50000000000000000,TRUE
 2111300,São Luís,MA,2025,1.6.1.B,0.00000000000000000,TRUE
-2111300,São Luís,MA,2025,1.6.1.C,"1,500.0",FALSE
+2111300,São Luís,MA,2025,1.6.1.C,1500.00000000000000000,TRUE
 2111300,São Luís,MA,2025,1.6.1.D,0.00000000000000000,TRUE
 2111300,São Luís,MA,2025,1.6.1.E,0.00000000000000000,TRUE
 2111300,São Luís,MA,2025,1.6.1.F,12.00000000000000000,TRUE
@@ -19517,7 +19517,7 @@ Serviço executivo",FALSE
 3106200,Belo Horizonte,MG,2025,1.5.2.B,1203.00000000000000000,TRUE
 3106200,Belo Horizonte,MG,2025,1.6.1.A,43.86999999999999744,TRUE
 3106200,Belo Horizonte,MG,2025,1.6.1.B,8.18999999999999950,TRUE
-3106200,Belo Horizonte,MG,2025,1.6.1.C,"9,831.0",FALSE
+3106200,Belo Horizonte,MG,2025,1.6.1.C,9831.00000000000000000,TRUE
 3106200,Belo Horizonte,MG,2025,1.6.1.D,23.00000000000000000,TRUE
 3106200,Belo Horizonte,MG,2025,1.6.1.E,19.00000000000000000,TRUE
 3106200,Belo Horizonte,MG,2025,1.6.1.F,72.29999999999999716,TRUE
@@ -19563,11 +19563,11 @@ Serviço executivo",FALSE
 3106200,Belo Horizonte,MG,2025,3.1.2.A,"Vilas e Favelas - R$0,00 ; Suplementar - R$5,50 e R$5,25",FALSE
 3106200,Belo Horizonte,MG,2025,3.1.2,Sim,FALSE
 3106200,Belo Horizonte,MG,2025,3.1.3,Temporal; Por Terminal de Integração; Por número de integrações,FALSE
-3106200,Belo Horizonte,MG,2025,3.2.1.A,"914,395,145.22",FALSE
+3106200,Belo Horizonte,MG,2025,3.2.1.A,914395145.22000002861022949,TRUE
 3106200,Belo Horizonte,MG,2025,3.2.1.B,NR,FALSE
 3106200,Belo Horizonte,MG,2025,3.2.1.C,NR,FALSE
-3106200,Belo Horizonte,MG,2025,3.2.1.D,"11,939,736.71",FALSE
-3106200,Belo Horizonte,MG,2025,3.2.1.E,"11,100,406.19",FALSE
+3106200,Belo Horizonte,MG,2025,3.2.1.D,11939736.71000000089406967,TRUE
+3106200,Belo Horizonte,MG,2025,3.2.1.E,11100406.18999999947845936,TRUE
 3106200,Belo Horizonte,MG,2025,3.2.2.A,NR,FALSE
 3106200,Belo Horizonte,MG,2025,3.2.2.B,NR,FALSE
 3106200,Belo Horizonte,MG,2025,3.2.2.C,NR,FALSE
@@ -19653,7 +19653,7 @@ Serviço executivo",FALSE
 3106200,Belo Horizonte,MG,2025,5.2.1.B,0.00100000000000000,TRUE
 3106200,Belo Horizonte,MG,2025,5.2.1.C,0.00000000000000000,TRUE
 3106200,Belo Horizonte,MG,2025,5.2.1,1307.00000000000000000,TRUE
-3106200,Belo Horizonte,MG,2025,5.2.2.A,"35,913,468.00",FALSE
+3106200,Belo Horizonte,MG,2025,5.2.2.A,35913468.00000000000000000,TRUE
 3106200,Belo Horizonte,MG,2025,5.2.2,Sim,FALSE
 3106200,Belo Horizonte,MG,2025,5.3.1,Controle de uso e operação da infraestrutura viária destinad à circulação e operação do transporte de cargas; Convênio ou instrumento equivalente para combate ao transporte ilegal de passageiros; Monitoramento e controle de emissões dos gases de efeito estufa e poluentes locais dos modos de transporte motorizadosodos,FALSE
 3106200,Belo Horizonte,MG,2025,7.1.1,Não,FALSE
@@ -19677,7 +19677,7 @@ Serviço executivo",FALSE
 3106200,Belo Horizonte,MG,2025,9.1.1,"Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Diferenciação de pavimento para redução de velocidade dos automóveis; Dispositivos eletrônicos para controle de velocidade",FALSE
 3106200,Belo Horizonte,MG,2025,9.1.2,456.00000000000000000,TRUE
 3106200,Belo Horizonte,MG,2025,9.1.3,131.00000000000000000,TRUE
-3106200,Belo Horizonte,MG,2025,9.1.4,"176,315,971.00",FALSE
+3106200,Belo Horizonte,MG,2025,9.1.4,176315971.00000000000000000,TRUE
 3106200,Belo Horizonte,MG,2025,10.1.1,Secretaria municipal exclusiva; Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 3106200,Belo Horizonte,MG,2025,11.1.1,Operação por delegação,FALSE
 3106200,Belo Horizonte,MG,2025,11.1.2,Concessão; Permissão,FALSE
@@ -23226,7 +23226,7 @@ Integração",FALSE
 3154606,Ribeirão das Neves,MG,2025,9.1.1,"Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Dispositivos eletrônicos para controle de velocidade",FALSE
 3154606,Ribeirão das Neves,MG,2025,9.1.2,27.00000000000000000,TRUE
 3154606,Ribeirão das Neves,MG,2025,9.1.3,38.00000000000000000,TRUE
-3154606,Ribeirão das Neves,MG,2025,9.1.4,"16,000,000.00",FALSE
+3154606,Ribeirão das Neves,MG,2025,9.1.4,16000000.00000000000000000,TRUE
 3154606,Ribeirão das Neves,MG,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 3154606,Ribeirão das Neves,MG,2025,11.1.1,Operação por delegação,FALSE
 3154606,Ribeirão das Neves,MG,2025,11.1.2,Concessão,FALSE
@@ -24219,9 +24219,9 @@ http://www.uberlandia.mg.gov.br/uploads/cms_b_arquivos/17533.pdf",FALSE
 3170206,Uberlândia,MG,2025,3.1.1.C,Aug-25,FALSE
 3170206,Uberlândia,MG,2025,3.1.2,Não,FALSE
 3170206,Uberlândia,MG,2025,3.1.3,Por Terminal de Integração,FALSE
-3170206,Uberlândia,MG,2025,3.2.1.A,"154,118,335.50",FALSE
+3170206,Uberlândia,MG,2025,3.2.1.A,154118335.50000000000000000,TRUE
 3170206,Uberlândia,MG,2025,3.2.1.B,NR,FALSE
-3170206,Uberlândia,MG,2025,3.2.1.C,"92,331,139.46",FALSE
+3170206,Uberlândia,MG,2025,3.2.1.C,92331139.45999999344348907,TRUE
 3170206,Uberlândia,MG,2025,3.2.1.D,NR,FALSE
 3170206,Uberlândia,MG,2025,3.2.1.E,NR,FALSE
 3170206,Uberlândia,MG,2025,3.2.2.E,NR,FALSE
@@ -24287,7 +24287,7 @@ http://www.uberlandia.mg.gov.br/uploads/cms_b_arquivos/17533.pdf",FALSE
 3170206,Uberlândia,MG,2025,5.2.1.B,0.05000000000000000,TRUE
 3170206,Uberlândia,MG,2025,5.2.1.C,0.00000000000000000,TRUE
 3170206,Uberlândia,MG,2025,5.2.1,3500.00000000000000000,TRUE
-3170206,Uberlândia,MG,2025,5.2.2.A,"241,000.00",FALSE
+3170206,Uberlândia,MG,2025,5.2.2.A,241000.00000000000000000,TRUE
 3170206,Uberlândia,MG,2025,5.2.2,Sim,FALSE
 3170206,Uberlândia,MG,2025,5.3.1,NR,FALSE
 3170206,Uberlândia,MG,2025,7.1.1.B,0.01000000000000000,TRUE
@@ -24313,7 +24313,7 @@ http://www.uberlandia.mg.gov.br/uploads/cms_b_arquivos/17533.pdf",FALSE
 3170206,Uberlândia,MG,2025,9.1.1,"Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Dispositivos eletrônicos para controle de velocidade",FALSE
 3170206,Uberlândia,MG,2025,9.1.2,110.00000000000000000,TRUE
 3170206,Uberlândia,MG,2025,9.1.3,41.00000000000000000,TRUE
-3170206,Uberlândia,MG,2025,9.1.4,"37,200,000.00",FALSE
+3170206,Uberlândia,MG,2025,9.1.4,37200000.00000000000000000,TRUE
 3170206,Uberlândia,MG,2025,10.1.1,Secretaria municipal exclusiva,FALSE
 3170206,Uberlândia,MG,2025,11.1.1,Operação direta,FALSE
 3170206,Uberlândia,MG,2025,11.4.1,Não,FALSE
@@ -25581,11 +25581,11 @@ http://www.uberlandia.mg.gov.br/uploads/cms_b_arquivos/17533.pdf",FALSE
 5002704,Campo Grande,MS,2025,3.1.1.C,Jan-25,FALSE
 5002704,Campo Grande,MS,2025,3.1.2,Não,FALSE
 5002704,Campo Grande,MS,2025,3.1.3,Por Terminal de Integração; Temporal,FALSE
-5002704,Campo Grande,MS,2025,3.2.1.A,"163,091,105.05",FALSE
+5002704,Campo Grande,MS,2025,3.2.1.A,163091105.05000001192092896,TRUE
 5002704,Campo Grande,MS,2025,3.2.1.B,NR,FALSE
-5002704,Campo Grande,MS,2025,3.2.1.C,"32,229,461.65",FALSE
+5002704,Campo Grande,MS,2025,3.2.1.C,32229461.64999999850988388,TRUE
 5002704,Campo Grande,MS,2025,3.2.1.D,NR,FALSE
-5002704,Campo Grande,MS,2025,3.2.1.E,"324,621.80",FALSE
+5002704,Campo Grande,MS,2025,3.2.1.E,324621.79999999998835847,TRUE
 5002704,Campo Grande,MS,2025,3.2.2.D,NR,FALSE
 5002704,Campo Grande,MS,2025,3.2.2.E,NR,FALSE
 5002704,Campo Grande,MS,2025,3.3.1.A,ISS; Taxa de Gerenciamento; PIS; Cofins,FALSE
@@ -25671,7 +25671,7 @@ http://www.uberlandia.mg.gov.br/uploads/cms_b_arquivos/17533.pdf",FALSE
 5002704,Campo Grande,MS,2025,9.1.1,"Diferenciação de pavimento para redução de velocidade dos automóveis; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Dispositivos eletrônicos para controle de velocidade",FALSE
 5002704,Campo Grande,MS,2025,9.1.2,88.00000000000000000,TRUE
 5002704,Campo Grande,MS,2025,9.1.3,211.00000000000000000,TRUE
-5002704,Campo Grande,MS,2025,9.1.4,"46,275,432.58",FALSE
+5002704,Campo Grande,MS,2025,9.1.4,46275432.57999999821186066,TRUE
 5002704,Campo Grande,MS,2025,10.1.1,Órgão da administração indireta,FALSE
 5002704,Campo Grande,MS,2025,11.1.1,Operação por delegação,FALSE
 5002704,Campo Grande,MS,2025,11.1.2,Concessão,FALSE
@@ -27278,7 +27278,7 @@ http://www.uberlandia.mg.gov.br/uploads/cms_b_arquivos/17533.pdf",FALSE
 1501402,Belém,PA,2025,1.5.2.B,38.00000000000000000,TRUE
 1501402,Belém,PA,2025,1.6.1.A,1.69999999999999996,TRUE
 1501402,Belém,PA,2025,1.6.1.B,NR,FALSE
-1501402,Belém,PA,2025,1.6.1.C,"6,500.0",FALSE
+1501402,Belém,PA,2025,1.6.1.C,6500.00000000000000000,TRUE
 1501402,Belém,PA,2025,1.6.1.D,20.00000000000000000,TRUE
 1501402,Belém,PA,2025,1.6.1.E,NR,FALSE
 1501402,Belém,PA,2025,1.6.1.F,5.50000000000000000,TRUE
@@ -27322,7 +27322,7 @@ http://www.uberlandia.mg.gov.br/uploads/cms_b_arquivos/17533.pdf",FALSE
 1501402,Belém,PA,2025,3.1.2.A,"TRANSPORTE COLETIVO SEMI URBANO R$7,40",FALSE
 1501402,Belém,PA,2025,3.1.2,Sim,FALSE
 1501402,Belém,PA,2025,3.1.3,Temporal; Por Terminal de Integração,FALSE
-1501402,Belém,PA,2025,3.2.1.A,"497,099,616.00",FALSE
+1501402,Belém,PA,2025,3.2.1.A,497099616.00000000000000000,TRUE
 1501402,Belém,PA,2025,3.2.1.B,NR,FALSE
 1501402,Belém,PA,2025,3.2.1.C,NR,FALSE
 1501402,Belém,PA,2025,3.2.1.D,NR,FALSE
@@ -27436,7 +27436,7 @@ http://www.uberlandia.mg.gov.br/uploads/cms_b_arquivos/17533.pdf",FALSE
 1501402,Belém,PA,2025,9.1.1,"Dispositivos eletrônicos para controle de velocidade; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas",FALSE
 1501402,Belém,PA,2025,9.1.2,140.00000000000000000,TRUE
 1501402,Belém,PA,2025,9.1.3,80.00000000000000000,TRUE
-1501402,Belém,PA,2025,9.1.4,"4,983,766.73",FALSE
+1501402,Belém,PA,2025,9.1.4,4983766.73000000044703484,TRUE
 1501402,Belém,PA,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 1501402,Belém,PA,2025,11.1.1,Operação direta,FALSE
 1501402,Belém,PA,2025,11.4.1.A,Vans,FALSE
@@ -29841,9 +29841,9 @@ Táxi",FALSE
 2504009,Campina Grande,PB,2025,3.1.1.C,Jan-25,FALSE
 2504009,Campina Grande,PB,2025,3.1.2,Não,FALSE
 2504009,Campina Grande,PB,2025,3.1.3,Temporal,FALSE
-2504009,Campina Grande,PB,2025,3.2.1.A,"351,738.82",FALSE
-2504009,Campina Grande,PB,2025,3.2.1.B,"60,754.62",FALSE
-2504009,Campina Grande,PB,2025,3.2.1.C,"28,195.66",FALSE
+2504009,Campina Grande,PB,2025,3.2.1.A,351738.82000000000698492,TRUE
+2504009,Campina Grande,PB,2025,3.2.1.B,60754.62000000000261934,TRUE
+2504009,Campina Grande,PB,2025,3.2.1.C,28195.65999999999985448,TRUE
 2504009,Campina Grande,PB,2025,3.2.1.D,0.00000000000000000,TRUE
 2504009,Campina Grande,PB,2025,3.2.1.E,0.00000000000000000,TRUE
 2504009,Campina Grande,PB,2025,3.2.2.A,NR,FALSE
@@ -31043,7 +31043,7 @@ Estudante",FALSE
 2507507,João Pessoa,PB,2025,9.1.1,"Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Diferenciação de pavimento para redução de velocidade dos automóveis; Dispositivos eletrônicos para controle de velocidade",FALSE
 2507507,João Pessoa,PB,2025,9.1.2,178.00000000000000000,TRUE
 2507507,João Pessoa,PB,2025,9.1.3,85.00000000000000000,TRUE
-2507507,João Pessoa,PB,2025,9.1.4,"33,398,017.53",FALSE
+2507507,João Pessoa,PB,2025,9.1.4,33398017.53000000119209290,TRUE
 2507507,João Pessoa,PB,2025,10.1.1,Órgão da administração indireta,FALSE
 2507507,João Pessoa,PB,2025,11.1.1,Operação por delegação,FALSE
 2507507,João Pessoa,PB,2025,11.1.2,Concessão; Permissão,FALSE
@@ -32043,7 +32043,7 @@ Estudante",FALSE
 2604106,Caruaru,PE,2025,3.1.1.C,Sep-23,FALSE
 2604106,Caruaru,PE,2025,3.1.2,Não,FALSE
 2604106,Caruaru,PE,2025,3.1.3,Temporal,FALSE
-2604106,Caruaru,PE,2025,3.2.1.A,"24,324,309.60",FALSE
+2604106,Caruaru,PE,2025,3.2.1.A,24324309.60000000149011612,TRUE
 2604106,Caruaru,PE,2025,3.2.1.B,NR,FALSE
 2604106,Caruaru,PE,2025,3.2.1.C,NR,FALSE
 2604106,Caruaru,PE,2025,3.2.1.D,NR,FALSE
@@ -32134,7 +32134,7 @@ Estudante",FALSE
 2604106,Caruaru,PE,2025,9.1.1,"Dispositivos eletrônicos para controle de velocidade; Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento",FALSE
 2604106,Caruaru,PE,2025,9.1.2,41.00000000000000000,TRUE
 2604106,Caruaru,PE,2025,9.1.3,19.00000000000000000,TRUE
-2604106,Caruaru,PE,2025,9.1.4,"8,684,456.77",FALSE
+2604106,Caruaru,PE,2025,9.1.4,8684456.76999999955296516,TRUE
 2604106,Caruaru,PE,2025,10.1.1,Órgão da administração indireta,FALSE
 2604106,Caruaru,PE,2025,11.1.1,Operação por delegação,FALSE
 2604106,Caruaru,PE,2025,11.1.2,Concessão,FALSE
@@ -33403,7 +33403,7 @@ Estudante",FALSE
 2607901,Jaboatão dos Guararapes,PE,2025,9.1.1,"Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento",FALSE
 2607901,Jaboatão dos Guararapes,PE,2025,9.1.2,115.00000000000000000,TRUE
 2607901,Jaboatão dos Guararapes,PE,2025,9.1.3,NR,FALSE
-2607901,Jaboatão dos Guararapes,PE,2025,9.1.4,"3,873,295.83",FALSE
+2607901,Jaboatão dos Guararapes,PE,2025,9.1.4,3873295.83000000007450581,TRUE
 2607901,Jaboatão dos Guararapes,PE,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 2607901,Jaboatão dos Guararapes,PE,2025,11.1.1,Operação por delegação,FALSE
 2607901,Jaboatão dos Guararapes,PE,2025,11.1.2,Permissão,FALSE
@@ -34541,12 +34541,12 @@ Estudante",FALSE
 2611101,Petrolina,PE,2025,3.1.1.C,Jan-23,FALSE
 2611101,Petrolina,PE,2025,3.1.2,Não,FALSE
 2611101,Petrolina,PE,2025,3.1.3,Temporal,FALSE
-2611101,Petrolina,PE,2025,3.2.1.A,"370,292.93",FALSE
+2611101,Petrolina,PE,2025,3.2.1.A,370292.92999999999301508,TRUE
 2611101,Petrolina,PE,2025,3.2.1.B,NR,FALSE
 2611101,Petrolina,PE,2025,3.2.1.C,NR,FALSE
 2611101,Petrolina,PE,2025,3.2.1.D,NR,FALSE
 2611101,Petrolina,PE,2025,3.2.1.E,NR,FALSE
-2611101,Petrolina,PE,2025,3.2.2.A,"970,878.00",FALSE
+2611101,Petrolina,PE,2025,3.2.2.A,970878.00000000000000000,TRUE
 2611101,Petrolina,PE,2025,3.2.2.B,NR,FALSE
 2611101,Petrolina,PE,2025,3.2.2.C,NR,FALSE
 2611101,Petrolina,PE,2025,3.2.2.D,NR,FALSE
@@ -34609,7 +34609,7 @@ Estudante",FALSE
 2611101,Petrolina,PE,2025,5.2.1.B,0.02000000000000000,TRUE
 2611101,Petrolina,PE,2025,5.2.1.C,0.00000000000000000,TRUE
 2611101,Petrolina,PE,2025,5.2.1,1528.00000000000000000,TRUE
-2611101,Petrolina,PE,2025,5.2.2.A,"1,293,228.75",FALSE
+2611101,Petrolina,PE,2025,5.2.2.A,1293228.75000000000000000,TRUE
 2611101,Petrolina,PE,2025,5.2.2,Sim,FALSE
 2611101,Petrolina,PE,2025,5.3.1,Convênio ou instrumento equivalente para combate ao transporte ilegal de passageiros,FALSE
 2611101,Petrolina,PE,2025,7.1.1,Não,FALSE
@@ -34622,7 +34622,7 @@ Estudante",FALSE
 2611101,Petrolina,PE,2025,9.1.1,"Diferenciação de pavimento para redução de velocidade dos automóveis; Dispositivos eletrônicos para controle de velocidade; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas",FALSE
 2611101,Petrolina,PE,2025,9.1.2,67.00000000000000000,TRUE
 2611101,Petrolina,PE,2025,9.1.3,42.00000000000000000,TRUE
-2611101,Petrolina,PE,2025,9.1.4,"10,935,151.00",FALSE
+2611101,Petrolina,PE,2025,9.1.4,10935151.00000000000000000,TRUE
 2611101,Petrolina,PE,2025,10.1.1,Órgão da administração indireta,FALSE
 2611101,Petrolina,PE,2025,11.1.1,Operação por delegação,FALSE
 2611101,Petrolina,PE,2025,11.1.2,Autorização; Concessão,FALSE
@@ -36027,12 +36027,12 @@ Serviço Opcional",FALSE
 2611606,Recife,PE,2025,3.1.2.A,"Linhas Anel G: R$ 2,90; Linhas Opcionais: R$ 5,55, R$ 8,30, R$ 14,80, R$ 21,56",FALSE
 2611606,Recife,PE,2025,3.1.2,Sim,FALSE
 2611606,Recife,PE,2025,3.1.3,Temporal,FALSE
-2611606,Recife,PE,2025,3.2.1.A,"898,397,669.40",FALSE
-2611606,Recife,PE,2025,3.2.1.B,"261,087,090.60",FALSE
+2611606,Recife,PE,2025,3.2.1.A,898397669.39999997615814209,TRUE
+2611606,Recife,PE,2025,3.2.1.B,261087090.59999999403953552,TRUE
 2611606,Recife,PE,2025,3.2.1.C,NR,FALSE
 2611606,Recife,PE,2025,3.2.1.D,NR,FALSE
 2611606,Recife,PE,2025,3.2.1.E,NR,FALSE
-2611606,Recife,PE,2025,3.2.2.A,"54,595,143.13",FALSE
+2611606,Recife,PE,2025,3.2.2.A,54595143.13000000268220901,TRUE
 2611606,Recife,PE,2025,3.2.2.B,NR,FALSE
 2611606,Recife,PE,2025,3.2.2.C,NR,FALSE
 2611606,Recife,PE,2025,3.2.2.D,NR,FALSE
@@ -36150,7 +36150,7 @@ Serviço Opcional",FALSE
 2611606,Recife,PE,2025,9.1.1,"Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Diferenciação de pavimento para redução de velocidade dos automóveis; Dispositivos eletrônicos para controle de velocidade; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento",FALSE
 2611606,Recife,PE,2025,9.1.2,491.00000000000000000,TRUE
 2611606,Recife,PE,2025,9.1.3,45.00000000000000000,TRUE
-2611606,Recife,PE,2025,9.1.4,"62,584,950.92",FALSE
+2611606,Recife,PE,2025,9.1.4,62584950.92000000178813934,TRUE
 2611606,Recife,PE,2025,10.1.1,Órgão da administração indireta,FALSE
 2611606,Recife,PE,2025,11.1.1,Operação por delegação,FALSE
 2611606,Recife,PE,2025,11.1.2,Permissão; Concessão,FALSE
@@ -36885,12 +36885,12 @@ Serviço Opcional",FALSE
 2211001,Teresina,PI,2025,3.1.1.C,Jan-20,FALSE
 2211001,Teresina,PI,2025,3.1.2,Não,FALSE
 2211001,Teresina,PI,2025,3.1.3,Por Terminal de Integração; Temporal; Por zona,FALSE
-2211001,Teresina,PI,2025,3.2.1.A,"250,946.44",FALSE
+2211001,Teresina,PI,2025,3.2.1.A,250946.44000000000232831,TRUE
 2211001,Teresina,PI,2025,3.2.1.B,NR,FALSE
 2211001,Teresina,PI,2025,3.2.1.C,NR,FALSE
 2211001,Teresina,PI,2025,3.2.1.D,NR,FALSE
 2211001,Teresina,PI,2025,3.2.1.E,NR,FALSE
-2211001,Teresina,PI,2025,3.2.2.A,"3,906,346.39",FALSE
+2211001,Teresina,PI,2025,3.2.2.A,3906346.39000000013038516,TRUE
 2211001,Teresina,PI,2025,3.2.2.B,NR,FALSE
 2211001,Teresina,PI,2025,3.2.2.C,NR,FALSE
 2211001,Teresina,PI,2025,3.2.2.D,NR,FALSE
@@ -37673,8 +37673,8 @@ Serviço Opcional",FALSE
 4104808,Cascavel,PR,2025,3.1.1.C,Aug-23,FALSE
 4104808,Cascavel,PR,2025,3.1.2,Não,FALSE
 4104808,Cascavel,PR,2025,3.1.3,Por Terminal de Integração; Temporal,FALSE
-4104808,Cascavel,PR,2025,3.2.1.A,"61,155,743.26",FALSE
-4104808,Cascavel,PR,2025,3.2.1.B,"2,340,483.96",FALSE
+4104808,Cascavel,PR,2025,3.2.1.A,61155743.25999999791383743,TRUE
+4104808,Cascavel,PR,2025,3.2.1.B,2340483.95999999996274710,TRUE
 4104808,Cascavel,PR,2025,3.2.1.C,NR,FALSE
 4104808,Cascavel,PR,2025,3.2.1.D,NR,FALSE
 4104808,Cascavel,PR,2025,3.2.1.E,NR,FALSE
@@ -37785,7 +37785,7 @@ Serviço Opcional",FALSE
 4104808,Cascavel,PR,2025,9.1.1,"Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Dispositivos eletrônicos para controle de velocidade",FALSE
 4104808,Cascavel,PR,2025,9.1.2,53.00000000000000000,TRUE
 4104808,Cascavel,PR,2025,9.1.3,52.00000000000000000,TRUE
-4104808,Cascavel,PR,2025,9.1.4,"27,283,266.48",FALSE
+4104808,Cascavel,PR,2025,9.1.4,27283266.48000000044703484,TRUE
 4104808,Cascavel,PR,2025,10.1.1,Órgão da administração indireta,FALSE
 4104808,Cascavel,PR,2025,11.1.1,Operação por delegação,FALSE
 4104808,Cascavel,PR,2025,11.1.2,Concessão,FALSE
@@ -38998,7 +38998,7 @@ Linha Turismo",FALSE
 4106902,Curitiba,PR,2025,1.5.2.B,625.00000000000000000,TRUE
 4106902,Curitiba,PR,2025,1.6.1.A,3.20000000000000018,TRUE
 4106902,Curitiba,PR,2025,1.6.1.B,13.00000000000000000,TRUE
-4106902,Curitiba,PR,2025,1.6.1.C,"9,078.0",FALSE
+4106902,Curitiba,PR,2025,1.6.1.C,9078.00000000000000000,TRUE
 4106902,Curitiba,PR,2025,1.6.1.D,81.09999999999999432,TRUE
 4106902,Curitiba,PR,2025,1.6.1.E,92.79999999999999716,TRUE
 4106902,Curitiba,PR,2025,1.6.1.F,22.50000000000000000,TRUE
@@ -39041,7 +39041,7 @@ Linha Turismo",FALSE
 4106902,Curitiba,PR,2025,3.1.2.A,"5,00: tarifa reduzida para algumas linhas em alguns horários; 3,00: meia tarifa para estudantes; 4,00: linha Novena",FALSE
 4106902,Curitiba,PR,2025,3.1.2,Sim,FALSE
 4106902,Curitiba,PR,2025,3.1.3,Por Terminal de Integração; Temporal,FALSE
-4106902,Curitiba,PR,2025,3.2.1.A,"822,186,182.32",FALSE
+4106902,Curitiba,PR,2025,3.2.1.A,822186182.32000005245208740,TRUE
 4106902,Curitiba,PR,2025,3.2.1.B,NR,FALSE
 4106902,Curitiba,PR,2025,3.2.1.C,NR,FALSE
 4106902,Curitiba,PR,2025,3.2.1.D,NR,FALSE
@@ -39122,7 +39122,7 @@ Linha Turismo",FALSE
 4106902,Curitiba,PR,2025,5.2.1.B,0.05750000000000000,TRUE
 4106902,Curitiba,PR,2025,5.2.1.C,0.02009999999999999,TRUE
 4106902,Curitiba,PR,2025,5.2.1,19241.00000000000000000,TRUE
-4106902,Curitiba,PR,2025,5.2.2.A,"40,071,172.65",FALSE
+4106902,Curitiba,PR,2025,5.2.2.A,40071172.64999999850988388,TRUE
 4106902,Curitiba,PR,2025,5.2.2,Sim,FALSE
 4106902,Curitiba,PR,2025,5.3.1,Controle de uso e operação da infraestrutura viária destinad à circulação e operação do transporte de cargas,FALSE
 4106902,Curitiba,PR,2025,7.1.1.B,0.00600000000000000,TRUE
@@ -39152,7 +39152,7 @@ Linha Turismo",FALSE
 4106902,Curitiba,PR,2025,9.1.1,"Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Diferenciação de pavimento para redução de velocidade dos automóveis; Dispositivos eletrônicos para controle de velocidade",FALSE
 4106902,Curitiba,PR,2025,9.1.2,278.00000000000000000,TRUE
 4106902,Curitiba,PR,2025,9.1.3,883.00000000000000000,TRUE
-4106902,Curitiba,PR,2025,9.1.4,"235,879,017.75",FALSE
+4106902,Curitiba,PR,2025,9.1.4,235879017.75000000000000000,TRUE
 4106902,Curitiba,PR,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas; Órgão da administração indireta,FALSE
 4106902,Curitiba,PR,2025,11.1.1,Operação por delegação,FALSE
 4106902,Curitiba,PR,2025,11.1.2,Concessão,FALSE
@@ -42667,7 +42667,7 @@ Passagem avulsa",FALSE
 4119905,Ponta Grossa,PR,2025,5.2.1.B,0.05000000000000000,TRUE
 4119905,Ponta Grossa,PR,2025,5.2.1.C,0.02000000000000000,TRUE
 4119905,Ponta Grossa,PR,2025,5.2.1,6000.00000000000000000,TRUE
-4119905,Ponta Grossa,PR,2025,5.2.2.A,"4,200,000.00",FALSE
+4119905,Ponta Grossa,PR,2025,5.2.2.A,4200000.00000000000000000,TRUE
 4119905,Ponta Grossa,PR,2025,5.2.2,Sim,FALSE
 4119905,Ponta Grossa,PR,2025,5.3.1,NR,FALSE
 4119905,Ponta Grossa,PR,2025,7.1.1,Não,FALSE
@@ -46293,8 +46293,8 @@ Passagem avulsa",FALSE
 3302403,Macaé,RJ,2025,3.1.1.C,Jul-25,FALSE
 3302403,Macaé,RJ,2025,3.1.2,Não,FALSE
 3302403,Macaé,RJ,2025,3.1.3,Por Terminal de Integração,FALSE
-3302403,Macaé,RJ,2025,3.2.1.A,"750,221.08",FALSE
-3302403,Macaé,RJ,2025,3.2.1.B,"128,597,528.50",FALSE
+3302403,Macaé,RJ,2025,3.2.1.A,750221.07999999995809048,TRUE
+3302403,Macaé,RJ,2025,3.2.1.B,128597528.50000000000000000,TRUE
 3302403,Macaé,RJ,2025,3.2.1.C,NR,FALSE
 3302403,Macaé,RJ,2025,3.2.1.D,NR,FALSE
 3302403,Macaé,RJ,2025,3.2.1.E,NR,FALSE
@@ -46388,7 +46388,7 @@ Passagem avulsa",FALSE
 3302403,Macaé,RJ,2025,9.1.1,"Dispositivos eletrônicos para controle de velocidade; Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Diferenciação de pavimento para redução de velocidade dos automóveis; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas",FALSE
 3302403,Macaé,RJ,2025,9.1.2,145.00000000000000000,TRUE
 3302403,Macaé,RJ,2025,9.1.3,23.00000000000000000,TRUE
-3302403,Macaé,RJ,2025,9.1.4,"5,546,955.82",FALSE
+3302403,Macaé,RJ,2025,9.1.4,5546955.82000000029802322,TRUE
 3302403,Macaé,RJ,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 3302403,Macaé,RJ,2025,11.1.1,Operação por delegação,FALSE
 3302403,Macaé,RJ,2025,11.1.2,Concessão,FALSE
@@ -47331,7 +47331,7 @@ Catamarã- Charitas",FALSE
 3303302,Niterói,RJ,2025,1.5.2.B,67.00000000000000000,TRUE
 3303302,Niterói,RJ,2025,1.6.1.A,0.34300000000000003,TRUE
 3303302,Niterói,RJ,2025,1.6.1.B,NR,FALSE
-3303302,Niterói,RJ,2025,1.6.1.C,"2,088.0",FALSE
+3303302,Niterói,RJ,2025,1.6.1.C,2088.00000000000000000,TRUE
 3303302,Niterói,RJ,2025,1.6.1.D,NR,FALSE
 3303302,Niterói,RJ,2025,1.6.1.E,16.00000000000000000,TRUE
 3303302,Niterói,RJ,2025,1.6.1.F,5.50000000000000000,TRUE
@@ -47369,7 +47369,7 @@ Catamarã- Charitas",FALSE
 3303302,Niterói,RJ,2025,3.1.1.C,Dec-24,FALSE
 3303302,Niterói,RJ,2025,3.1.2,Não,FALSE
 3303302,Niterói,RJ,2025,3.1.3,Temporal; Por número de integrações,FALSE
-3303302,Niterói,RJ,2025,3.2.1.A,"271,342,422.25",FALSE
+3303302,Niterói,RJ,2025,3.2.1.A,271342422.25000000000000000,TRUE
 3303302,Niterói,RJ,2025,3.2.1.B,NR,FALSE
 3303302,Niterói,RJ,2025,3.2.1.C,NR,FALSE
 3303302,Niterói,RJ,2025,3.2.1.D,NR,FALSE
@@ -48086,7 +48086,7 @@ Catamarã- Charitas",FALSE
 3303500,Nova Iguaçu,RJ,2025,3.1.1.C,Mar-25,FALSE
 3303500,Nova Iguaçu,RJ,2025,3.1.2,Não,FALSE
 3303500,Nova Iguaçu,RJ,2025,3.1.3,Não possui integração tarifária,FALSE
-3303500,Nova Iguaçu,RJ,2025,3.2.1.A,"154,093,876.75",FALSE
+3303500,Nova Iguaçu,RJ,2025,3.2.1.A,154093876.75000000000000000,TRUE
 3303500,Nova Iguaçu,RJ,2025,3.2.1.B,0.00000000000000000,TRUE
 3303500,Nova Iguaçu,RJ,2025,3.2.1.C,NR,FALSE
 3303500,Nova Iguaçu,RJ,2025,3.2.1.D,NR,FALSE
@@ -48162,7 +48162,7 @@ Catamarã- Charitas",FALSE
 3303500,Nova Iguaçu,RJ,2025,5.2.1.B,0.03000000000000000,TRUE
 3303500,Nova Iguaçu,RJ,2025,5.2.1.C,0.03000000000000000,TRUE
 3303500,Nova Iguaçu,RJ,2025,5.2.1,4000.00000000000000000,TRUE
-3303500,Nova Iguaçu,RJ,2025,5.2.2.A,"163,580.00",FALSE
+3303500,Nova Iguaçu,RJ,2025,5.2.2.A,163580.00000000000000000,TRUE
 3303500,Nova Iguaçu,RJ,2025,5.2.2,Sim,FALSE
 3303500,Nova Iguaçu,RJ,2025,5.3.1,NR,FALSE
 3303500,Nova Iguaçu,RJ,2025,7.1.1,Não,FALSE
@@ -49035,7 +49035,7 @@ Catamarã- Charitas",FALSE
 3303906,Petrópolis,RJ,2025,3.1.1.C,Jul-23,FALSE
 3303906,Petrópolis,RJ,2025,3.1.2,Não,FALSE
 3303906,Petrópolis,RJ,2025,3.1.3,Temporal; Por Terminal de Integração,FALSE
-3303906,Petrópolis,RJ,2025,3.2.1.A,"154,558,138.90",FALSE
+3303906,Petrópolis,RJ,2025,3.2.1.A,154558138.90000000596046448,TRUE
 3303906,Petrópolis,RJ,2025,3.2.1.B,NR,FALSE
 3303906,Petrópolis,RJ,2025,3.2.1.C,NR,FALSE
 3303906,Petrópolis,RJ,2025,3.2.1.D,NR,FALSE
@@ -49116,7 +49116,7 @@ Catamarã- Charitas",FALSE
 3303906,Petrópolis,RJ,2025,5.2.1.B,0.05700000000000000,TRUE
 3303906,Petrópolis,RJ,2025,5.2.1.C,0.00000000000000000,TRUE
 3303906,Petrópolis,RJ,2025,5.2.1,1794.00000000000000000,TRUE
-3303906,Petrópolis,RJ,2025,5.2.2.A,"7,678,184.63",FALSE
+3303906,Petrópolis,RJ,2025,5.2.2.A,7678184.62999999988824129,TRUE
 3303906,Petrópolis,RJ,2025,5.2.2,Sim,FALSE
 3303906,Petrópolis,RJ,2025,5.3.1,NR,FALSE
 3303906,Petrópolis,RJ,2025,7.1.1,Não,FALSE
@@ -49140,7 +49140,7 @@ Catamarã- Charitas",FALSE
 3303906,Petrópolis,RJ,2025,9.1.1,"Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas",FALSE
 3303906,Petrópolis,RJ,2025,9.1.2,46.00000000000000000,TRUE
 3303906,Petrópolis,RJ,2025,9.1.3,NR,FALSE
-3303906,Petrópolis,RJ,2025,9.1.4,"4,336,234.86",FALSE
+3303906,Petrópolis,RJ,2025,9.1.4,4336234.86000000033527613,TRUE
 3303906,Petrópolis,RJ,2025,10.1.1,Órgão da administração indireta,FALSE
 3303906,Petrópolis,RJ,2025,11.1.1,Operação por delegação,FALSE
 3303906,Petrópolis,RJ,2025,11.1.2,Concessão,FALSE
@@ -50528,7 +50528,7 @@ Catamarã- Charitas",FALSE
 3304557,Rio de Janeiro,RJ,2025,5.2.1.B,0.05350000000000000,TRUE
 3304557,Rio de Janeiro,RJ,2025,5.2.1.C,0.00000000000000000,TRUE
 3304557,Rio de Janeiro,RJ,2025,5.2.1,29051.00000000000000000,TRUE
-3304557,Rio de Janeiro,RJ,2025,5.2.2.A,"2,422,400.00",FALSE
+3304557,Rio de Janeiro,RJ,2025,5.2.2.A,2422400.00000000000000000,TRUE
 3304557,Rio de Janeiro,RJ,2025,5.2.2,Sim,FALSE
 3304557,Rio de Janeiro,RJ,2025,5.3.1,NR,FALSE
 3304557,Rio de Janeiro,RJ,2025,7.1.1,Não,FALSE
@@ -51715,7 +51715,7 @@ Catamarã- Charitas",FALSE
 3304904,São Gonçalo,RJ,2025,3.1.1.C,Jan-17,FALSE
 3304904,São Gonçalo,RJ,2025,3.1.2,Não,FALSE
 3304904,São Gonçalo,RJ,2025,3.1.3,Temporal,FALSE
-3304904,São Gonçalo,RJ,2025,3.2.1.A,"415,000.00",FALSE
+3304904,São Gonçalo,RJ,2025,3.2.1.A,415000.00000000000000000,TRUE
 3304904,São Gonçalo,RJ,2025,3.2.1.B,NR,FALSE
 3304904,São Gonçalo,RJ,2025,3.2.1.C,NR,FALSE
 3304904,São Gonçalo,RJ,2025,3.2.1.D,NR,FALSE
@@ -51813,7 +51813,7 @@ Catamarã- Charitas",FALSE
 3304904,São Gonçalo,RJ,2025,9.1.1,"Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas",FALSE
 3304904,São Gonçalo,RJ,2025,9.1.2,80.00000000000000000,TRUE
 3304904,São Gonçalo,RJ,2025,9.1.3,60.00000000000000000,TRUE
-3304904,São Gonçalo,RJ,2025,9.1.4,"4,200,000.00",FALSE
+3304904,São Gonçalo,RJ,2025,9.1.4,4200000.00000000000000000,TRUE
 3304904,São Gonçalo,RJ,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 3304904,São Gonçalo,RJ,2025,11.1.1,Operação por delegação,FALSE
 3304904,São Gonçalo,RJ,2025,11.1.2,Concessão,FALSE
@@ -52630,7 +52630,7 @@ Catamarã- Charitas",FALSE
 3305109,São João de Meriti,RJ,2025,9.1.1,"Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas",FALSE
 3305109,São João de Meriti,RJ,2025,9.1.2,16.00000000000000000,TRUE
 3305109,São João de Meriti,RJ,2025,9.1.3,NR,FALSE
-3305109,São João de Meriti,RJ,2025,9.1.4,"4,930,987.00",FALSE
+3305109,São João de Meriti,RJ,2025,9.1.4,4930987.00000000000000000,TRUE
 3305109,São João de Meriti,RJ,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas; Setor subordinado à chefia do executivo,FALSE
 3305109,São João de Meriti,RJ,2025,11.1.1,Operação por delegação,FALSE
 3305109,São João de Meriti,RJ,2025,11.1.2,Concessão,FALSE
@@ -53254,8 +53254,8 @@ Catamarã- Charitas",FALSE
 3306305,Volta Redonda,RJ,2025,3.1.2.A,"VR CARD, valor da tarifa R$ 3,80",FALSE
 3306305,Volta Redonda,RJ,2025,3.1.2,Sim,FALSE
 3306305,Volta Redonda,RJ,2025,3.1.3,Por número de integrações; Temporal,FALSE
-3306305,Volta Redonda,RJ,2025,3.2.1.A,"72,914,698.35",FALSE
-3306305,Volta Redonda,RJ,2025,3.2.1.B,"1,547,833.51",FALSE
+3306305,Volta Redonda,RJ,2025,3.2.1.A,72914698.34999999403953552,TRUE
+3306305,Volta Redonda,RJ,2025,3.2.1.B,1547833.51000000000931323,TRUE
 3306305,Volta Redonda,RJ,2025,3.2.1.C,NR,FALSE
 3306305,Volta Redonda,RJ,2025,3.2.1.D,NR,FALSE
 3306305,Volta Redonda,RJ,2025,3.2.1.E,NR,FALSE
@@ -53339,7 +53339,7 @@ Catamarã- Charitas",FALSE
 3306305,Volta Redonda,RJ,2025,9.1.1,"Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Estabelecimento de limite de velocidade de 30 km/h (Zona 30)",FALSE
 3306305,Volta Redonda,RJ,2025,9.1.2,100.00000000000000000,TRUE
 3306305,Volta Redonda,RJ,2025,9.1.3,NR,FALSE
-3306305,Volta Redonda,RJ,2025,9.1.4,"7,153,663.43",FALSE
+3306305,Volta Redonda,RJ,2025,9.1.4,7153663.42999999970197678,TRUE
 3306305,Volta Redonda,RJ,2025,10.1.1,Secretaria municipal exclusiva,FALSE
 3306305,Volta Redonda,RJ,2025,11.1.1,Operação por delegação,FALSE
 3306305,Volta Redonda,RJ,2025,11.1.2,Autorização,FALSE
@@ -54241,7 +54241,7 @@ Catamarã- Charitas",FALSE
 2408102,Natal,RN,2025,1.5.2.B,300.00000000000000000,TRUE
 2408102,Natal,RN,2025,1.6.1.A,0.43700000000000000,TRUE
 2408102,Natal,RN,2025,1.6.1.B,NR,FALSE
-2408102,Natal,RN,2025,1.6.1.C,"9,091.3",FALSE
+2408102,Natal,RN,2025,1.6.1.C,9091.29999999999927240,TRUE
 2408102,Natal,RN,2025,1.6.1.D,NR,FALSE
 2408102,Natal,RN,2025,1.6.1.E,NR,FALSE
 2408102,Natal,RN,2025,1.6.1.F,49.00000000000000000,TRUE
@@ -54383,7 +54383,7 @@ Catamarã- Charitas",FALSE
 2408102,Natal,RN,2025,9.1.1,"Dispositivos eletrônicos para controle de velocidade; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento",FALSE
 2408102,Natal,RN,2025,9.1.2,183.00000000000000000,TRUE
 2408102,Natal,RN,2025,9.1.3,NR,FALSE
-2408102,Natal,RN,2025,9.1.4,"41,154,000.00",FALSE
+2408102,Natal,RN,2025,9.1.4,41154000.00000000000000000,TRUE
 2408102,Natal,RN,2025,10.1.1,Secretaria municipal exclusiva,FALSE
 2408102,Natal,RN,2025,11.1.1,Operação por delegação,FALSE
 2408102,Natal,RN,2025,11.1.2,Autorização,FALSE
@@ -55234,7 +55234,7 @@ Catamarã- Charitas",FALSE
 2403251,Parnamirim,RN,2025,9.1.1,"Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas",FALSE
 2403251,Parnamirim,RN,2025,9.1.2,23.00000000000000000,TRUE
 2403251,Parnamirim,RN,2025,9.1.3,NR,FALSE
-2403251,Parnamirim,RN,2025,9.1.4,"1,971,911.18",FALSE
+2403251,Parnamirim,RN,2025,9.1.4,1971911.17999999993480742,TRUE
 2403251,Parnamirim,RN,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 2403251,Parnamirim,RN,2025,11.1.1,Operação direta,FALSE
 2403251,Parnamirim,RN,2025,11.4.1,Não,FALSE
@@ -57881,7 +57881,7 @@ Trensurb",FALSE
 4304606,Canoas,RS,2025,9.1.1,"Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento",FALSE
 4304606,Canoas,RS,2025,9.1.2,61.00000000000000000,TRUE
 4304606,Canoas,RS,2025,9.1.3,3.00000000000000000,TRUE
-4304606,Canoas,RS,2025,9.1.4,"8,090,981.82",FALSE
+4304606,Canoas,RS,2025,9.1.4,8090981.82000000029802322,TRUE
 4304606,Canoas,RS,2025,10.1.1,Secretaria municipal exclusiva,FALSE
 4304606,Canoas,RS,2025,11.1.1,Operação por delegação,FALSE
 4304606,Canoas,RS,2025,11.1.2,Concessão,FALSE
@@ -58643,7 +58643,7 @@ Circular Central",FALSE
 4305108,Caxias do Sul,RS,2025,1.5.2.B,NR,FALSE
 4305108,Caxias do Sul,RS,2025,1.6.1.A,0.00000000000000000,TRUE
 4305108,Caxias do Sul,RS,2025,1.6.1.B,0.00000000000000000,TRUE
-4305108,Caxias do Sul,RS,2025,1.6.1.C,"2,100.0",FALSE
+4305108,Caxias do Sul,RS,2025,1.6.1.C,2100.00000000000000000,TRUE
 4305108,Caxias do Sul,RS,2025,1.6.1.D,0.00000000000000000,TRUE
 4305108,Caxias do Sul,RS,2025,1.6.1.E,0.00000000000000000,TRUE
 4305108,Caxias do Sul,RS,2025,1.6.1.F,13.16999999999999993,TRUE
@@ -58791,7 +58791,7 @@ Circular Central",FALSE
 4305108,Caxias do Sul,RS,2025,5.2.1.B,0.05000000000000000,TRUE
 4305108,Caxias do Sul,RS,2025,5.2.1.C,0.00000000000000000,TRUE
 4305108,Caxias do Sul,RS,2025,5.2.1,3229.00000000000000000,TRUE
-4305108,Caxias do Sul,RS,2025,5.2.2.A,"12,397,841.15",FALSE
+4305108,Caxias do Sul,RS,2025,5.2.2.A,12397841.15000000037252903,TRUE
 4305108,Caxias do Sul,RS,2025,5.2.2,Sim,FALSE
 4305108,Caxias do Sul,RS,2025,5.3.1,NR,FALSE
 4305108,Caxias do Sul,RS,2025,7.1.1,Não,FALSE
@@ -59966,7 +59966,7 @@ Circular Central",FALSE
 4309209,Gravataí,RS,2025,3.1.2.A,"MIDI R$10,00",FALSE
 4309209,Gravataí,RS,2025,3.1.2,Sim,FALSE
 4309209,Gravataí,RS,2025,3.1.3,Temporal,FALSE
-4309209,Gravataí,RS,2025,3.2.1.A,"15,181,929.00",FALSE
+4309209,Gravataí,RS,2025,3.2.1.A,15181929.00000000000000000,TRUE
 4309209,Gravataí,RS,2025,3.2.1.B,NR,FALSE
 4309209,Gravataí,RS,2025,3.2.1.C,NR,FALSE
 4309209,Gravataí,RS,2025,3.2.1.D,NR,FALSE
@@ -60026,7 +60026,7 @@ Circular Central",FALSE
 4309209,Gravataí,RS,2025,5.2.1.B,0.05000000000000000,TRUE
 4309209,Gravataí,RS,2025,5.2.1.C,NR,FALSE
 4309209,Gravataí,RS,2025,5.2.1,921.00000000000000000,TRUE
-4309209,Gravataí,RS,2025,5.2.2.A,"1,913,376.50",FALSE
+4309209,Gravataí,RS,2025,5.2.2.A,1913376.50000000000000000,TRUE
 4309209,Gravataí,RS,2025,5.2.2,Sim,FALSE
 4309209,Gravataí,RS,2025,5.3.1,NR,FALSE
 4309209,Gravataí,RS,2025,7.1.1,Não,FALSE
@@ -60040,7 +60040,7 @@ Circular Central",FALSE
 4309209,Gravataí,RS,2025,9.1.1,"Diferenciação de pavimento para redução de velocidade dos automóveis; Dispositivos eletrônicos para controle de velocidade; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas",FALSE
 4309209,Gravataí,RS,2025,9.1.2,39.00000000000000000,TRUE
 4309209,Gravataí,RS,2025,9.1.3,18.00000000000000000,TRUE
-4309209,Gravataí,RS,2025,9.1.4,"3,172,744.35",FALSE
+4309209,Gravataí,RS,2025,9.1.4,3172744.35000000009313226,TRUE
 4309209,Gravataí,RS,2025,10.1.1,Secretaria municipal exclusiva,FALSE
 4309209,Gravataí,RS,2025,11.1.1,Operação por delegação,FALSE
 4309209,Gravataí,RS,2025,11.1.2,Concessão,FALSE
@@ -61901,9 +61901,9 @@ Seletivo",FALSE
 4314902,Porto Alegre,RS,2025,3.1.1.C,Mar-25,FALSE
 4314902,Porto Alegre,RS,2025,3.1.2,Não,FALSE
 4314902,Porto Alegre,RS,2025,3.1.3,Por número de integrações; Temporal,FALSE
-4314902,Porto Alegre,RS,2025,3.2.1.A,"558,263,416.00",FALSE
+4314902,Porto Alegre,RS,2025,3.2.1.A,558263416.00000000000000000,TRUE
 4314902,Porto Alegre,RS,2025,3.2.1.B,NR,FALSE
-4314902,Porto Alegre,RS,2025,3.2.1.C,"196,745,444.82",FALSE
+4314902,Porto Alegre,RS,2025,3.2.1.C,196745444.81999999284744263,TRUE
 4314902,Porto Alegre,RS,2025,3.2.1.D,NR,FALSE
 4314902,Porto Alegre,RS,2025,3.2.1.E,NR,FALSE
 4314902,Porto Alegre,RS,2025,3.2.2.A,NR,FALSE
@@ -61994,7 +61994,7 @@ Seletivo",FALSE
 4314902,Porto Alegre,RS,2025,5.2.1.B,0.05000000000000000,TRUE
 4314902,Porto Alegre,RS,2025,5.2.1.C,NR,FALSE
 4314902,Porto Alegre,RS,2025,5.2.1,7384.00000000000000000,TRUE
-4314902,Porto Alegre,RS,2025,5.2.2.A,"1,881,105.86",FALSE
+4314902,Porto Alegre,RS,2025,5.2.2.A,1881105.86000000010244548,TRUE
 4314902,Porto Alegre,RS,2025,5.2.2,Sim,FALSE
 4314902,Porto Alegre,RS,2025,5.3.1,Controle de uso e operação da infraestrutura viária destinad à circulação e operação do transporte de cargas,FALSE
 4314902,Porto Alegre,RS,2025,7.1.1.B,0.00100000000000000,TRUE
@@ -62024,7 +62024,7 @@ Seletivo",FALSE
 4314902,Porto Alegre,RS,2025,9.1.1,"Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Dispositivos eletrônicos para controle de velocidade",FALSE
 4314902,Porto Alegre,RS,2025,9.1.2,488.00000000000000000,TRUE
 4314902,Porto Alegre,RS,2025,9.1.3,90.00000000000000000,TRUE
-4314902,Porto Alegre,RS,2025,9.1.4,"51,508,216.14",FALSE
+4314902,Porto Alegre,RS,2025,9.1.4,51508216.14000000059604645,TRUE
 4314902,Porto Alegre,RS,2025,10.1.1,Órgão da administração indireta; Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 4314902,Porto Alegre,RS,2025,11.1.1,Operação direta; Operação por delegação,FALSE
 4314902,Porto Alegre,RS,2025,11.1.2,Concessão,FALSE
@@ -63218,7 +63218,7 @@ Seletivo",FALSE
 4316907,Santa Maria,RS,2025,1.5.2.B,380.00000000000000000,TRUE
 4316907,Santa Maria,RS,2025,1.6.1.A,0.17999999999999999,TRUE
 4316907,Santa Maria,RS,2025,1.6.1.B,1.00000000000000000,TRUE
-4316907,Santa Maria,RS,2025,1.6.1.C,"1,489.0",FALSE
+4316907,Santa Maria,RS,2025,1.6.1.C,1489.00000000000000000,TRUE
 4316907,Santa Maria,RS,2025,1.6.1.D,NR,FALSE
 4316907,Santa Maria,RS,2025,1.6.1.E,3.00000000000000000,TRUE
 4316907,Santa Maria,RS,2025,1.6.1.F,3.00000000000000000,TRUE
@@ -63353,7 +63353,7 @@ Seletivo",FALSE
 4316907,Santa Maria,RS,2025,5.2.1.B,0.05000000000000000,TRUE
 4316907,Santa Maria,RS,2025,5.2.1.C,0.03000000000000000,TRUE
 4316907,Santa Maria,RS,2025,5.2.1,1725.00000000000000000,TRUE
-4316907,Santa Maria,RS,2025,5.2.2.A,"744,283.22",FALSE
+4316907,Santa Maria,RS,2025,5.2.2.A,744283.21999999997206032,TRUE
 4316907,Santa Maria,RS,2025,5.2.2,Sim,FALSE
 4316907,Santa Maria,RS,2025,5.3.1,Monitoramento e controle de emissões dos gases de efeito estufa e poluentes locais dos modos de transporte motorizadosodos,FALSE
 4316907,Santa Maria,RS,2025,7.1.1,Não,FALSE
@@ -63366,7 +63366,7 @@ Seletivo",FALSE
 4316907,Santa Maria,RS,2025,9.1.1,"Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Dispositivos eletrônicos para controle de velocidade",FALSE
 4316907,Santa Maria,RS,2025,9.1.2,32.00000000000000000,TRUE
 4316907,Santa Maria,RS,2025,9.1.3,15.00000000000000000,TRUE
-4316907,Santa Maria,RS,2025,9.1.4,"5,931,118.86",FALSE
+4316907,Santa Maria,RS,2025,9.1.4,5931118.86000000033527613,TRUE
 4316907,Santa Maria,RS,2025,10.1.1,Setor subordinado à outra secretaria,FALSE
 4316907,Santa Maria,RS,2025,11.1.1,Operação por delegação,FALSE
 4316907,Santa Maria,RS,2025,11.1.2,Concessão,FALSE
@@ -64927,7 +64927,7 @@ https://leismunicipais.com.br/a/sc/b/blumenau/decreto/2018/1175/11748/decreto-n-
 4202404,Blumenau,SC,2025,5.2.1.B,0.03000000000000000,TRUE
 4202404,Blumenau,SC,2025,5.2.1.C,0.00000000000000000,TRUE
 4202404,Blumenau,SC,2025,5.2.1,2420.00000000000000000,TRUE
-4202404,Blumenau,SC,2025,5.2.2.A,"5,011,584.21",FALSE
+4202404,Blumenau,SC,2025,5.2.2.A,5011584.20999999996274710,TRUE
 4202404,Blumenau,SC,2025,5.2.2,Sim,FALSE
 4202404,Blumenau,SC,2025,5.3.1,NR,FALSE
 4202404,Blumenau,SC,2025,7.1.1,Não,FALSE
@@ -64951,7 +64951,7 @@ https://leismunicipais.com.br/a/sc/b/blumenau/decreto/2018/1175/11748/decreto-n-
 4202404,Blumenau,SC,2025,9.1.1,"Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Dispositivos eletrônicos para controle de velocidade; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento",FALSE
 4202404,Blumenau,SC,2025,9.1.2,123.00000000000000000,TRUE
 4202404,Blumenau,SC,2025,9.1.3,43.00000000000000000,TRUE
-4202404,Blumenau,SC,2025,9.1.4,"20,681,610.55",FALSE
+4202404,Blumenau,SC,2025,9.1.4,20681610.55000000074505806,TRUE
 4202404,Blumenau,SC,2025,10.1.1,Setor subordinado à outra secretaria,FALSE
 4202404,Blumenau,SC,2025,11.1.1,Operação por delegação,FALSE
 4202404,Blumenau,SC,2025,11.1.2,Concessão,FALSE
@@ -65701,7 +65701,7 @@ https://leismunicipais.com.br/a/sc/b/blumenau/decreto/2018/1175/11748/decreto-n-
 4204202,Chapecó,SC,2025,5.2.1.B,0.05000000000000000,TRUE
 4204202,Chapecó,SC,2025,5.2.1.C,0.00000000000000000,TRUE
 4204202,Chapecó,SC,2025,5.2.1,5500.00000000000000000,TRUE
-4204202,Chapecó,SC,2025,5.2.2.A,"3,080,807.00",FALSE
+4204202,Chapecó,SC,2025,5.2.2.A,3080807.00000000000000000,TRUE
 4204202,Chapecó,SC,2025,5.2.2,Sim,FALSE
 4204202,Chapecó,SC,2025,5.3.1,NR,FALSE
 4204202,Chapecó,SC,2025,7.1.1,Não,FALSE
@@ -65721,7 +65721,7 @@ https://leismunicipais.com.br/a/sc/b/blumenau/decreto/2018/1175/11748/decreto-n-
 4204202,Chapecó,SC,2025,9.1.1,"Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Dispositivos eletrônicos para controle de velocidade; Diferenciação de pavimento para redução de velocidade dos automóveis; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento",FALSE
 4204202,Chapecó,SC,2025,9.1.2,18.00000000000000000,TRUE
 4204202,Chapecó,SC,2025,9.1.3,231.00000000000000000,TRUE
-4204202,Chapecó,SC,2025,9.1.4,"26,711,858.00",FALSE
+4204202,Chapecó,SC,2025,9.1.4,26711858.00000000000000000,TRUE
 4204202,Chapecó,SC,2025,10.1.1,Setor subordinado à outra secretaria,FALSE
 4204202,Chapecó,SC,2025,11.1.1,Operação por delegação,FALSE
 4204202,Chapecó,SC,2025,11.1.2,Permissão,FALSE
@@ -66640,7 +66640,7 @@ Serviço diferenciado - linhas longas",FALSE
 4205407,Florianópolis,SC,2025,5.2.1.B,0.05000000000000000,TRUE
 4205407,Florianópolis,SC,2025,5.2.1.C,NR,FALSE
 4205407,Florianópolis,SC,2025,5.2.1,5148.00000000000000000,TRUE
-4205407,Florianópolis,SC,2025,5.2.2.A,"3,481,000.98",FALSE
+4205407,Florianópolis,SC,2025,5.2.2.A,3481000.97999999998137355,TRUE
 4205407,Florianópolis,SC,2025,5.2.2,Sim,FALSE
 4205407,Florianópolis,SC,2025,5.3.1,Controle de uso e operação da infraestrutura viária destinad à circulação e operação do transporte de cargas,FALSE
 4205407,Florianópolis,SC,2025,7.1.1,Não,FALSE
@@ -67236,7 +67236,7 @@ Serviço diferenciado - linhas longas",FALSE
 4208203,Itajaí,SC,2025,1.5.2.B,NR,FALSE
 4208203,Itajaí,SC,2025,1.6.1.A,1.00000000000000000,TRUE
 4208203,Itajaí,SC,2025,1.6.1.B,1.00000000000000000,TRUE
-4208203,Itajaí,SC,2025,1.6.1.C,"1,544,822.0",FALSE
+4208203,Itajaí,SC,2025,1.6.1.C,1544822.00000000000000000,TRUE
 4208203,Itajaí,SC,2025,1.6.1.D,NR,FALSE
 4208203,Itajaí,SC,2025,1.6.1.E,NR,FALSE
 4208203,Itajaí,SC,2025,1.6.1.F,1.00000000000000000,TRUE
@@ -68199,7 +68199,7 @@ Serviço diferenciado - linhas longas",FALSE
 4209102,Joinville,SC,2025,1.5.2.B,199.00000000000000000,TRUE
 4209102,Joinville,SC,2025,1.6.1.A,0.31700000000000000,TRUE
 4209102,Joinville,SC,2025,1.6.1.B,0.87000000000000000,TRUE
-4209102,Joinville,SC,2025,1.6.1.C,"2,790.5",FALSE
+4209102,Joinville,SC,2025,1.6.1.C,2790.50000000000000000,TRUE
 4209102,Joinville,SC,2025,1.6.1.D,NR,FALSE
 4209102,Joinville,SC,2025,1.6.1.E,0.00000000000000000,TRUE
 4209102,Joinville,SC,2025,1.6.1.F,293.38999999999998636,TRUE
@@ -68247,9 +68247,9 @@ Serviço diferenciado - linhas longas",FALSE
 4209102,Joinville,SC,2025,3.1.2.A,6.50000000000000000,TRUE
 4209102,Joinville,SC,2025,3.1.2,Sim,FALSE
 4209102,Joinville,SC,2025,3.1.3,Por Terminal de Integração; Temporal,FALSE
-4209102,Joinville,SC,2025,3.2.1.A,"144,539,057.03",FALSE
+4209102,Joinville,SC,2025,3.2.1.A,144539057.03000000119209290,TRUE
 4209102,Joinville,SC,2025,3.2.1.B,NR,FALSE
-4209102,Joinville,SC,2025,3.2.1.C,"32,243,149.82",FALSE
+4209102,Joinville,SC,2025,3.2.1.C,32243149.82000000029802322,TRUE
 4209102,Joinville,SC,2025,3.2.1.D,NR,FALSE
 4209102,Joinville,SC,2025,3.2.1.E,NR,FALSE
 4209102,Joinville,SC,2025,3.2.2.A,NR,FALSE
@@ -68363,7 +68363,7 @@ Serviço diferenciado - linhas longas",FALSE
 4209102,Joinville,SC,2025,9.1.1,"Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Diferenciação de pavimento para redução de velocidade dos automóveis; Dispositivos eletrônicos para controle de velocidade; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas",FALSE
 4209102,Joinville,SC,2025,9.1.2,50.00000000000000000,TRUE
 4209102,Joinville,SC,2025,9.1.3,106.00000000000000000,TRUE
-4209102,Joinville,SC,2025,9.1.4,"28,969,365.63",FALSE
+4209102,Joinville,SC,2025,9.1.4,28969365.62999999895691872,TRUE
 4209102,Joinville,SC,2025,10.1.1,Setor subordinado à outra secretaria,FALSE
 4209102,Joinville,SC,2025,11.1.1,Operação por delegação,FALSE
 4209102,Joinville,SC,2025,11.1.2,Concessão,FALSE
@@ -69155,7 +69155,7 @@ Serviço diferenciado - linhas longas",FALSE
 4216602,São José,SC,2025,9.1.1,"Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento",FALSE
 4216602,São José,SC,2025,9.1.2,110.00000000000000000,TRUE
 4216602,São José,SC,2025,9.1.3,NR,FALSE
-4216602,São José,SC,2025,9.1.4,"7,412,849.63",FALSE
+4216602,São José,SC,2025,9.1.4,7412849.62999999988824129,TRUE
 4216602,São José,SC,2025,10.1.1,Setor subordinado à outra secretaria,FALSE
 4216602,São José,SC,2025,11.1.1,Operação por delegação,FALSE
 4216602,São José,SC,2025,11.1.2,Concessão,FALSE
@@ -70082,9 +70082,9 @@ Serviço diferenciado - linhas longas",FALSE
 2800308,Aracaju,SE,2025,3.1.1.C,May-22,FALSE
 2800308,Aracaju,SE,2025,3.1.2,Não,FALSE
 2800308,Aracaju,SE,2025,3.1.3,Por Terminal de Integração,FALSE
-2800308,Aracaju,SE,2025,3.2.1.A,"377,797.00",FALSE
-2800308,Aracaju,SE,2025,3.2.1.B,"13,410,675.00",FALSE
-2800308,Aracaju,SE,2025,3.2.1.C,"19,628,341.00",FALSE
+2800308,Aracaju,SE,2025,3.2.1.A,377797.00000000000000000,TRUE
+2800308,Aracaju,SE,2025,3.2.1.B,13410675.00000000000000000,TRUE
+2800308,Aracaju,SE,2025,3.2.1.C,19628341.00000000000000000,TRUE
 2800308,Aracaju,SE,2025,3.2.1.D,NR,FALSE
 2800308,Aracaju,SE,2025,3.2.1.E,NR,FALSE
 2800308,Aracaju,SE,2025,3.2.2.A,NR,FALSE
@@ -70183,7 +70183,7 @@ Serviço diferenciado - linhas longas",FALSE
 2800308,Aracaju,SE,2025,9.1.1,"Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Dispositivos eletrônicos para controle de velocidade",FALSE
 2800308,Aracaju,SE,2025,9.1.2,160.00000000000000000,TRUE
 2800308,Aracaju,SE,2025,9.1.3,116.00000000000000000,TRUE
-2800308,Aracaju,SE,2025,9.1.4,"13,476,933.00",FALSE
+2800308,Aracaju,SE,2025,9.1.4,13476933.00000000000000000,TRUE
 2800308,Aracaju,SE,2025,10.1.1,Órgão da administração indireta,FALSE
 2800308,Aracaju,SE,2025,11.1.1,Operação por delegação,FALSE
 2800308,Aracaju,SE,2025,11.1.2,Autorização,FALSE
@@ -71585,7 +71585,7 @@ Serviço diferenciado - linhas longas",FALSE
 3505708,Barueri,SP,2025,9.1.1,"Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Dispositivos eletrônicos para controle de velocidade",FALSE
 3505708,Barueri,SP,2025,9.1.2,195.00000000000000000,TRUE
 3505708,Barueri,SP,2025,9.1.3,12.00000000000000000,TRUE
-3505708,Barueri,SP,2025,9.1.4,"22,271,105.00",FALSE
+3505708,Barueri,SP,2025,9.1.4,22271105.00000000000000000,TRUE
 3505708,Barueri,SP,2025,10.1.1,Secretaria municipal exclusiva,FALSE
 3505708,Barueri,SP,2025,11.1.1,Operação por delegação,FALSE
 3505708,Barueri,SP,2025,11.1.2,Concessão,FALSE
@@ -72233,7 +72233,7 @@ Serviço diferenciado - linhas longas",FALSE
 3506003,Bauru,SP,2025,1.5.2.B,110.00000000000000000,TRUE
 3506003,Bauru,SP,2025,1.6.1.A,NR,FALSE
 3506003,Bauru,SP,2025,1.6.1.B,NR,FALSE
-3506003,Bauru,SP,2025,1.6.1.C,"3,670.0",FALSE
+3506003,Bauru,SP,2025,1.6.1.C,3670.00000000000000000,TRUE
 3506003,Bauru,SP,2025,1.6.1.D,NR,FALSE
 3506003,Bauru,SP,2025,1.6.1.E,NR,FALSE
 3506003,Bauru,SP,2025,1.6.1.F,NR,FALSE
@@ -72360,7 +72360,7 @@ Serviço diferenciado - linhas longas",FALSE
 3506003,Bauru,SP,2025,5.2.1.B,0.05000000000000000,TRUE
 3506003,Bauru,SP,2025,5.2.1.C,0.00000000000000000,TRUE
 3506003,Bauru,SP,2025,5.2.1,2500.00000000000000000,TRUE
-3506003,Bauru,SP,2025,5.2.2.A,"2,200,000.00",FALSE
+3506003,Bauru,SP,2025,5.2.2.A,2200000.00000000000000000,TRUE
 3506003,Bauru,SP,2025,5.2.2,Sim,FALSE
 3506003,Bauru,SP,2025,5.3.1,NR,FALSE
 3506003,Bauru,SP,2025,7.1.1.B,0.00800000000000000,TRUE
@@ -72390,7 +72390,7 @@ Serviço diferenciado - linhas longas",FALSE
 3506003,Bauru,SP,2025,9.1.1,"Dispositivos eletrônicos para controle de velocidade; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento",FALSE
 3506003,Bauru,SP,2025,9.1.2,32.00000000000000000,TRUE
 3506003,Bauru,SP,2025,9.1.3,36.00000000000000000,TRUE
-3506003,Bauru,SP,2025,9.1.4,"3,414,000.00",FALSE
+3506003,Bauru,SP,2025,9.1.4,3414000.00000000000000000,TRUE
 3506003,Bauru,SP,2025,10.1.1,Órgão da administração indireta,FALSE
 3506003,Bauru,SP,2025,11.1.1,Operação por delegação,FALSE
 3506003,Bauru,SP,2025,11.1.2,Concessão,FALSE
@@ -73816,7 +73816,7 @@ Bilhete único universitário",FALSE
 3509502,Campinas,SP,2025,5.2.1.B,NR,FALSE
 3509502,Campinas,SP,2025,5.2.1.C,NR,FALSE
 3509502,Campinas,SP,2025,5.2.1,NR,FALSE
-3509502,Campinas,SP,2025,5.2.2.A,"2,684,045.00",FALSE
+3509502,Campinas,SP,2025,5.2.2.A,2684045.00000000000000000,TRUE
 3509502,Campinas,SP,2025,5.2.2,Sim,FALSE
 3509502,Campinas,SP,2025,5.3.1,Monitoramento e controle de emissões dos gases de efeito estufa e poluentes locais dos modos de transporte motorizadosodos; Controle de uso e operação da infraestrutura viária destinad à circulação e operação do transporte de cargas,FALSE
 3509502,Campinas,SP,2025,7.1.1.B,0.00000000000000000,TRUE
@@ -73846,7 +73846,7 @@ Bilhete único universitário",FALSE
 3509502,Campinas,SP,2025,9.1.1,"Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Dispositivos eletrônicos para controle de velocidade; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento",FALSE
 3509502,Campinas,SP,2025,9.1.2,370.00000000000000000,TRUE
 3509502,Campinas,SP,2025,9.1.3,144.00000000000000000,TRUE
-3509502,Campinas,SP,2025,9.1.4,"129,941,208.68",FALSE
+3509502,Campinas,SP,2025,9.1.4,129941208.68000000715255737,TRUE
 3509502,Campinas,SP,2025,10.1.1,Secretaria municipal exclusiva; Órgão da administração indireta,FALSE
 3509502,Campinas,SP,2025,11.1.1,Operação por delegação,FALSE
 3509502,Campinas,SP,2025,11.1.2,Concessão; Permissão,FALSE
@@ -76065,7 +76065,7 @@ Bilhete único universitário",FALSE
 3515004,Embu,SP,2025,9.1.1,"Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Dispositivos eletrônicos para controle de velocidade",FALSE
 3515004,Embu,SP,2025,9.1.2,25.00000000000000000,TRUE
 3515004,Embu,SP,2025,9.1.3,32.00000000000000000,TRUE
-3515004,Embu,SP,2025,9.1.4,"15,471,488.80",FALSE
+3515004,Embu,SP,2025,9.1.4,15471488.80000000074505806,TRUE
 3515004,Embu,SP,2025,10.1.1,Secretaria municipal exclusiva,FALSE
 3515004,Embu,SP,2025,11.1.1,Operação por delegação,FALSE
 3515004,Embu,SP,2025,11.1.2,Concessão,FALSE
@@ -76533,7 +76533,7 @@ Bilhete único universitário",FALSE
 3516200,Franca,SP,2025,3.1.1.C,Jul-24,FALSE
 3516200,Franca,SP,2025,3.1.2,Não,FALSE
 3516200,Franca,SP,2025,3.1.3,Temporal,FALSE
-3516200,Franca,SP,2025,3.2.1.A,"22,616,315.50",FALSE
+3516200,Franca,SP,2025,3.2.1.A,22616315.50000000000000000,TRUE
 3516200,Franca,SP,2025,3.2.1.B,NR,FALSE
 3516200,Franca,SP,2025,3.2.1.C,NR,FALSE
 3516200,Franca,SP,2025,3.2.1.D,NR,FALSE
@@ -76641,7 +76641,7 @@ Bilhete único universitário",FALSE
 3516200,Franca,SP,2025,9.1.1,"Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento",FALSE
 3516200,Franca,SP,2025,9.1.2,345.00000000000000000,TRUE
 3516200,Franca,SP,2025,9.1.3,2.00000000000000000,TRUE
-3516200,Franca,SP,2025,9.1.4,"9,059,872.83",FALSE
+3516200,Franca,SP,2025,9.1.4,9059872.83000000007450581,TRUE
 3516200,Franca,SP,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 3516200,Franca,SP,2025,11.1.1,Operação por delegação,FALSE
 3516200,Franca,SP,2025,11.1.2,Concessão,FALSE
@@ -78019,12 +78019,12 @@ Bilhete único universitário",FALSE
 3518800,Guarulhos,SP,2025,3.1.2.A,"Usuários do Cartão Cidadão pagam tarifa de R$ 5,10. Os usuários do Cartão Escolar pagam R$ 2,55. Nos pagamentos em dinheiro a tarifa é de R$ 5,30. Para usuários do Cartão Vale Transporte a tarifa é de R$ 6,20.",FALSE
 3518800,Guarulhos,SP,2025,3.1.2,Sim,FALSE
 3518800,Guarulhos,SP,2025,3.1.3,Por número de integrações; Temporal,FALSE
-3518800,Guarulhos,SP,2025,3.2.1.A,"291,975,143.60",FALSE
+3518800,Guarulhos,SP,2025,3.2.1.A,291975143.60000002384185791,TRUE
 3518800,Guarulhos,SP,2025,3.2.1.B,0.00000000000000000,TRUE
-3518800,Guarulhos,SP,2025,3.2.1.C,"129,580,477.41",FALSE
-3518800,Guarulhos,SP,2025,3.2.1.D,"69,480.00",FALSE
+3518800,Guarulhos,SP,2025,3.2.1.C,129580477.40999999642372131,TRUE
+3518800,Guarulhos,SP,2025,3.2.1.D,69480.00000000000000000,TRUE
 3518800,Guarulhos,SP,2025,3.2.1.E,NR,FALSE
-3518800,Guarulhos,SP,2025,3.2.2.A,"62,418,954.55",FALSE
+3518800,Guarulhos,SP,2025,3.2.2.A,62418954.54999999701976776,TRUE
 3518800,Guarulhos,SP,2025,3.2.2.B,NR,FALSE
 3518800,Guarulhos,SP,2025,3.2.2.C,NR,FALSE
 3518800,Guarulhos,SP,2025,3.2.2.D,NR,FALSE
@@ -78121,7 +78121,7 @@ Bilhete único universitário",FALSE
 3518800,Guarulhos,SP,2025,5.2.1.B,0.06000000000000000,TRUE
 3518800,Guarulhos,SP,2025,5.2.1.C,0.00000000000000000,TRUE
 3518800,Guarulhos,SP,2025,5.2.1,2388.00000000000000000,TRUE
-3518800,Guarulhos,SP,2025,5.2.2.A,"5,497,194.50",FALSE
+3518800,Guarulhos,SP,2025,5.2.2.A,5497194.50000000000000000,TRUE
 3518800,Guarulhos,SP,2025,5.2.2,Sim,FALSE
 3518800,Guarulhos,SP,2025,5.3.1,Convênio ou instrumento equivalente para combate ao transporte ilegal de passageiros,FALSE
 3518800,Guarulhos,SP,2025,7.1.1,Não,FALSE
@@ -78145,7 +78145,7 @@ Bilhete único universitário",FALSE
 3518800,Guarulhos,SP,2025,9.1.1,"Dispositivos eletrônicos para controle de velocidade; Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas",FALSE
 3518800,Guarulhos,SP,2025,9.1.2,129.00000000000000000,TRUE
 3518800,Guarulhos,SP,2025,9.1.3,260.00000000000000000,TRUE
-3518800,Guarulhos,SP,2025,9.1.4,"74,704,090.43",FALSE
+3518800,Guarulhos,SP,2025,9.1.4,74704090.43000000715255737,TRUE
 3518800,Guarulhos,SP,2025,10.1.1,Secretaria municipal exclusiva,FALSE
 3518800,Guarulhos,SP,2025,11.1.1,Operação por delegação,FALSE
 3518800,Guarulhos,SP,2025,11.1.2,Concessão,FALSE
@@ -78580,7 +78580,7 @@ Bilhete único universitário",FALSE
 3520509,Indaiatuba,SP,2025,9.1.1,"Dispositivos eletrônicos para controle de velocidade; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas",FALSE
 3520509,Indaiatuba,SP,2025,9.1.2,228.00000000000000000,TRUE
 3520509,Indaiatuba,SP,2025,9.1.3,5.00000000000000000,TRUE
-3520509,Indaiatuba,SP,2025,9.1.4,"7,545,442.94",FALSE
+3520509,Indaiatuba,SP,2025,9.1.4,7545442.94000000040978193,TRUE
 3520509,Indaiatuba,SP,2025,10.1.1,Setor subordinado à outra secretaria,FALSE
 3520509,Indaiatuba,SP,2025,11.1.1,Operação por delegação,FALSE
 3520509,Indaiatuba,SP,2025,11.1.2,Concessão,FALSE
@@ -81867,7 +81867,7 @@ Bilhete único universitário",FALSE
 3529401,Mauá,SP,2025,5.2.1.B,0.05000000000000000,TRUE
 3529401,Mauá,SP,2025,5.2.1.C,0.02000000000000000,TRUE
 3529401,Mauá,SP,2025,5.2.1,2788.00000000000000000,TRUE
-3529401,Mauá,SP,2025,5.2.2.A,"405,118.00",FALSE
+3529401,Mauá,SP,2025,5.2.2.A,405118.00000000000000000,TRUE
 3529401,Mauá,SP,2025,5.2.2,Sim,FALSE
 3529401,Mauá,SP,2025,5.3.1,Monitoramento e controle de emissões dos gases de efeito estufa e poluentes locais dos modos de transporte motorizadosodos,FALSE
 3529401,Mauá,SP,2025,7.1.1.B,0.02000000000000000,TRUE
@@ -81886,7 +81886,7 @@ Bilhete único universitário",FALSE
 3529401,Mauá,SP,2025,9.1.1,Dispositivos eletrônicos para controle de velocidade,FALSE
 3529401,Mauá,SP,2025,9.1.2,45.00000000000000000,TRUE
 3529401,Mauá,SP,2025,9.1.3,51.00000000000000000,TRUE
-3529401,Mauá,SP,2025,9.1.4,"45,262,983.00",FALSE
+3529401,Mauá,SP,2025,9.1.4,45262983.00000000000000000,TRUE
 3529401,Mauá,SP,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 3529401,Mauá,SP,2025,11.1.1,Operação por delegação,FALSE
 3529401,Mauá,SP,2025,11.1.2,Concessão,FALSE
@@ -82990,7 +82990,7 @@ Bilhete único universitário",FALSE
 3534401,Osasco,SP,2025,5.2.1.B,0.00500000000000000,TRUE
 3534401,Osasco,SP,2025,5.2.1.C,0.00000000000000000,TRUE
 3534401,Osasco,SP,2025,5.2.1,2253.00000000000000000,TRUE
-3534401,Osasco,SP,2025,5.2.2.A,"3,823,161.13",FALSE
+3534401,Osasco,SP,2025,5.2.2.A,3823161.12999999988824129,TRUE
 3534401,Osasco,SP,2025,5.2.2,Sim,FALSE
 3534401,Osasco,SP,2025,5.3.1,Controle de uso e operação da infraestrutura viária destinad à circulação e operação do transporte de cargas; Controle e determinação de padrões de emissão de poluentes para determinados locais e horários,FALSE
 3534401,Osasco,SP,2025,7.1.1,Não,FALSE
@@ -83014,7 +83014,7 @@ Bilhete único universitário",FALSE
 3534401,Osasco,SP,2025,9.1.1,"Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Dispositivos eletrônicos para controle de velocidade; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento",FALSE
 3534401,Osasco,SP,2025,9.1.2,80.00000000000000000,TRUE
 3534401,Osasco,SP,2025,9.1.3,19.00000000000000000,TRUE
-3534401,Osasco,SP,2025,9.1.4,"23,121,083.20",FALSE
+3534401,Osasco,SP,2025,9.1.4,23121083.19999999925494194,TRUE
 3534401,Osasco,SP,2025,10.1.1,Secretaria municipal exclusiva,FALSE
 3534401,Osasco,SP,2025,11.1.1,Operação por delegação,FALSE
 3534401,Osasco,SP,2025,11.1.2,Concessão,FALSE
@@ -83502,10 +83502,10 @@ Bilhete único universitário",FALSE
 3538709,Piracicaba,SP,2025,3.1.1.C,Jun-25,FALSE
 3538709,Piracicaba,SP,2025,3.1.2,Não,FALSE
 3538709,Piracicaba,SP,2025,3.1.3,Por Terminal de Integração; Temporal,FALSE
-3538709,Piracicaba,SP,2025,3.2.1.A,"400,272.40",FALSE
-3538709,Piracicaba,SP,2025,3.2.1.B,"45,536,613.81",FALSE
+3538709,Piracicaba,SP,2025,3.2.1.A,400272.40000000002328306,TRUE
+3538709,Piracicaba,SP,2025,3.2.1.B,45536613.81000000238418579,TRUE
 3538709,Piracicaba,SP,2025,3.2.1.C,NR,FALSE
-3538709,Piracicaba,SP,2025,3.2.1.D,"26,542.70",FALSE
+3538709,Piracicaba,SP,2025,3.2.1.D,26542.70000000000072760,TRUE
 3538709,Piracicaba,SP,2025,3.2.1.E,NR,FALSE
 3538709,Piracicaba,SP,2025,3.2.2.A,NR,FALSE
 3538709,Piracicaba,SP,2025,3.2.2.B,NR,FALSE
@@ -83601,7 +83601,7 @@ Bilhete único universitário",FALSE
 3538709,Piracicaba,SP,2025,5.2.1.B,0.05000000000000000,TRUE
 3538709,Piracicaba,SP,2025,5.2.1.C,0.01000000000000000,TRUE
 3538709,Piracicaba,SP,2025,5.2.1,5200.00000000000000000,TRUE
-3538709,Piracicaba,SP,2025,5.2.2.A,"2,872,323.40",FALSE
+3538709,Piracicaba,SP,2025,5.2.2.A,2872323.39999999990686774,TRUE
 3538709,Piracicaba,SP,2025,5.2.2,Sim,FALSE
 3538709,Piracicaba,SP,2025,5.3.1,Controle de uso e operação da infraestrutura viária destinad à circulação e operação do transporte de cargas,FALSE
 3538709,Piracicaba,SP,2025,7.1.1,Não,FALSE
@@ -83625,7 +83625,7 @@ Bilhete único universitário",FALSE
 3538709,Piracicaba,SP,2025,9.1.1,"Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Dispositivos eletrônicos para controle de velocidade; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento",FALSE
 3538709,Piracicaba,SP,2025,9.1.2,59.00000000000000000,TRUE
 3538709,Piracicaba,SP,2025,9.1.3,36.00000000000000000,TRUE
-3538709,Piracicaba,SP,2025,9.1.4,"30,603,783.57",FALSE
+3538709,Piracicaba,SP,2025,9.1.4,30603783.57000000029802322,TRUE
 3538709,Piracicaba,SP,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 3538709,Piracicaba,SP,2025,11.1.1,Operação por delegação,FALSE
 3538709,Piracicaba,SP,2025,11.1.2,Concessão,FALSE
@@ -84778,7 +84778,7 @@ Bilhete único universitário",FALSE
 3541000,Praia Grande,SP,2025,1.5.2.B,94.00000000000000000,TRUE
 3541000,Praia Grande,SP,2025,1.6.1.A,0.54200000000000004,TRUE
 3541000,Praia Grande,SP,2025,1.6.1.B,NR,FALSE
-3541000,Praia Grande,SP,2025,1.6.1.C,"15,920.0",FALSE
+3541000,Praia Grande,SP,2025,1.6.1.C,15920.00000000000000000,TRUE
 3541000,Praia Grande,SP,2025,1.6.1.D,NR,FALSE
 3541000,Praia Grande,SP,2025,1.6.1.E,9.00000000000000000,TRUE
 3541000,Praia Grande,SP,2025,1.6.1.F,NR,FALSE
@@ -84820,10 +84820,10 @@ Bilhete único universitário",FALSE
 3541000,Praia Grande,SP,2025,3.1.1.C,Feb-25,FALSE
 3541000,Praia Grande,SP,2025,3.1.2,Não,FALSE
 3541000,Praia Grande,SP,2025,3.1.3,Temporal,FALSE
-3541000,Praia Grande,SP,2025,3.2.1.A,"41,454,446,400.00",FALSE
+3541000,Praia Grande,SP,2025,3.2.1.A,41454446400.00000000000000000,TRUE
 3541000,Praia Grande,SP,2025,3.2.1.B,NR,FALSE
-3541000,Praia Grande,SP,2025,3.2.1.C,"17,704,503,150.00",FALSE
-3541000,Praia Grande,SP,2025,3.2.1.D,"152,890,900.00",FALSE
+3541000,Praia Grande,SP,2025,3.2.1.C,17704503150.00000000000000000,TRUE
+3541000,Praia Grande,SP,2025,3.2.1.D,152890900.00000000000000000,TRUE
 3541000,Praia Grande,SP,2025,3.2.1.E,NR,FALSE
 3541000,Praia Grande,SP,2025,3.2.2.D,NR,FALSE
 3541000,Praia Grande,SP,2025,3.2.2.E,NR,FALSE
@@ -84925,7 +84925,7 @@ Bilhete único universitário",FALSE
 3541000,Praia Grande,SP,2025,9.1.1,"Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Diferenciação de pavimento para redução de velocidade dos automóveis; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Dispositivos eletrônicos para controle de velocidade",FALSE
 3541000,Praia Grande,SP,2025,9.1.2,68.00000000000000000,TRUE
 3541000,Praia Grande,SP,2025,9.1.3,10.00000000000000000,TRUE
-3541000,Praia Grande,SP,2025,9.1.4,"19,707,093.52",FALSE
+3541000,Praia Grande,SP,2025,9.1.4,19707093.51999999955296516,TRUE
 3541000,Praia Grande,SP,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 3541000,Praia Grande,SP,2025,11.1.1,Operação por delegação,FALSE
 3541000,Praia Grande,SP,2025,11.1.2,Concessão,FALSE
@@ -86445,7 +86445,7 @@ Bilhete único universitário",FALSE
 3547809,Santo André,SP,2025,1.5.2.B,484.00000000000000000,TRUE
 3547809,Santo André,SP,2025,1.6.1.A,1.50000000000000000,TRUE
 3547809,Santo André,SP,2025,1.6.1.B,0.00000000000000000,TRUE
-3547809,Santo André,SP,2025,1.6.1.C,"3,000.0",FALSE
+3547809,Santo André,SP,2025,1.6.1.C,3000.00000000000000000,TRUE
 3547809,Santo André,SP,2025,1.6.1.D,NR,FALSE
 3547809,Santo André,SP,2025,1.6.1.E,15.81000000000000050,TRUE
 3547809,Santo André,SP,2025,1.6.1.F,6.95000000000000018,TRUE
@@ -86488,11 +86488,11 @@ Bilhete único universitário",FALSE
 3547809,Santo André,SP,2025,3.1.1.C,Jan-25,FALSE
 3547809,Santo André,SP,2025,3.1.2,Não,FALSE
 3547809,Santo André,SP,2025,3.1.3,Temporal,FALSE
-3547809,Santo André,SP,2025,3.2.1.A,"177,879,796.60",FALSE
+3547809,Santo André,SP,2025,3.2.1.A,177879796.59999999403953552,TRUE
 3547809,Santo André,SP,2025,3.2.1.B,NR,FALSE
 3547809,Santo André,SP,2025,3.2.1.C,NR,FALSE
 3547809,Santo André,SP,2025,3.2.1.D,NR,FALSE
-3547809,Santo André,SP,2025,3.2.1.E,"200,771.01",FALSE
+3547809,Santo André,SP,2025,3.2.1.E,200771.01000000000931323,TRUE
 3547809,Santo André,SP,2025,3.2.2.E,NR,FALSE
 3547809,Santo André,SP,2025,3.3.1.A,Taxa de Gerenciamento; Outros; ISS,FALSE
 3547809,Santo André,SP,2025,3.3.1.B,0.03000000000000000,TRUE
@@ -87420,7 +87420,7 @@ Bilhete único universitário",FALSE
 3548500,Santos,SP,2025,1.5.2.B,190.00000000000000000,TRUE
 3548500,Santos,SP,2025,1.6.1.A,331.61000000000001364,TRUE
 3548500,Santos,SP,2025,1.6.1.B,0.80000000000000004,TRUE
-3548500,Santos,SP,2025,1.6.1.C,"1,552.0",FALSE
+3548500,Santos,SP,2025,1.6.1.C,1552.00000000000000000,TRUE
 3548500,Santos,SP,2025,1.6.1.D,NR,FALSE
 3548500,Santos,SP,2025,1.6.1.E,NR,FALSE
 3548500,Santos,SP,2025,1.6.1.F,NR,FALSE
@@ -87471,17 +87471,17 @@ Bilhete único universitário",FALSE
 3548500,Santos,SP,2025,3.1.1.C,Feb-23,FALSE
 3548500,Santos,SP,2025,3.1.2,Não,FALSE
 3548500,Santos,SP,2025,3.1.3,Por Terminal de Integração; Temporal,FALSE
-3548500,Santos,SP,2025,3.2.1.A,"93,290,799.00",FALSE
-3548500,Santos,SP,2025,3.2.1.B,"26,654,515.50",FALSE
+3548500,Santos,SP,2025,3.2.1.A,93290799.00000000000000000,TRUE
+3548500,Santos,SP,2025,3.2.1.B,26654515.50000000000000000,TRUE
 3548500,Santos,SP,2025,3.2.1.C,NR,FALSE
 3548500,Santos,SP,2025,3.2.1.D,NR,FALSE
 3548500,Santos,SP,2025,3.2.1.E,NR,FALSE
-3548500,Santos,SP,2025,3.2.2.A,"4,044,255.40",FALSE
+3548500,Santos,SP,2025,3.2.2.A,4044255.39999999990686774,TRUE
 3548500,Santos,SP,2025,3.2.2.B,NR,FALSE
 3548500,Santos,SP,2025,3.2.2.C,NR,FALSE
 3548500,Santos,SP,2025,3.2.2.D,NR,FALSE
 3548500,Santos,SP,2025,3.2.2.E,NR,FALSE
-3548500,Santos,SP,2025,3.2.5.A,"6,923.50",FALSE
+3548500,Santos,SP,2025,3.2.5.A,6923.50000000000000000,TRUE
 3548500,Santos,SP,2025,3.2.5.B,NR,FALSE
 3548500,Santos,SP,2025,3.2.6.E,NR,FALSE
 3548500,Santos,SP,2025,3.3.1.A,Outros,FALSE
@@ -87564,7 +87564,7 @@ Bilhete único universitário",FALSE
 3548500,Santos,SP,2025,5.2.1.B,0.07000000000000001,TRUE
 3548500,Santos,SP,2025,5.2.1.C,0.00000000000000000,TRUE
 3548500,Santos,SP,2025,5.2.1,3979.00000000000000000,TRUE
-3548500,Santos,SP,2025,5.2.2.A,"4,822,186.05",FALSE
+3548500,Santos,SP,2025,5.2.2.A,4822186.04999999981373549,TRUE
 3548500,Santos,SP,2025,5.2.2,Sim,FALSE
 3548500,Santos,SP,2025,5.3.1,Convênio ou instrumento equivalente para combate ao transporte ilegal de passageiros,FALSE
 3548500,Santos,SP,2025,7.1.1.B,0.03100000000000000,TRUE
@@ -87594,7 +87594,7 @@ Bilhete único universitário",FALSE
 3548500,Santos,SP,2025,9.1.1,"Diferenciação de pavimento para redução de velocidade dos automóveis; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Dispositivos eletrônicos para controle de velocidade",FALSE
 3548500,Santos,SP,2025,9.1.2,239.00000000000000000,TRUE
 3548500,Santos,SP,2025,9.1.3,26.00000000000000000,TRUE
-3548500,Santos,SP,2025,9.1.4,"41,247,223.42",FALSE
+3548500,Santos,SP,2025,9.1.4,41247223.42000000178813934,TRUE
 3548500,Santos,SP,2025,10.1.1,Órgão da administração indireta,FALSE
 3548500,Santos,SP,2025,11.1.1,Operação por delegação,FALSE
 3548500,Santos,SP,2025,11.1.2,Permissão,FALSE
@@ -88502,7 +88502,7 @@ Bilhete único universitário",FALSE
 3552205,Sorocaba,SP,2025,5.2.1.B,0.05000000000000000,TRUE
 3552205,Sorocaba,SP,2025,5.2.1.C,0.00000000000000000,TRUE
 3552205,Sorocaba,SP,2025,5.2.1,2685.00000000000000000,TRUE
-3552205,Sorocaba,SP,2025,5.2.2.A,"963,298.83",FALSE
+3552205,Sorocaba,SP,2025,5.2.2.A,963298.82999999995809048,TRUE
 3552205,Sorocaba,SP,2025,5.2.2,Sim,FALSE
 3552205,Sorocaba,SP,2025,5.3.1,Controle de uso e operação da infraestrutura viária destinad à circulação e operação do transporte de cargas; Convênio ou instrumento equivalente para combate ao transporte ilegal de passageiros; Monitoramento e controle de emissões dos gases de efeito estufa e poluentes locais dos modos de transporte motorizadosodos,FALSE
 3552205,Sorocaba,SP,2025,7.1.1.B,0.00200000000000000,TRUE
@@ -88532,7 +88532,7 @@ Bilhete único universitário",FALSE
 3552205,Sorocaba,SP,2025,9.1.1,"Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Dispositivos eletrônicos para controle de velocidade; Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento",FALSE
 3552205,Sorocaba,SP,2025,9.1.2,80.00000000000000000,TRUE
 3552205,Sorocaba,SP,2025,9.1.3,160.00000000000000000,TRUE
-3552205,Sorocaba,SP,2025,9.1.4,"29,297,547.88",FALSE
+3552205,Sorocaba,SP,2025,9.1.4,29297547.87999999895691872,TRUE
 3552205,Sorocaba,SP,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas; Órgão da administração indireta,FALSE
 3552205,Sorocaba,SP,2025,11.1.1,Operação por delegação,FALSE
 3552205,Sorocaba,SP,2025,11.1.2,Concessão,FALSE
@@ -90462,13 +90462,13 @@ Bilhete único universitário",FALSE
 3548708,São Bernardo do Campo,SP,2025,3.1.2.A,"2,97 = passe escolar a professores",FALSE
 3548708,São Bernardo do Campo,SP,2025,3.1.2,Sim,FALSE
 3548708,São Bernardo do Campo,SP,2025,3.1.3,Temporal,FALSE
-3548708,São Bernardo do Campo,SP,2025,3.2.1.A,"222,744,710.25",FALSE
-3548708,São Bernardo do Campo,SP,2025,3.2.1.B,"42,436,667.65",FALSE
+3548708,São Bernardo do Campo,SP,2025,3.2.1.A,222744710.25000000000000000,TRUE
+3548708,São Bernardo do Campo,SP,2025,3.2.1.B,42436667.64999999850988388,TRUE
 3548708,São Bernardo do Campo,SP,2025,3.2.1.C,NR,FALSE
-3548708,São Bernardo do Campo,SP,2025,3.2.1.D,"2,664,499.18",FALSE
+3548708,São Bernardo do Campo,SP,2025,3.2.1.D,2664499.18000000016763806,TRUE
 3548708,São Bernardo do Campo,SP,2025,3.2.1.E,NR,FALSE
-3548708,São Bernardo do Campo,SP,2025,3.2.2.A,"50,857,896.27",FALSE
-3548708,São Bernardo do Campo,SP,2025,3.2.2.B,"9,689,296.95",FALSE
+3548708,São Bernardo do Campo,SP,2025,3.2.2.A,50857896.27000000327825546,TRUE
+3548708,São Bernardo do Campo,SP,2025,3.2.2.B,9689296.94999999925494194,TRUE
 3548708,São Bernardo do Campo,SP,2025,3.2.2.C,NR,FALSE
 3548708,São Bernardo do Campo,SP,2025,3.2.2.D,NR,FALSE
 3548708,São Bernardo do Campo,SP,2025,3.2.2.E,NR,FALSE
@@ -90536,7 +90536,7 @@ Bilhete único universitário",FALSE
 3548708,São Bernardo do Campo,SP,2025,5.2.1.B,0.05000000000000000,TRUE
 3548708,São Bernardo do Campo,SP,2025,5.2.1.C,0.00000000000000000,TRUE
 3548708,São Bernardo do Campo,SP,2025,5.2.1,5044.00000000000000000,TRUE
-3548708,São Bernardo do Campo,SP,2025,5.2.2.A,"11,767,925.55",FALSE
+3548708,São Bernardo do Campo,SP,2025,5.2.2.A,11767925.55000000074505806,TRUE
 3548708,São Bernardo do Campo,SP,2025,5.2.2,Sim,FALSE
 3548708,São Bernardo do Campo,SP,2025,5.3.1,Controle e determinação de padrões de emissão de poluentes para determinados locais e horários,FALSE
 3548708,São Bernardo do Campo,SP,2025,7.1.1.B,0.03000000000000000,TRUE
@@ -90555,7 +90555,7 @@ Bilhete único universitário",FALSE
 3548708,São Bernardo do Campo,SP,2025,9.1.1,"Dispositivos eletrônicos para controle de velocidade; Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento",FALSE
 3548708,São Bernardo do Campo,SP,2025,9.1.2,9.00000000000000000,TRUE
 3548708,São Bernardo do Campo,SP,2025,9.1.3,171.00000000000000000,TRUE
-3548708,São Bernardo do Campo,SP,2025,9.1.4,"118,617,378.35",FALSE
+3548708,São Bernardo do Campo,SP,2025,9.1.4,118617378.34999999403953552,TRUE
 3548708,São Bernardo do Campo,SP,2025,10.1.1,Secretaria municipal exclusiva,FALSE
 3548708,São Bernardo do Campo,SP,2025,11.1.1,Operação por delegação,FALSE
 3548708,São Bernardo do Campo,SP,2025,11.1.2,Concessão,FALSE
@@ -92111,7 +92111,7 @@ Bilhete único universitário",FALSE
 3549805,São José do Rio Preto,SP,2025,1.5.2.B,NR,FALSE
 3549805,São José do Rio Preto,SP,2025,1.6.1.A,2.00000000000000000,TRUE
 3549805,São José do Rio Preto,SP,2025,1.6.1.B,17.00000000000000000,TRUE
-3549805,São José do Rio Preto,SP,2025,1.6.1.C,"4,600.0",FALSE
+3549805,São José do Rio Preto,SP,2025,1.6.1.C,4600.00000000000000000,TRUE
 3549805,São José do Rio Preto,SP,2025,1.6.1.D,NR,FALSE
 3549805,São José do Rio Preto,SP,2025,1.6.1.E,42.00000000000000000,TRUE
 3549805,São José do Rio Preto,SP,2025,1.6.1.F,NR,FALSE
@@ -92154,9 +92154,9 @@ Bilhete único universitário",FALSE
 3549805,São José do Rio Preto,SP,2025,3.1.2.A,"R$ 0,00 (domingos) R$ 1,00 (estudante) R$ 5,00 (cartão) R$ 5,50 (dinheiro) R$ 6,50 (VT)",FALSE
 3549805,São José do Rio Preto,SP,2025,3.1.2,Sim,FALSE
 3549805,São José do Rio Preto,SP,2025,3.1.3,Por Terminal de Integração; Temporal,FALSE
-3549805,São José do Rio Preto,SP,2025,3.2.1.A,"431,094.40",FALSE
-3549805,São José do Rio Preto,SP,2025,3.2.1.B,"102,511.00",FALSE
-3549805,São José do Rio Preto,SP,2025,3.2.1.C,"102,511.00",FALSE
+3549805,São José do Rio Preto,SP,2025,3.2.1.A,431094.40000000002328306,TRUE
+3549805,São José do Rio Preto,SP,2025,3.2.1.B,102511.00000000000000000,TRUE
+3549805,São José do Rio Preto,SP,2025,3.2.1.C,102511.00000000000000000,TRUE
 3549805,São José do Rio Preto,SP,2025,3.2.1.D,NR,FALSE
 3549805,São José do Rio Preto,SP,2025,3.2.1.E,NR,FALSE
 3549805,São José do Rio Preto,SP,2025,3.2.2.D,NR,FALSE
@@ -92237,7 +92237,7 @@ Bilhete único universitário",FALSE
 3549805,São José do Rio Preto,SP,2025,5.2.1.B,0.05000000000000000,TRUE
 3549805,São José do Rio Preto,SP,2025,5.2.1.C,0.00000000000000000,TRUE
 3549805,São José do Rio Preto,SP,2025,5.2.1,2680.00000000000000000,TRUE
-3549805,São José do Rio Preto,SP,2025,5.2.2.A,"9,183,605.25",FALSE
+3549805,São José do Rio Preto,SP,2025,5.2.2.A,9183605.25000000000000000,TRUE
 3549805,São José do Rio Preto,SP,2025,5.2.2,Sim,FALSE
 3549805,São José do Rio Preto,SP,2025,5.3.1,Controle de uso e operação da infraestrutura viária destinad à circulação e operação do transporte de cargas; Convênio ou instrumento equivalente para combate ao transporte ilegal de passageiros,FALSE
 3549805,São José do Rio Preto,SP,2025,7.1.1,Não,FALSE
@@ -92261,7 +92261,7 @@ Bilhete único universitário",FALSE
 3549805,São José do Rio Preto,SP,2025,9.1.1,"Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Dispositivos eletrônicos para controle de velocidade; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas",FALSE
 3549805,São José do Rio Preto,SP,2025,9.1.2,349.00000000000000000,TRUE
 3549805,São José do Rio Preto,SP,2025,9.1.3,45.00000000000000000,TRUE
-3549805,São José do Rio Preto,SP,2025,9.1.4,"40,579,903.22",FALSE
+3549805,São José do Rio Preto,SP,2025,9.1.4,40579903.21999999880790710,TRUE
 3549805,São José do Rio Preto,SP,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 3549805,São José do Rio Preto,SP,2025,11.1.1,Operação por delegação,FALSE
 3549805,São José do Rio Preto,SP,2025,11.1.2,Concessão,FALSE
@@ -93693,7 +93693,7 @@ Estudante",FALSE
 3549904,São José dos Campos,SP,2025,1.5.2.B,398.00000000000000000,TRUE
 3549904,São José dos Campos,SP,2025,1.6.1.A,0.50000000000000000,TRUE
 3549904,São José dos Campos,SP,2025,1.6.1.B,0.00000000000000000,TRUE
-3549904,São José dos Campos,SP,2025,1.6.1.C,"7,800.0",FALSE
+3549904,São José dos Campos,SP,2025,1.6.1.C,7800.00000000000000000,TRUE
 3549904,São José dos Campos,SP,2025,1.6.1.D,6.09999999999999964,TRUE
 3549904,São José dos Campos,SP,2025,1.6.1.E,0.00000000000000000,TRUE
 3549904,São José dos Campos,SP,2025,1.6.1.F,12.43999999999999950,TRUE
@@ -93739,9 +93739,9 @@ Estudante",FALSE
 3549904,São José dos Campos,SP,2025,3.1.2.A,"Transporte por Van (Alternativo) R$ 6,00",FALSE
 3549904,São José dos Campos,SP,2025,3.1.2,Sim,FALSE
 3549904,São José dos Campos,SP,2025,3.1.3,Por número de integrações; Temporal,FALSE
-3549904,São José dos Campos,SP,2025,3.2.1.A,"172,440,340.51",FALSE
-3549904,São José dos Campos,SP,2025,3.2.1.B,"98,523,817.68",FALSE
-3549904,São José dos Campos,SP,2025,3.2.1.C,"254,040.00",FALSE
+3549904,São José dos Campos,SP,2025,3.2.1.A,172440340.50999999046325684,TRUE
+3549904,São José dos Campos,SP,2025,3.2.1.B,98523817.68000000715255737,TRUE
+3549904,São José dos Campos,SP,2025,3.2.1.C,254040.00000000000000000,TRUE
 3549904,São José dos Campos,SP,2025,3.2.1.D,NR,FALSE
 3549904,São José dos Campos,SP,2025,3.2.1.E,NR,FALSE
 3549904,São José dos Campos,SP,2025,3.2.2.A,NR,FALSE
@@ -93832,7 +93832,7 @@ Estudante",FALSE
 3549904,São José dos Campos,SP,2025,5.2.1.B,0.05000000000000000,TRUE
 3549904,São José dos Campos,SP,2025,5.2.1.C,0.00000000000000000,TRUE
 3549904,São José dos Campos,SP,2025,5.2.1,5130.00000000000000000,TRUE
-3549904,São José dos Campos,SP,2025,5.2.2.A,"7,523,772.01",FALSE
+3549904,São José dos Campos,SP,2025,5.2.2.A,7523772.00999999977648258,TRUE
 3549904,São José dos Campos,SP,2025,5.2.2,Sim,FALSE
 3549904,São José dos Campos,SP,2025,5.3.1,Convênio ou instrumento equivalente para combate ao transporte ilegal de passageiros; Controle de uso e operação da infraestrutura viária destinad à circulação e operação do transporte de cargas,FALSE
 3549904,São José dos Campos,SP,2025,7.1.1.B,0.03300000000000000,TRUE
@@ -93862,7 +93862,7 @@ Estudante",FALSE
 3549904,São José dos Campos,SP,2025,9.1.1,"Diferenciação de pavimento para redução de velocidade dos automóveis; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Dispositivos eletrônicos para controle de velocidade; Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento",FALSE
 3549904,São José dos Campos,SP,2025,9.1.2,109.00000000000000000,TRUE
 3549904,São José dos Campos,SP,2025,9.1.3,270.00000000000000000,TRUE
-3549904,São José dos Campos,SP,2025,9.1.4,"37,309,077.42",FALSE
+3549904,São José dos Campos,SP,2025,9.1.4,37309077.42000000178813934,TRUE
 3549904,São José dos Campos,SP,2025,10.1.1,Secretaria municipal exclusiva,FALSE
 3549904,São José dos Campos,SP,2025,11.1.1,Operação por delegação,FALSE
 3549904,São José dos Campos,SP,2025,11.1.2,Concessão,FALSE
@@ -93873,7 +93873,7 @@ Estudante",FALSE
 3549904,São José dos Campos,SP,2025,11.4.1,Não,FALSE
 3549904,São José dos Campos,SP,2025,11.5.1.A,Não disponível,FALSE
 3549904,São José dos Campos,SP,2025,11.5.1.B,Não disponível,FALSE
-3549904,São José dos Campos,SP,2025,11.5.1.C,"231,703.88",FALSE
+3549904,São José dos Campos,SP,2025,11.5.1.C,231703.88000000000465661,TRUE
 3549904,São José dos Campos,SP,2025,11.5.1,Sim,FALSE
 3549904,São José dos Campos,SP,2025,12.1.2,Contribuição de melhoria; Outorga onerosa do direito de construir; Outorga onerosa de alteração de uso; Operações urbanas consorciadas,FALSE
 3549904,São José dos Campos,SP,2025,12.2.1,Sim,FALSE
@@ -96763,7 +96763,7 @@ Vale-Transporte Integração Ônibus + Metrô/CPTM Madrugador",FALSE
 3551009,São Vicente,SP,2025,9.1.1,"Alterações na geometria da via por meio de estreitamento ou mudança de alinhamento; Diferenciação de pavimento para redução de velocidade dos automóveis; Estabelecimento de limite de velocidade de 30 km/h (Zona 30); Dispositivos eletrônicos para controle de velocidade; Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas",FALSE
 3551009,São Vicente,SP,2025,9.1.2,117.00000000000000000,TRUE
 3551009,São Vicente,SP,2025,9.1.3,13.00000000000000000,TRUE
-3551009,São Vicente,SP,2025,9.1.4,"31,211,615.32",FALSE
+3551009,São Vicente,SP,2025,9.1.4,31211615.32000000029802322,TRUE
 3551009,São Vicente,SP,2025,10.1.1,Secretaria municipal de mobilidade/transporte junto a outras políticas,FALSE
 3551009,São Vicente,SP,2025,11.1.1,Operação por delegação,FALSE
 3551009,São Vicente,SP,2025,11.1.2,Concessão,FALSE
@@ -97751,9 +97751,9 @@ Vale-Transporte Integração Ônibus + Metrô/CPTM Madrugador",FALSE
 3552809,Taboão da Serra,SP,2025,3.1.1.C,Dec-24,FALSE
 3552809,Taboão da Serra,SP,2025,3.1.2,Não,FALSE
 3552809,Taboão da Serra,SP,2025,3.1.3,Não possui integração tarifária,FALSE
-3552809,Taboão da Serra,SP,2025,3.2.1.A,"598,255.00",FALSE
+3552809,Taboão da Serra,SP,2025,3.2.1.A,598255.00000000000000000,TRUE
 3552809,Taboão da Serra,SP,2025,3.2.1.B,26371422.76000000163912773,TRUE
-3552809,Taboão da Serra,SP,2025,3.2.1.C,"258,371.00",FALSE
+3552809,Taboão da Serra,SP,2025,3.2.1.C,258371.00000000000000000,TRUE
 3552809,Taboão da Serra,SP,2025,3.2.1.D,NR,FALSE
 3552809,Taboão da Serra,SP,2025,3.2.1.E,NR,FALSE
 3552809,Taboão da Serra,SP,2025,3.2.2.E,NR,FALSE
@@ -97842,7 +97842,7 @@ Vale-Transporte Integração Ônibus + Metrô/CPTM Madrugador",FALSE
 3552809,Taboão da Serra,SP,2025,9.1.1,"Dispositivos físicos de redução de velocidade, como ondulação, platô, sonorizador e chicanas; Dispositivos eletrônicos para controle de velocidade; Estabelecimento de limite de velocidade de 30 km/h (Zona 30)",FALSE
 3552809,Taboão da Serra,SP,2025,9.1.2,93.00000000000000000,TRUE
 3552809,Taboão da Serra,SP,2025,9.1.3,25.00000000000000000,TRUE
-3552809,Taboão da Serra,SP,2025,9.1.4,"14,123,361.00",FALSE
+3552809,Taboão da Serra,SP,2025,9.1.4,14123361.00000000000000000,TRUE
 3552809,Taboão da Serra,SP,2025,10.1.1,Secretaria municipal exclusiva,FALSE
 3552809,Taboão da Serra,SP,2025,11.1.1,Operação por delegação,FALSE
 3552809,Taboão da Serra,SP,2025,11.1.2,Concessão,FALSE

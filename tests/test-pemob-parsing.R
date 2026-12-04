@@ -152,6 +152,30 @@ stopifnot(
   is.na(parsed$raw_response[22])
 )
 
+# The 2025 export writes numbers with comma thousands and a dot decimal
+# ("4,983,766.73"). A dot decimal after comma groups is unambiguous; a single
+# group without decimals ("1,320") stays in review.
+us_grouped <- c(
+  "4,983,766.73",
+  "1,320.50",
+  "R$ 41,154,000.00",
+  "1,320",
+  "1,320.5.0",
+  "1.234,56"
+)
+parsed_us_grouped <- parse_pemob_response(us_grouped)
+
+stopifnot(
+  isTRUE(all.equal(
+    parsed_us_grouped$parsed_value[1:3],
+    c(4983766.73, 1320.5, 41154000)
+  )),
+  all(parsed_us_grouped$parse_status[1:3] == "parsed"),
+  parsed_us_grouped$parsed_unit[3] == "BRL",
+  all(parsed_us_grouped$parse_status[4:5] == "review"),
+  parsed_us_grouped$parsed_value[6] == 1234.56
+)
+
 # Percent strings become fractions, matching the 2019-2024 workbooks that
 # store percent cells as fractions. Text around a percent stays in review.
 percent_responses <- c(

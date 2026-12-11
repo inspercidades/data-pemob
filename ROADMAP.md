@@ -27,6 +27,7 @@ handoff.
 | 2026-10-19 | Dataverse files use the long layout in Phase 4. |
 | 2026-12-04 | Dataverse drafts are published as GitHub prereleases, not tracked in Git. |
 | 2026-12-04 | Dashboard, table and site tooling leave this repository for `onms-painel-mobilidade`. |
+| 2026-12-11 | The data behind the website goes out as a regular release (`v2026.12.0`), built at `e16dcc5` with the same data files as `draft-2026-12-04`. |
 
 ## Status
 
@@ -36,7 +37,7 @@ handoff.
 | Parsing | Currency, decimal commas, `km` suffixes, Excel dates, and missing tokens (`NA`, `NR`, `ND`, `-`) are parsed and tested. Ambiguous separators go to review. |
 | Review layer | 87 cycling candidates in `docs/internal/pemob-review-ledger.csv`, including nine from 2026. All remain pending. |
 | Interpolation | `R/pemob_treatment.R` fills 118 one-edition gaps. Masking errors are in `data/diagnostics/pemob_masking_validation.csv`. |
-| Dataverse draft | `R/pemob_dataverse.R` writes the long files, participation, codebook, treatment ledger, and manifest. The first draft is the prerelease [`draft-2026-12-04`](https://github.com/inspercidades/data-pemob/releases/tag/draft-2026-12-04). Not yet published on Dataverse. |
+| Dataverse draft | `R/pemob_dataverse.R` writes the long files, participation, codebook, treatment ledger, and manifest. The first draft is the prerelease [`draft-2026-12-04`](https://github.com/inspercidades/data-pemob/releases/tag/draft-2026-12-04). The same data files are in release [`v2026.12.0`](https://github.com/inspercidades/data-pemob/releases/tag/v2026.12.0), which feeds the 2025 and 2026 editions on the ONMS website. Not yet published on Dataverse. |
 | Question registry | `R/build_pemob_question_registry.R` writes 815 question rows (473 municipal, 342 metropolitan), evidence tables, and eligibility scores to `data/registry/`. Most metadata and all but one of 233 concept candidates await review. |
 | Environment | `renv.lock` pins the packages listed in `DESCRIPTION`; no CI. All tests pass with `Rscript tests/test-pemob.R`. |
 

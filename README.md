@@ -16,7 +16,7 @@ que baixa os arquivos publicados aqui.
 | --- | --- |
 | Painel municipal, 2019–2026 | [pemob_harmonizada_2026.csv](data/harmonized/pemob_harmonizada_2026.csv) |
 | Painel metropolitano, 2019–2026 | [pemob_metro_harmonizada_2026.csv](data/harmonized/pemob_metro_harmonizada_2026.csv) |
-| Dicionário consolidado dos dois questionários | [codebook.csv](https://github.com/inspercidades/data-pemob/releases/download/draft-2026-12-04/codebook.csv), no rascunho `draft-2026-12-04` |
+| Dicionário consolidado dos dois questionários | [codebook.csv](https://github.com/inspercidades/data-pemob/releases/download/v2026.12.0/codebook.csv), na release `v2026.12.0` |
 | Rascunhos publicados para o Dataverse | [Releases](https://github.com/inspercidades/data-pemob/releases) |
 | Registro de perguntas | [data/registry/](data/registry/) |
 | Séries tratadas de tarifa e ciclovias | [pemob_target_treated.csv](data/treated/pemob_target_treated.csv) |
